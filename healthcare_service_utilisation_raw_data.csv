@@ -1,0 +1,2001 @@
+Patient_ID,Age_Group,Gender,Department,Service_Type,Visit_Date,Visit_Type,Arrival_Time,Consultation_Time,Waiting_Time_Minutes,Satisfaction_Score,Service_Outcome
+PT00001,30-44,Female,General Medicine,Consultation,8/22/2025,Follow-up,13:42,14:26,44,4,Admitted
+PT00002,45-59,Female,Cardiology,Blood Pressure Review,8/24/2025,Follow-up,10:49,11:57,68,3,Discharged
+PT00003,30-44,Female,Maternity,Antenatal Care,8/31/2025,New,8:28,8:40,12,3,Referred
+PT00004,18-29,Male,Eye Clinic,Vision Screening,10/18/2025,Follow-up,10:33,10:48,15,4,Discharged
+PT00005,30-44,Male,Paediatrics,Child Consultation,9/13/2025,New,8:09,8:24,15,5,Discharged
+PT00006,30-44,Female,Maternity,Obstetric Consultation,10/18/2025,Follow-up,13:00,13:40,40,4,Admitted
+PT00007,18-29,Male,General Medicine,Consultation,5/11/2025,Follow-up,10:11,10:25,14,3,Discharged
+PT00008,18-29,Female,Cardiology,Blood Pressure Review,2/7/2025,New,10:40,12:24,104,4,Discharged
+PT00009,60+,Female,Surgery,Wound Dressing,7/25/2025,Emergency,15:14,15:33,19,5,Referred
+PT00010,45-59,Female,General Medicine,Laboratory Review,10/15/2025,Follow-up,10:36,11:23,47,3,Referred
+PT00011,18-29,Male,Surgery,Pre-operative Review,4/28/2025,Follow-up,8:28,9:25,57,3,Discharged
+PT00012,60+,Female,Emergency,Emergency Assessment,10/11/2025,Follow-up,9:19,9:57,38,5,Discharged
+PT00013,45-59,Male,Emergency,Emergency Assessment,12/16/2025,Follow-up,8:27,8:35,8,3,Discharged
+PT00014,0-17,Female,Surgery,Wound Dressing,5/16/2025,Follow-up,8:57,9:00,3,3,Discharged
+PT00015,18-29,Male,Cardiology,ECG Review,4/27/2025,Follow-up,8:14,8:31,17,4,Discharged
+PT00016,45-59,Female,Maternity,Obstetric Consultation,1/14/2025,New,16:02,16:51,49,5,Discharged
+PT00017,60+,Female,Paediatrics,Immunisation,7/27/2025,Emergency,14:17,14:40,23,5,Discharged
+PT00018,18-29,Male,Orthopaedics,Bone/Joint Consultation,6/23/2025,Emergency,7:44,8:15,31,4,Discharged
+PT00019,30-44,Male,Maternity,Obstetric Consultation,7/30/2025,Follow-up,8:51,9:57,66,4,Discharged
+PT00020,45-59,Female,Dental,Dental Consultation,5/29/2025,Follow-up,14:12,14:37,25,4,Discharged
+PT00021,18-29,Male,Maternity,Obstetric Consultation,1/8/2025,New,11:47,12:46,59,4,Discharged
+PT00022,30-44,Male,Maternity,Antenatal Care,2/25/2025,New,14:33,15:07,34,4,Discharged
+PT00023,45-59,Female,Emergency,Urgent Treatment,5/15/2025,New,10:36,10:48,12,3,Discharged
+PT00024,0-17,Female,General Medicine,Laboratory Review,3/26/2025,Follow-up,16:14,17:10,56,4,Discharged
+PT00025,60+,Female,Dental,Dental Consultation,5/10/2025,Emergency,16:51,16:55,4,4,Discharged
+PT00026,60+,Female,Emergency,Urgent Treatment,2/4/2025,New,15:02,16:08,66,3,Discharged
+PT00027,45-59,Female,General Medicine,Laboratory Review,5/1/2025,Follow-up,8:42,9:22,40,4,Admitted
+PT00028,30-44,Female,Emergency,Trauma Care,4/30/2025,Follow-up,10:54,11:02,8,5,Discharged
+PT00029,18-29,Female,Emergency,Urgent Treatment,9/16/2025,Follow-up,11:29,11:57,28,4,Discharged
+PT00030,60+,Female,General Medicine,Consultation,6/28/2025,New,14:53,15:54,61,4,Discharged
+PT00031,45-59,Female,Orthopaedics,Physiotherapy,10/29/2025,New,12:22,12:38,16,5,Discharged
+PT00032,45-59,Male,Orthopaedics,Bone/Joint Consultation,10/30/2025,New,13:24,13:48,24,4,Referred
+PT00033,45-59,Female,Cardiology,Blood Pressure Review,2/23/2025,Follow-up,10:34,11:05,31,4,Discharged
+PT00034,0-17,Male,General Medicine,Consultation,8/20/2025,Follow-up,10:17,10:46,29,4,Discharged
+PT00035,30-44,Male,Eye Clinic,Eye Treatment,10/13/2025,Emergency,8:18,8:45,27,5,Referred
+PT00036,0-17,Male,Emergency,Trauma Care,3/21/2025,Emergency,9:21,9:27,6,4,Discharged
+PT00037,18-29,Male,General Medicine,Consultation,6/8/2025,New,11:34,12:09,35,5,Discharged
+PT00038,18-29,Male,Surgery,Surgical Consultation,7/20/2025,Follow-up,11:37,11:41,4,4,Discharged
+PT00039,45-59,Female,General Medicine,Routine Check-up,8/30/2025,New,12:51,14:19,88,4,Discharged
+PT00040,30-44,Female,General Medicine,Consultation,5/11/2025,Follow-up,7:34,8:29,55,4,Discharged
+PT00041,60+,Male,General Medicine,Routine Check-up,5/1/2025,New,11:43,13:12,89,4,Discharged
+PT00042,45-59,Female,Maternity,Antenatal Care,8/13/2025,Follow-up,10:48,11:38,50,4,Discharged
+PT00043,0-17,Female,Surgery,Surgical Consultation,8/8/2025,Emergency,12:19,12:40,21,3,Discharged
+PT00044,30-44,Male,General Medicine,Consultation,1/13/2025,Follow-up,9:31,10:16,45,3,Discharged
+PT00045,18-29,Male,Maternity,Obstetric Consultation,5/28/2025,Follow-up,9:46,10:08,22,4,Referred
+PT00046,18-29,Female,General Medicine,Laboratory Review,10/25/2025,New,15:04,15:45,41,3,Discharged
+PT00047,45-59,Male,Emergency,Urgent Treatment,7/13/2025,Follow-up,13:37,13:46,9,4,Referred
+PT00048,18-29,Female,Paediatrics,Immunisation,10/7/2025,Emergency,10:17,10:59,42,3,Discharged
+PT00049,30-44,Male,Emergency,Emergency Assessment,12/31/2025,New,10:19,10:50,31,5,Referred
+PT00050,30-44,Male,Cardiology,ECG Review,6/11/2025,Follow-up,16:56,18:00,64,4,Referred
+PT00051,18-29,Female,General Medicine,Laboratory Review,12/23/2025,Follow-up,8:02,9:16,74,4,Discharged
+PT00052,30-44,Female,General Medicine,Laboratory Review,4/19/2025,Follow-up,10:20,12:17,117,4,Discharged
+PT00053,30-44,Female,Orthopaedics,Bone/Joint Consultation,8/8/2025,Emergency,10:28,10:54,26,3,Discharged
+PT00054,60+,Male,Maternity,Postnatal Care,1/19/2025,Follow-up,15:40,15:50,10,4,Discharged
+PT00055,0-17,Female,Paediatrics,Immunisation,3/26/2025,Follow-up,12:16,12:46,30,4,Discharged
+PT00056,18-29,Female,General Medicine,Laboratory Review,1/31/2025,Emergency,11:26,12:11,45,4,Discharged
+PT00057,0-17,Female,Eye Clinic,Vision Screening,5/20/2025,Emergency,13:30,13:39,9,4,Referred
+PT00058,45-59,Male,General Medicine,Routine Check-up,12/8/2025,Follow-up,13:05,13:26,21,5,Discharged
+PT00059,45-59,Male,Eye Clinic,Vision Screening,4/14/2025,New,13:19,13:34,15,5,Discharged
+PT00060,18-29,Male,Dermatology,Wound Review,11/23/2025,New,11:52,12:27,35,3,Discharged
+PT00061,30-44,Female,General Medicine,Routine Check-up,5/5/2025,Follow-up,7:30,8:25,55,4,Discharged
+PT00062,60+,Female,General Medicine,Consultation,10/29/2025,Follow-up,14:27,15:35,68,4,Admitted
+PT00063,30-44,Female,Cardiology,Blood Pressure Review,7/11/2025,Follow-up,16:50,17:33,43,3,Discharged
+PT00064,45-59,Male,Dermatology,Skin Consultation,9/29/2025,Follow-up,7:23,7:30,7,4,Discharged
+PT00065,30-44,Female,Paediatrics,Routine Check-up,6/30/2025,Follow-up,13:27,14:11,44,4,Discharged
+PT00066,30-44,Male,Surgery,Pre-operative Review,6/29/2025,Follow-up,13:50,14:24,34,5,Discharged
+PT00067,18-29,Female,General Medicine,Laboratory Review,12/13/2025,Follow-up,10:42,11:32,50,5,Admitted
+PT00068,0-17,Female,General Medicine,Routine Check-up,12/12/2025,Emergency,12:47,13:27,40,5,Discharged
+PT00069,45-59,Male,Cardiology,ECG Review,12/30/2025,Follow-up,12:04,12:42,38,4,Discharged
+PT00070,30-44,Female,General Medicine,Routine Check-up,12/15/2025,New,16:40,17:11,31,5,Discharged
+PT00071,60+,Female,General Medicine,Routine Check-up,8/16/2025,Follow-up,10:25,10:47,22,3,Discharged
+PT00072,45-59,Male,General Medicine,Laboratory Review,1/23/2025,New,13:52,14:22,30,4,Discharged
+PT00073,60+,Female,Dermatology,Wound Review,7/7/2025,New,11:08,12:16,68,5,Discharged
+PT00074,30-44,Male,Emergency,Trauma Care,6/26/2025,Follow-up,11:58,12:07,9,4,Discharged
+PT00075,0-17,Female,Eye Clinic,Eye Examination,10/29/2025,Emergency,7:39,8:02,23,4,Discharged
+PT00076,45-59,Male,Paediatrics,Immunisation,6/20/2025,New,10:47,12:08,81,3,Referred
+PT00077,60+,Male,Cardiology,Blood Pressure Review,12/29/2025,New,9:23,10:02,39,4,Discharged
+PT00078,45-59,Female,Cardiology,Cardiac Consultation,8/13/2025,New,7:45,9:03,78,4,Referred
+PT00079,30-44,Female,Paediatrics,Immunisation,12/14/2025,Follow-up,7:50,8:45,55,4,Discharged
+PT00080,0-17,Female,Emergency,Emergency Assessment,2/7/2025,Follow-up,14:41,15:21,40,3,Discharged
+PT00081,18-29,Female,Emergency,Urgent Treatment,12/21/2025,Follow-up,11:46,11:50,4,4,Discharged
+PT00082,30-44,Male,Surgery,Pre-operative Review,5/17/2025,New,13:07,13:41,34,3,Discharged
+PT00083,30-44,Female,Surgery,Wound Dressing,8/10/2025,New,7:36,9:05,89,4,Discharged
+PT00084,18-29,Female,Orthopaedics,Physiotherapy,4/15/2025,Follow-up,9:25,11:20,115,3,Discharged
+PT00085,45-59,Male,Maternity,Postnatal Care,11/10/2025,Follow-up,12:18,12:55,37,5,Discharged
+PT00086,60+,Female,Maternity,Postnatal Care,4/11/2025,New,9:54,12:14,140,4,Discharged
+PT00087,18-29,Male,Maternity,Postnatal Care,6/10/2025,New,11:41,13:34,113,4,Referred
+PT00088,0-17,Female,Emergency,Trauma Care,12/6/2025,Follow-up,10:34,11:20,46,4,Referred
+PT00089,45-59,Female,General Medicine,Routine Check-up,9/20/2025,Follow-up,9:10,9:16,6,4,Discharged
+PT00090,18-29,Male,General Medicine,Routine Check-up,5/25/2025,New,10:15,10:50,35,5,Discharged
+PT00091,18-29,Female,General Medicine,Routine Check-up,9/30/2025,Emergency,13:55,14:26,31,4,Discharged
+PT00092,60+,Female,Emergency,Urgent Treatment,3/7/2025,New,13:19,13:27,8,4,Discharged
+PT00093,45-59,Male,Dermatology,Skin Treatment,4/25/2025,New,11:57,12:00,3,4,Discharged
+PT00094,45-59,Female,Cardiology,ECG Review,3/16/2025,Emergency,13:55,14:35,40,3,Discharged
+PT00095,45-59,Female,General Medicine,Laboratory Review,4/5/2025,Follow-up,12:08,12:23,15,3,Discharged
+PT00096,45-59,Female,Orthopaedics,Fracture Review,2/26/2025,New,14:22,15:05,43,3,Discharged
+PT00097,60+,Female,Surgery,Pre-operative Review,12/13/2025,Follow-up,11:34,11:47,13,4,Admitted
+PT00098,45-59,Female,Dental,Dental Consultation,3/28/2025,New,14:39,15:10,31,4,Discharged
+PT00099,30-44,Male,Paediatrics,Child Consultation,12/6/2025,Follow-up,14:19,14:39,20,3,Referred
+PT00100,60+,Male,General Medicine,Routine Check-up,4/22/2025,New,9:19,9:45,26,4,Discharged
+PT00101,45-59,Male,Orthopaedics,Fracture Review,11/1/2025,Follow-up,13:50,15:14,84,4,Discharged
+PT00102,45-59,Female,Orthopaedics,Fracture Review,10/22/2025,New,9:06,9:44,38,4,Admitted
+PT00103,0-17,Male,Maternity,Postnatal Care,7/20/2025,New,9:30,10:18,48,5,Discharged
+PT00104,18-29,Female,Maternity,Antenatal Care,5/26/2025,New,8:49,9:33,44,4,Discharged
+PT00105,45-59,Female,Paediatrics,Child Consultation,11/16/2025,Follow-up,8:27,8:47,20,4,Discharged
+PT00106,18-29,Female,Surgery,Wound Dressing,9/24/2025,Follow-up,10:25,11:38,73,3,Referred
+PT00107,30-44,Male,General Medicine,Laboratory Review,3/27/2025,New,12:49,13:39,50,3,Discharged
+PT00108,30-44,Male,Dermatology,Wound Review,9/26/2025,New,9:32,9:55,23,4,Discharged
+PT00109,30-44,Female,Dental,Tooth Extraction,9/13/2025,Follow-up,12:47,12:54,7,3,Discharged
+PT00110,30-44,Female,General Medicine,Routine Check-up,8/29/2025,New,9:27,10:35,68,4,Discharged
+PT00111,0-17,Male,Cardiology,Blood Pressure Review,4/30/2025,Emergency,10:35,10:43,8,4,Discharged
+PT00112,0-17,Female,Eye Clinic,Vision Screening,11/1/2025,Follow-up,12:08,12:19,11,3,Discharged
+PT00113,18-29,Female,Dermatology,Wound Review,10/2/2025,Follow-up,9:48,10:39,51,3,Discharged
+PT00114,0-17,Female,Paediatrics,Routine Check-up,4/19/2025,New,16:27,16:48,21,3,Discharged
+PT00115,60+,Male,Dental,Dental Cleaning,4/25/2025,Follow-up,11:55,12:25,30,4,Discharged
+PT00116,18-29,Male,Orthopaedics,Bone/Joint Consultation,11/9/2025,New,9:45,10:27,42,4,Discharged
+PT00117,60+,Female,Dental,Dental Cleaning,2/5/2025,Follow-up,13:39,14:13,34,4,Discharged
+PT00118,45-59,Male,Emergency,Urgent Treatment,2/26/2025,Follow-up,15:29,15:54,25,2,Discharged
+PT00119,60+,Male,Dental,Dental Consultation,7/24/2025,New,8:16,8:39,23,4,Discharged
+PT00120,18-29,Female,Dermatology,Skin Treatment,7/31/2025,Follow-up,9:06,9:59,53,5,Discharged
+PT00121,30-44,Male,Surgery,Surgical Consultation,1/27/2025,New,12:10,13:12,62,4,Admitted
+PT00122,30-44,Male,Surgery,Surgical Consultation,6/20/2025,Follow-up,12:29,13:11,42,5,Discharged
+PT00123,45-59,Male,Paediatrics,Routine Check-up,6/9/2025,New,9:59,10:36,37,3,Admitted
+PT00124,60+,Male,Cardiology,Blood Pressure Review,7/8/2025,Emergency,8:21,8:53,32,4,Admitted
+PT00125,60+,Female,Surgery,Pre-operative Review,4/15/2025,Follow-up,14:31,14:53,22,4,Discharged
+PT00126,30-44,Female,Dental,Dental Cleaning,5/2/2025,Emergency,11:57,12:13,16,3,Referred
+PT00127,30-44,Female,Surgery,Pre-operative Review,3/21/2025,Follow-up,7:48,8:35,47,4,Discharged
+PT00128,30-44,Female,Surgery,Surgical Consultation,8/4/2025,Follow-up,9:14,10:12,58,4,Discharged
+PT00129,30-44,Male,Paediatrics,Routine Check-up,10/14/2025,New,13:30,15:15,105,2,Discharged
+PT00130,0-17,Male,Cardiology,Blood Pressure Review,1/30/2025,New,15:18,16:02,44,4,Discharged
+PT00131,18-29,Female,Orthopaedics,Bone/Joint Consultation,8/23/2025,Follow-up,10:48,11:41,53,3,Referred
+PT00132,60+,Male,Paediatrics,Routine Check-up,11/29/2025,Follow-up,12:06,12:45,39,4,Discharged
+PT00133,45-59,Male,General Medicine,Routine Check-up,9/10/2025,Follow-up,13:37,13:49,12,4,Discharged
+PT00134,18-29,Female,Paediatrics,Routine Check-up,2/26/2025,Follow-up,7:51,8:42,51,3,Discharged
+PT00135,0-17,Female,Paediatrics,Routine Check-up,11/11/2025,New,12:05,12:36,31,4,Admitted
+PT00136,0-17,Male,Orthopaedics,Physiotherapy,5/22/2025,Emergency,8:39,9:02,23,3,Discharged
+PT00137,0-17,Male,General Medicine,Routine Check-up,1/17/2025,New,12:32,12:42,10,5,Discharged
+PT00138,30-44,Female,Maternity,Postnatal Care,1/18/2025,Follow-up,15:03,15:24,21,4,Discharged
+PT00139,0-17,Female,Dental,Dental Cleaning,5/24/2025,Follow-up,8:45,9:21,36,4,Discharged
+PT00140,30-44,Male,General Medicine,Laboratory Review,11/4/2025,Follow-up,13:49,14:39,50,4,Referred
+PT00141,0-17,Male,Paediatrics,Immunisation,6/6/2025,New,11:08,11:54,46,3,Discharged
+PT00142,0-17,Female,General Medicine,Routine Check-up,7/8/2025,Follow-up,13:22,13:31,9,5,Discharged
+PT00143,0-17,Male,Eye Clinic,Vision Screening,1/25/2025,Follow-up,7:38,8:10,32,3,Discharged
+PT00144,30-44,Female,General Medicine,Consultation,12/1/2025,New,7:19,8:16,57,3,Discharged
+PT00145,60+,Male,Surgery,Pre-operative Review,4/25/2025,Follow-up,10:00,10:13,13,4,Discharged
+PT00146,45-59,Female,General Medicine,Laboratory Review,4/13/2025,Follow-up,10:18,11:24,66,4,Discharged
+PT00147,18-29,Female,Orthopaedics,Physiotherapy,12/5/2025,New,9:30,10:20,50,4,Discharged
+PT00148,0-17,Female,Paediatrics,Child Consultation,3/12/2025,Follow-up,8:38,9:53,75,4,Discharged
+PT00149,45-59,Male,General Medicine,Consultation,9/13/2025,New,8:25,8:36,11,4,Discharged
+PT00150,45-59,Male,Paediatrics,Immunisation,12/6/2025,New,14:40,15:35,55,4,Discharged
+PT00151,30-44,Female,Paediatrics,Routine Check-up,10/29/2025,Follow-up,12:15,12:31,16,5,Discharged
+PT00152,0-17,Female,Maternity,Obstetric Consultation,12/31/2025,Follow-up,8:57,9:07,10,4,Discharged
+PT00153,30-44,Male,Dental,Tooth Extraction,12/13/2025,Follow-up,13:35,13:57,22,4,Discharged
+PT00154,0-17,Female,Maternity,Obstetric Consultation,8/26/2025,Emergency,11:57,12:35,38,5,Referred
+PT00155,18-29,Female,Paediatrics,Immunisation,4/1/2025,New,9:58,10:39,41,3,Discharged
+PT00156,0-17,Female,General Medicine,Laboratory Review,7/1/2025,Follow-up,9:46,9:57,11,4,Discharged
+PT00157,18-29,Female,Dermatology,Skin Treatment,9/11/2025,Emergency,8:06,8:25,19,4,Referred
+PT00158,18-29,Male,Emergency,Trauma Care,8/11/2025,New,8:28,9:16,48,4,Discharged
+PT00159,30-44,Female,Orthopaedics,Fracture Review,3/2/2025,Follow-up,11:15,11:39,24,4,Admitted
+PT00160,30-44,Male,Paediatrics,Child Consultation,9/9/2025,New,9:47,10:00,13,4,Discharged
+PT00161,60+,Female,General Medicine,Laboratory Review,9/28/2025,New,7:36,8:23,47,4,Discharged
+PT00162,45-59,Female,Cardiology,Blood Pressure Review,7/25/2025,New,14:35,14:57,22,4,Discharged
+PT00163,30-44,Female,Emergency,Trauma Care,12/31/2025,Follow-up,8:25,9:09,44,3,Discharged
+PT00164,0-17,Female,Emergency,Trauma Care,5/25/2025,Follow-up,8:38,9:01,23,5,Discharged
+PT00165,0-17,Female,Surgery,Surgical Consultation,5/26/2025,Follow-up,16:21,17:23,62,4,Discharged
+PT00166,60+,Female,Eye Clinic,Eye Treatment,12/9/2025,Follow-up,15:05,15:22,17,5,Discharged
+PT00167,30-44,Female,Eye Clinic,Vision Screening,6/19/2025,New,14:57,15:18,21,4,Discharged
+PT00168,60+,Female,General Medicine,Laboratory Review,5/2/2025,New,8:10,8:49,39,5,Discharged
+PT00169,18-29,Female,Dermatology,Skin Treatment,8/14/2025,New,10:02,10:28,26,4,Discharged
+PT00170,45-59,Female,Maternity,Antenatal Care,7/3/2025,New,14:16,15:17,61,4,Discharged
+PT00171,0-17,Male,Paediatrics,Immunisation,11/5/2025,Follow-up,15:02,15:12,10,4,Discharged
+PT00172,45-59,Male,General Medicine,Routine Check-up,5/27/2025,Emergency,9:41,9:54,13,4,Discharged
+PT00173,0-17,Male,Paediatrics,Immunisation,6/12/2025,New,11:59,12:47,48,4,Discharged
+PT00174,0-17,Female,Emergency,Urgent Treatment,6/11/2025,New,10:28,10:33,5,4,Discharged
+PT00175,45-59,Female,Surgery,Surgical Consultation,1/13/2025,Follow-up,7:15,7:59,44,4,Discharged
+PT00176,45-59,Female,Maternity,Obstetric Consultation,12/12/2025,New,9:48,10:13,25,4,Discharged
+PT00177,60+,Female,General Medicine,Routine Check-up,12/16/2025,Follow-up,9:16,9:34,18,5,Discharged
+PT00178,18-29,Male,Maternity,Obstetric Consultation,12/4/2025,New,12:29,12:45,16,3,Discharged
+PT00179,18-29,Female,General Medicine,Routine Check-up,9/8/2025,Follow-up,13:52,14:29,37,4,Discharged
+PT00180,30-44,Male,Orthopaedics,Physiotherapy,6/12/2025,New,12:57,13:27,30,4,Discharged
+PT00181,30-44,Female,Dental,Dental Cleaning,5/21/2025,Follow-up,10:16,10:21,5,4,Referred
+PT00182,18-29,Female,Paediatrics,Child Consultation,8/21/2025,New,11:50,11:58,8,5,Discharged
+PT00183,18-29,Female,Surgery,Pre-operative Review,2/22/2025,Follow-up,9:50,10:18,28,4,Discharged
+PT00184,45-59,Female,Emergency,Urgent Treatment,5/3/2025,Follow-up,9:10,9:32,22,4,Discharged
+PT00185,0-17,Male,General Medicine,Consultation,11/4/2025,Follow-up,14:11,15:07,56,5,Discharged
+PT00186,60+,Male,General Medicine,Routine Check-up,3/2/2025,Follow-up,9:04,9:28,24,4,Discharged
+PT00187,30-44,Female,General Medicine,Laboratory Review,8/22/2025,Follow-up,12:07,12:50,43,5,Discharged
+PT00188,18-29,Female,General Medicine,Laboratory Review,9/12/2025,Emergency,16:56,17:35,39,4,Discharged
+PT00189,30-44,Female,General Medicine,Consultation,9/9/2025,New,9:06,9:54,48,3,Referred
+PT00190,18-29,Male,Surgery,Pre-operative Review,11/29/2025,Emergency,15:56,16:27,31,3,Discharged
+PT00191,18-29,Female,Paediatrics,Child Consultation,10/5/2025,New,8:12,8:27,15,4,Referred
+PT00192,18-29,Male,Paediatrics,Child Consultation,9/3/2025,Follow-up,7:01,7:55,54,4,Discharged
+PT00193,18-29,Female,Paediatrics,Immunisation,7/23/2025,Follow-up,9:54,10:05,11,4,Discharged
+PT00194,30-44,Female,Maternity,Obstetric Consultation,5/30/2025,New,11:41,13:22,101,4,Discharged
+PT00195,18-29,Male,Surgery,Wound Dressing,6/19/2025,New,7:28,8:52,84,3,Referred
+PT00196,18-29,Male,Surgery,Wound Dressing,9/5/2025,Follow-up,9:40,9:57,17,4,Discharged
+PT00197,30-44,Female,General Medicine,Consultation,11/14/2025,Follow-up,15:17,16:03,46,4,Discharged
+PT00198,30-44,Male,Emergency,Urgent Treatment,8/15/2025,Follow-up,11:08,11:43,35,4,Discharged
+PT00199,18-29,Male,General Medicine,Laboratory Review,12/26/2025,New,8:53,9:40,47,4,Discharged
+PT00200,30-44,Male,Emergency,Urgent Treatment,2/16/2025,Follow-up,12:46,12:56,10,5,Referred
+PT00201,18-29,Male,Paediatrics,Routine Check-up,1/19/2025,New,9:13,11:03,110,2,Referred
+PT00202,0-17,Female,General Medicine,Routine Check-up,9/7/2025,Follow-up,16:57,17:29,32,5,Discharged
+PT00203,0-17,Female,Emergency,Trauma Care,2/10/2025,Follow-up,9:34,10:00,26,4,Discharged
+PT00204,30-44,Male,Dermatology,Skin Treatment,8/16/2025,Emergency,8:04,8:11,7,5,Admitted
+PT00205,30-44,Female,Cardiology,Blood Pressure Review,5/22/2025,Follow-up,11:08,11:52,44,4,Discharged
+PT00206,0-17,Male,Paediatrics,Child Consultation,3/18/2025,New,12:14,12:34,20,2,Referred
+PT00207,18-29,Female,Maternity,Antenatal Care,5/7/2025,Follow-up,8:54,9:15,21,4,Discharged
+PT00208,60+,Male,Dental,Dental Consultation,12/15/2025,Follow-up,10:28,10:33,5,3,Referred
+PT00209,30-44,Female,Orthopaedics,Physiotherapy,1/8/2025,Follow-up,13:39,14:53,74,3,Discharged
+PT00210,30-44,Female,Orthopaedics,Fracture Review,12/24/2025,New,8:07,8:32,25,3,Discharged
+PT00211,18-29,Female,General Medicine,Consultation,1/29/2025,Emergency,15:56,16:11,15,5,Discharged
+PT00212,60+,Female,General Medicine,Laboratory Review,2/7/2025,New,7:11,7:55,44,4,Admitted
+PT00213,60+,Female,Dermatology,Skin Consultation,5/6/2025,Emergency,11:02,11:21,19,5,Discharged
+PT00214,0-17,Female,Dental,Tooth Extraction,12/30/2025,Follow-up,10:07,10:33,26,4,Discharged
+PT00215,30-44,Male,Dental,Dental Cleaning,11/14/2025,New,9:58,10:03,5,5,Discharged
+PT00216,30-44,Female,General Medicine,Routine Check-up,6/18/2025,Emergency,14:56,15:16,20,4,Referred
+PT00217,45-59,Female,Maternity,Obstetric Consultation,9/10/2025,Follow-up,12:14,12:33,19,4,Discharged
+PT00218,60+,Male,Paediatrics,Routine Check-up,3/27/2025,New,7:51,8:04,13,5,Admitted
+PT00219,18-29,Female,Maternity,Antenatal Care,3/16/2025,Follow-up,10:09,10:54,45,2,Admitted
+PT00220,30-44,Female,Dermatology,Skin Treatment,6/26/2025,Follow-up,12:45,12:59,14,4,Discharged
+PT00221,0-17,Female,Emergency,Urgent Treatment,1/29/2025,Emergency,13:08,13:35,27,5,Discharged
+PT00222,30-44,Female,Emergency,Urgent Treatment,2/22/2025,New,11:03,11:30,27,3,Discharged
+PT00223,0-17,Female,Surgery,Pre-operative Review,1/4/2025,New,7:28,8:03,35,5,Referred
+PT00224,30-44,Female,Dental,Tooth Extraction,12/31/2025,Follow-up,11:45,12:18,33,4,Discharged
+PT00225,30-44,Female,General Medicine,Routine Check-up,8/19/2025,New,8:14,9:33,79,3,Discharged
+PT00226,60+,Male,Maternity,Obstetric Consultation,6/27/2025,Follow-up,13:35,13:53,18,3,Discharged
+PT00227,30-44,Male,Surgery,Surgical Consultation,4/29/2025,Follow-up,9:50,10:40,50,4,Referred
+PT00228,60+,Female,Emergency,Trauma Care,12/19/2025,Follow-up,13:50,14:01,11,5,Admitted
+PT00229,30-44,Female,Maternity,Obstetric Consultation,6/2/2025,Follow-up,14:56,15:53,57,4,Discharged
+PT00230,30-44,Male,Surgery,Pre-operative Review,9/6/2025,New,12:08,12:22,14,4,Discharged
+PT00231,30-44,Male,Paediatrics,Immunisation,3/5/2025,New,11:28,12:05,37,4,Discharged
+PT00232,30-44,Female,Dental,Dental Cleaning,1/26/2025,Follow-up,12:27,12:45,18,3,Discharged
+PT00233,18-29,Male,Emergency,Emergency Assessment,6/27/2025,Follow-up,7:37,7:45,8,5,Discharged
+PT00234,18-29,Female,Surgery,Surgical Consultation,1/7/2025,Follow-up,9:27,10:05,38,4,Discharged
+PT00235,45-59,Female,Maternity,Antenatal Care,11/4/2025,Emergency,11:13,11:17,4,4,Discharged
+PT00236,0-17,Female,General Medicine,Laboratory Review,3/18/2025,New,16:06,16:34,28,5,Discharged
+PT00237,30-44,Male,Orthopaedics,Bone/Joint Consultation,4/7/2025,Emergency,9:06,9:19,13,4,Discharged
+PT00238,0-17,Male,Surgery,Surgical Consultation,2/6/2025,New,15:06,15:43,37,5,Discharged
+PT00239,45-59,Female,General Medicine,Consultation,12/24/2025,Follow-up,10:27,10:43,16,4,Discharged
+PT00240,0-17,Female,General Medicine,Consultation,9/30/2025,New,11:09,11:15,6,3,Discharged
+PT00241,45-59,Male,Orthopaedics,Fracture Review,7/9/2025,Emergency,10:55,11:07,12,4,Discharged
+PT00242,30-44,Female,Surgery,Pre-operative Review,6/19/2025,New,9:15,11:30,135,3,Referred
+PT00243,18-29,Male,Dental,Dental Cleaning,7/23/2025,Follow-up,11:54,12:24,30,3,Discharged
+PT00244,30-44,Female,Cardiology,Cardiac Consultation,5/12/2025,Emergency,11:00,11:59,59,4,Discharged
+PT00245,30-44,Male,Surgery,Pre-operative Review,9/30/2025,New,10:08,10:35,27,4,Discharged
+PT00246,60+,Female,General Medicine,Consultation,1/27/2025,New,15:40,16:18,38,4,Discharged
+PT00247,60+,Male,Maternity,Postnatal Care,9/7/2025,Follow-up,11:00,11:19,19,5,Discharged
+PT00248,0-17,Female,General Medicine,Routine Check-up,3/22/2025,Emergency,10:06,10:24,18,5,Discharged
+PT00249,30-44,Female,General Medicine,Consultation,6/6/2025,Follow-up,10:22,10:45,23,4,Admitted
+PT00250,18-29,Female,Emergency,Urgent Treatment,8/29/2025,Follow-up,8:53,9:48,55,4,Discharged
+PT00251,30-44,Female,Emergency,Emergency Assessment,1/6/2025,Follow-up,10:01,10:47,46,3,Discharged
+PT00252,45-59,Female,Emergency,Urgent Treatment,7/25/2025,Follow-up,15:39,16:07,28,4,Discharged
+PT00253,18-29,Male,General Medicine,Consultation,8/12/2025,New,9:54,10:40,46,4,Discharged
+PT00254,18-29,Female,Paediatrics,Child Consultation,2/3/2025,Emergency,15:35,15:39,4,4,Referred
+PT00255,45-59,Male,Emergency,Emergency Assessment,10/4/2025,Emergency,9:36,9:58,22,3,Discharged
+PT00256,45-59,Female,Surgery,Surgical Consultation,8/31/2025,Follow-up,16:04,16:32,28,4,Discharged
+PT00257,18-29,Female,Maternity,Antenatal Care,10/31/2025,Follow-up,8:33,8:49,16,5,Referred
+PT00258,0-17,Female,Dermatology,Wound Review,9/23/2025,New,10:35,11:43,68,3,Discharged
+PT00259,30-44,Female,Surgery,Wound Dressing,5/5/2025,New,8:21,8:41,20,4,Discharged
+PT00260,30-44,Female,General Medicine,Laboratory Review,5/3/2025,New,11:52,12:03,11,5,Discharged
+PT00261,60+,Male,Emergency,Urgent Treatment,8/18/2025,New,12:30,13:30,60,3,Discharged
+PT00262,60+,Male,General Medicine,Consultation,4/14/2025,Follow-up,7:39,8:58,79,3,Discharged
+PT00263,60+,Female,Paediatrics,Child Consultation,6/11/2025,Emergency,11:54,12:05,11,4,Discharged
+PT00264,60+,Male,General Medicine,Routine Check-up,1/9/2025,Emergency,9:53,10:05,12,3,Discharged
+PT00265,45-59,Male,Paediatrics,Immunisation,3/20/2025,Follow-up,7:51,8:10,19,5,Discharged
+PT00266,30-44,Female,Dental,Dental Consultation,8/25/2025,New,9:01,9:41,40,4,Referred
+PT00267,0-17,Female,General Medicine,Consultation,11/10/2025,New,9:13,9:54,41,4,Admitted
+PT00268,45-59,Female,Paediatrics,Routine Check-up,9/21/2025,Follow-up,10:44,10:59,15,5,Discharged
+PT00269,45-59,Female,Paediatrics,Routine Check-up,12/29/2025,Follow-up,11:17,11:52,35,3,Discharged
+PT00270,60+,Male,Dental,Dental Consultation,6/24/2025,New,8:40,8:50,10,4,Discharged
+PT00271,0-17,Male,Paediatrics,Child Consultation,3/2/2025,Emergency,8:08,8:10,2,4,Discharged
+PT00272,0-17,Female,Dental,Tooth Extraction,6/27/2025,New,10:23,10:53,30,5,Discharged
+PT00273,0-17,Female,Paediatrics,Immunisation,12/29/2025,New,12:55,13:43,48,4,Discharged
+PT00274,18-29,Female,Cardiology,Cardiac Consultation,1/30/2025,New,14:20,14:36,16,4,Discharged
+PT00275,60+,Female,Surgery,Pre-operative Review,3/8/2025,Follow-up,13:32,14:19,47,4,Discharged
+PT00276,18-29,Male,Dental,Dental Consultation,8/25/2025,New,8:39,9:28,49,4,Referred
+PT00277,18-29,Male,Maternity,Antenatal Care,7/22/2025,Follow-up,12:14,12:38,24,3,Discharged
+PT00278,18-29,Female,General Medicine,Consultation,3/30/2025,Emergency,14:59,15:04,5,3,Discharged
+PT00279,30-44,Female,Orthopaedics,Physiotherapy,8/12/2025,Follow-up,9:34,10:51,77,4,Discharged
+PT00280,60+,Female,Eye Clinic,Vision Screening,1/22/2025,New,8:29,8:51,22,2,Discharged
+PT00281,60+,Male,General Medicine,Laboratory Review,8/12/2025,Follow-up,14:18,15:10,52,4,Discharged
+PT00282,45-59,Male,Surgery,Pre-operative Review,3/11/2025,Follow-up,13:07,14:57,110,4,Discharged
+PT00283,30-44,Female,Emergency,Urgent Treatment,6/17/2025,New,12:55,13:03,8,4,Referred
+PT00284,45-59,Male,Emergency,Emergency Assessment,2/8/2025,Emergency,14:30,14:34,4,4,Discharged
+PT00285,18-29,Female,Emergency,Emergency Assessment,2/13/2025,Emergency,9:21,9:33,12,5,Discharged
+PT00286,45-59,Male,Paediatrics,Immunisation,3/29/2025,New,10:32,11:17,45,3,Discharged
+PT00287,60+,Male,Eye Clinic,Eye Examination,4/19/2025,Emergency,13:08,13:14,6,5,Discharged
+PT00288,45-59,Male,Orthopaedics,Physiotherapy,1/24/2025,New,16:44,17:08,24,3,Discharged
+PT00289,18-29,Female,Maternity,Obstetric Consultation,1/6/2025,Follow-up,15:06,16:08,62,4,Discharged
+PT00290,60+,Male,Dental,Tooth Extraction,7/24/2025,New,12:32,13:01,29,5,Discharged
+PT00291,0-17,Female,Maternity,Postnatal Care,12/12/2025,Follow-up,8:04,8:24,20,3,Discharged
+PT00292,0-17,Female,Maternity,Antenatal Care,10/26/2025,New,9:54,10:50,56,4,Referred
+PT00293,30-44,Female,General Medicine,Consultation,8/8/2025,Emergency,7:37,8:00,23,3,Discharged
+PT00294,60+,Male,Paediatrics,Immunisation,4/6/2025,Follow-up,14:20,14:33,13,5,Discharged
+PT00295,60+,Male,Paediatrics,Routine Check-up,10/24/2025,Follow-up,16:40,16:56,16,5,Discharged
+PT00296,30-44,Female,Maternity,Postnatal Care,3/3/2025,Follow-up,10:58,11:13,15,4,Discharged
+PT00297,30-44,Female,Dental,Dental Cleaning,4/7/2025,Follow-up,7:59,9:14,75,4,Discharged
+PT00298,30-44,Male,Maternity,Postnatal Care,4/8/2025,Follow-up,10:35,11:08,33,4,Referred
+PT00299,45-59,Male,General Medicine,Consultation,9/15/2025,New,12:09,13:26,77,4,Discharged
+PT00300,0-17,Female,Emergency,Urgent Treatment,7/14/2025,Follow-up,8:34,8:55,21,5,Discharged
+PT00301,60+,Male,Surgery,Wound Dressing,6/7/2025,New,9:38,10:42,64,3,Discharged
+PT00302,45-59,Male,Paediatrics,Child Consultation,3/29/2025,Emergency,13:39,14:06,27,4,Discharged
+PT00303,45-59,Female,Eye Clinic,Eye Treatment,12/13/2025,New,11:47,12:11,24,5,Discharged
+PT00304,18-29,Female,Maternity,Antenatal Care,5/24/2025,Emergency,8:09,8:32,23,4,Discharged
+PT00305,45-59,Male,General Medicine,Laboratory Review,9/13/2025,New,10:43,11:40,57,4,Discharged
+PT00306,45-59,Female,Dental,Dental Consultation,10/3/2025,New,15:41,16:07,26,4,Discharged
+PT00307,18-29,Female,General Medicine,Laboratory Review,10/23/2025,Follow-up,10:03,10:21,18,4,Discharged
+PT00308,18-29,Female,General Medicine,Consultation,11/7/2025,Follow-up,8:21,8:40,19,5,Discharged
+PT00309,45-59,Female,Orthopaedics,Physiotherapy,12/27/2025,New,10:43,11:27,44,4,Discharged
+PT00310,60+,Female,Eye Clinic,Vision Screening,12/4/2025,Follow-up,8:01,8:22,21,5,Discharged
+PT00311,30-44,Male,Emergency,Urgent Treatment,11/26/2025,New,13:11,13:21,10,5,Discharged
+PT00312,60+,Female,Emergency,Urgent Treatment,11/18/2025,Follow-up,16:32,16:53,21,4,Discharged
+PT00313,30-44,Female,Paediatrics,Routine Check-up,1/20/2025,New,9:19,9:38,19,3,Discharged
+PT00314,60+,Female,Paediatrics,Immunisation,5/6/2025,Follow-up,9:55,10:34,39,4,Discharged
+PT00315,18-29,Female,Paediatrics,Immunisation,6/28/2025,New,8:31,9:28,57,3,Discharged
+PT00316,30-44,Male,Surgery,Pre-operative Review,3/29/2025,New,8:38,9:30,52,4,Discharged
+PT00317,60+,Female,Surgery,Wound Dressing,7/15/2025,Follow-up,13:30,15:18,108,4,Discharged
+PT00318,0-17,Male,Cardiology,ECG Review,12/8/2025,New,7:27,7:42,15,5,Discharged
+PT00319,45-59,Female,General Medicine,Laboratory Review,11/12/2025,Emergency,8:14,8:29,15,5,Discharged
+PT00320,30-44,Female,General Medicine,Routine Check-up,10/2/2025,Follow-up,8:18,8:54,36,3,Referred
+PT00321,18-29,Female,Maternity,Antenatal Care,10/1/2025,New,10:27,11:42,75,4,Admitted
+PT00322,45-59,Female,Maternity,Antenatal Care,1/24/2025,Follow-up,9:31,10:19,48,4,Discharged
+PT00323,18-29,Female,Surgery,Pre-operative Review,3/21/2025,Follow-up,14:57,16:52,115,2,Discharged
+PT00324,60+,Male,Dental,Dental Cleaning,6/2/2025,New,15:55,16:29,34,4,Discharged
+PT00325,30-44,Female,Emergency,Trauma Care,5/23/2025,New,15:25,15:50,25,3,Admitted
+PT00326,0-17,Male,Maternity,Antenatal Care,2/5/2025,New,7:02,7:29,27,4,Referred
+PT00327,45-59,Male,Dental,Dental Cleaning,10/18/2025,New,13:24,14:03,39,3,Discharged
+PT00328,45-59,Female,General Medicine,Consultation,9/23/2025,New,8:13,9:06,53,3,Referred
+PT00329,60+,Female,Dental,Tooth Extraction,2/20/2025,New,13:00,13:29,29,4,Discharged
+PT00330,30-44,Female,Surgery,Wound Dressing,11/23/2025,Emergency,12:44,13:01,17,4,Referred
+PT00331,30-44,Male,Surgery,Pre-operative Review,1/14/2025,Follow-up,11:26,13:21,115,3,Discharged
+PT00332,18-29,Male,Dental,Tooth Extraction,7/12/2025,Follow-up,8:12,8:19,7,4,Referred
+PT00333,45-59,Male,Paediatrics,Child Consultation,9/22/2025,New,10:44,11:02,18,5,Discharged
+PT00334,30-44,Male,Paediatrics,Immunisation,1/11/2025,Follow-up,10:59,11:12,13,4,Discharged
+PT00335,30-44,Female,Emergency,Urgent Treatment,1/30/2025,New,10:43,11:21,38,5,Discharged
+PT00336,18-29,Female,Maternity,Postnatal Care,7/10/2025,Follow-up,12:39,13:22,43,4,Discharged
+PT00337,30-44,Male,Eye Clinic,Eye Examination,4/18/2025,New,11:42,11:53,11,4,Discharged
+PT00338,0-17,Male,Dental,Tooth Extraction,7/29/2025,Emergency,8:12,8:29,17,4,Discharged
+PT00339,45-59,Female,Dermatology,Wound Review,10/8/2025,Follow-up,10:04,10:31,27,4,Discharged
+PT00340,0-17,Female,Eye Clinic,Eye Treatment,6/18/2025,Follow-up,10:23,10:36,13,4,Discharged
+PT00341,30-44,Female,General Medicine,Consultation,6/11/2025,Follow-up,10:44,11:20,36,3,Referred
+PT00342,0-17,Male,General Medicine,Consultation,11/28/2025,Emergency,16:25,17:01,36,4,Discharged
+PT00343,60+,Female,Orthopaedics,Physiotherapy,11/28/2025,Follow-up,9:31,11:03,92,3,Discharged
+PT00344,0-17,Female,Orthopaedics,Bone/Joint Consultation,1/5/2025,Follow-up,11:36,12:06,30,4,Discharged
+PT00345,30-44,Female,General Medicine,Routine Check-up,8/25/2025,Follow-up,15:10,16:16,66,3,Discharged
+PT00346,18-29,Female,General Medicine,Laboratory Review,12/10/2025,Follow-up,14:37,15:45,68,4,Discharged
+PT00347,60+,Female,Emergency,Trauma Care,6/5/2025,Follow-up,10:45,10:50,5,4,Referred
+PT00348,0-17,Female,General Medicine,Consultation,2/13/2025,Follow-up,13:22,13:58,36,3,Referred
+PT00349,30-44,Female,Surgery,Surgical Consultation,8/27/2025,New,13:43,13:48,5,5,Admitted
+PT00350,60+,Male,Surgery,Surgical Consultation,3/25/2025,Follow-up,9:34,9:56,22,4,Discharged
+PT00351,30-44,Male,Emergency,Emergency Assessment,9/13/2025,Follow-up,8:38,9:10,32,3,Discharged
+PT00352,45-59,Male,Emergency,Trauma Care,11/18/2025,Follow-up,13:37,14:08,31,3,Discharged
+PT00353,30-44,Male,Eye Clinic,Eye Examination,6/10/2025,New,11:10,11:16,6,4,Admitted
+PT00354,30-44,Female,Maternity,Obstetric Consultation,9/24/2025,Follow-up,8:51,9:12,21,5,Referred
+PT00355,60+,Male,Maternity,Antenatal Care,4/11/2025,Follow-up,13:18,13:46,28,5,Discharged
+PT00356,60+,Male,General Medicine,Laboratory Review,3/6/2025,Emergency,9:09,9:33,24,5,Discharged
+PT00357,60+,Male,Emergency,Urgent Treatment,11/7/2025,New,10:38,11:07,29,5,Discharged
+PT00358,30-44,Female,Dermatology,Wound Review,1/26/2025,Follow-up,9:53,10:48,55,3,Discharged
+PT00359,0-17,Male,Emergency,Trauma Care,4/13/2025,New,12:42,13:13,31,4,Discharged
+PT00360,45-59,Male,General Medicine,Consultation,6/18/2025,Follow-up,14:06,14:34,28,5,Discharged
+PT00361,18-29,Male,Orthopaedics,Bone/Joint Consultation,3/21/2025,Emergency,7:56,8:13,17,5,Discharged
+PT00362,18-29,Male,Emergency,Urgent Treatment,3/1/2025,New,12:35,12:47,12,5,Discharged
+PT00363,18-29,Female,Dental,Dental Consultation,1/26/2025,Follow-up,10:25,10:44,19,4,Discharged
+PT00364,60+,Female,Paediatrics,Child Consultation,5/27/2025,Follow-up,11:18,11:45,27,4,Admitted
+PT00365,45-59,Female,Cardiology,Blood Pressure Review,5/15/2025,Follow-up,15:34,15:41,7,4,Discharged
+PT00366,45-59,Female,Orthopaedics,Physiotherapy,2/3/2025,Follow-up,11:51,12:37,46,4,Discharged
+PT00367,30-44,Female,Maternity,Postnatal Care,8/6/2025,Follow-up,11:03,11:25,22,3,Discharged
+PT00368,60+,Male,Eye Clinic,Vision Screening,7/27/2025,Follow-up,12:30,12:51,21,5,Discharged
+PT00369,30-44,Male,Dermatology,Skin Consultation,11/27/2025,New,7:25,8:22,57,3,Admitted
+PT00370,0-17,Male,Maternity,Obstetric Consultation,4/5/2025,New,12:06,12:24,18,5,Discharged
+PT00371,30-44,Male,Paediatrics,Routine Check-up,4/3/2025,New,12:57,13:25,28,3,Discharged
+PT00372,30-44,Female,General Medicine,Consultation,9/22/2025,Follow-up,14:58,15:44,46,3,Discharged
+PT00373,0-17,Female,General Medicine,Routine Check-up,4/15/2025,New,14:19,14:47,28,4,Discharged
+PT00374,18-29,Female,Paediatrics,Immunisation,3/27/2025,Follow-up,16:37,17:44,67,3,Referred
+PT00375,45-59,Female,Emergency,Urgent Treatment,5/13/2025,New,9:51,10:32,41,5,Discharged
+PT00376,30-44,Male,Surgery,Wound Dressing,7/24/2025,Follow-up,10:57,11:27,30,3,Discharged
+PT00377,18-29,Male,Paediatrics,Immunisation,7/16/2025,Follow-up,10:54,11:09,15,3,Discharged
+PT00378,0-17,Male,Paediatrics,Child Consultation,8/17/2025,Follow-up,11:02,12:59,117,5,Discharged
+PT00379,60+,Female,Dermatology,Wound Review,1/9/2025,Follow-up,11:05,11:09,4,4,Referred
+PT00380,0-17,Female,Surgery,Wound Dressing,10/3/2025,New,9:39,11:05,86,2,Discharged
+PT00381,60+,Male,Orthopaedics,Fracture Review,12/31/2025,New,9:25,9:48,23,4,Discharged
+PT00382,0-17,Male,General Medicine,Consultation,2/4/2025,New,9:30,10:06,36,4,Discharged
+PT00383,60+,Female,Emergency,Trauma Care,4/28/2025,Follow-up,12:02,12:07,5,4,Referred
+PT00384,30-44,Female,Paediatrics,Child Consultation,8/3/2025,Follow-up,11:52,12:20,28,3,Discharged
+PT00385,45-59,Female,Dermatology,Skin Treatment,10/20/2025,Follow-up,15:07,15:21,14,5,Discharged
+PT00386,30-44,Female,Maternity,Antenatal Care,4/5/2025,Emergency,16:06,16:18,12,4,Discharged
+PT00387,18-29,Female,Orthopaedics,Physiotherapy,6/13/2025,Emergency,14:38,14:55,17,5,Referred
+PT00388,60+,Female,Surgery,Wound Dressing,5/30/2025,Follow-up,13:33,15:08,95,4,Discharged
+PT00389,30-44,Male,Dental,Dental Cleaning,3/4/2025,New,9:00,9:26,26,4,Discharged
+PT00390,60+,Female,Orthopaedics,Fracture Review,12/21/2025,New,9:17,9:44,27,4,Discharged
+PT00391,18-29,Male,General Medicine,Consultation,9/9/2025,Emergency,11:22,11:46,24,3,Discharged
+PT00392,18-29,Male,Emergency,Emergency Assessment,8/29/2025,Follow-up,8:22,8:40,18,4,Admitted
+PT00393,18-29,Female,Maternity,Antenatal Care,6/27/2025,Follow-up,10:22,12:03,101,3,Referred
+PT00394,30-44,Female,Emergency,Emergency Assessment,1/22/2025,Follow-up,11:47,11:54,7,3,Discharged
+PT00395,60+,Female,Surgery,Pre-operative Review,5/23/2025,Follow-up,8:53,9:17,24,4,Discharged
+PT00396,30-44,Male,Surgery,Surgical Consultation,9/9/2025,New,7:09,8:12,63,3,Discharged
+PT00397,30-44,Male,General Medicine,Laboratory Review,9/15/2025,Follow-up,8:38,9:08,30,5,Discharged
+PT00398,45-59,Female,Paediatrics,Routine Check-up,12/12/2025,Emergency,11:47,12:35,48,3,Discharged
+PT00399,0-17,Female,Emergency,Urgent Treatment,5/22/2025,Follow-up,13:09,13:23,14,4,Referred
+PT00400,0-17,Female,Maternity,Obstetric Consultation,3/17/2025,New,10:00,10:18,18,5,Discharged
+PT00401,45-59,Male,Surgery,Pre-operative Review,5/9/2025,New,10:32,10:50,18,5,Admitted
+PT00402,18-29,Female,Emergency,Trauma Care,8/25/2025,Emergency,10:28,10:42,14,4,Discharged
+PT00403,30-44,Male,Eye Clinic,Eye Examination,11/3/2025,New,15:23,15:31,8,4,Discharged
+PT00404,60+,Female,General Medicine,Consultation,5/30/2025,Emergency,8:11,9:02,51,5,Discharged
+PT00405,60+,Male,Surgery,Pre-operative Review,7/28/2025,Emergency,7:09,7:20,11,4,Discharged
+PT00406,30-44,Female,Surgery,Wound Dressing,3/26/2025,New,13:06,14:02,56,4,Referred
+PT00407,45-59,Male,Dental,Tooth Extraction,4/21/2025,Follow-up,8:09,8:54,45,3,Discharged
+PT00408,18-29,Female,Paediatrics,Routine Check-up,11/29/2025,Follow-up,11:07,11:52,45,4,Discharged
+PT00409,0-17,Male,General Medicine,Routine Check-up,11/15/2025,Follow-up,13:50,14:44,54,4,Discharged
+PT00410,30-44,Female,Emergency,Urgent Treatment,5/7/2025,Follow-up,8:53,8:57,4,4,Discharged
+PT00411,45-59,Male,Surgery,Wound Dressing,1/18/2025,Follow-up,9:35,10:12,37,4,Discharged
+PT00412,30-44,Male,General Medicine,Consultation,3/17/2025,New,15:17,16:16,59,4,Discharged
+PT00413,45-59,Male,Maternity,Obstetric Consultation,9/23/2025,New,14:57,15:35,38,5,Discharged
+PT00414,18-29,Female,Surgery,Surgical Consultation,6/29/2025,New,9:12,9:38,26,4,Discharged
+PT00415,60+,Male,General Medicine,Routine Check-up,2/27/2025,New,14:56,15:27,31,4,Discharged
+PT00416,0-17,Male,Maternity,Antenatal Care,12/3/2025,Follow-up,14:36,14:47,11,3,Discharged
+PT00417,60+,Female,Orthopaedics,Bone/Joint Consultation,9/6/2025,New,7:58,8:21,23,3,Discharged
+PT00418,60+,Male,Dermatology,Wound Review,10/7/2025,Follow-up,9:37,9:50,13,4,Referred
+PT00419,45-59,Female,Dental,Dental Consultation,7/31/2025,Emergency,13:33,13:42,9,4,Admitted
+PT00420,45-59,Female,Emergency,Trauma Care,12/22/2025,New,13:29,13:33,4,5,Discharged
+PT00421,45-59,Male,Emergency,Trauma Care,1/8/2025,New,12:21,12:51,30,4,Discharged
+PT00422,45-59,Male,Dental,Dental Cleaning,5/23/2025,Follow-up,8:25,8:55,30,4,Discharged
+PT00423,60+,Female,Emergency,Urgent Treatment,1/21/2025,New,12:37,13:15,38,4,Referred
+PT00424,45-59,Male,Cardiology,Cardiac Consultation,1/13/2025,Follow-up,13:47,14:28,41,4,Discharged
+PT00425,30-44,Male,Emergency,Emergency Assessment,3/26/2025,New,13:16,13:22,6,5,Discharged
+PT00426,30-44,Female,Emergency,Trauma Care,5/29/2025,Emergency,9:53,9:59,6,3,Discharged
+PT00427,30-44,Female,Surgery,Surgical Consultation,9/4/2025,Emergency,9:19,10:04,45,4,Discharged
+PT00428,18-29,Female,Orthopaedics,Bone/Joint Consultation,7/15/2025,Emergency,16:11,16:46,35,4,Discharged
+PT00429,45-59,Female,Emergency,Urgent Treatment,6/6/2025,Emergency,11:31,11:43,12,4,Referred
+PT00430,30-44,Female,General Medicine,Consultation,11/9/2025,Emergency,8:59,9:21,22,5,Discharged
+PT00431,60+,Female,Orthopaedics,Bone/Joint Consultation,9/17/2025,Emergency,13:53,14:13,20,4,Discharged
+PT00432,30-44,Female,Maternity,Obstetric Consultation,6/23/2025,New,8:48,9:39,51,5,Discharged
+PT00433,18-29,Female,Eye Clinic,Eye Examination,1/11/2025,Emergency,7:31,8:02,31,4,Discharged
+PT00434,30-44,Female,Cardiology,Blood Pressure Review,10/20/2025,Follow-up,8:10,8:42,32,2,Referred
+PT00435,18-29,Female,Paediatrics,Child Consultation,6/24/2025,Emergency,10:57,11:20,23,4,Discharged
+PT00436,45-59,Male,General Medicine,Laboratory Review,10/21/2025,Emergency,13:21,14:01,40,4,Discharged
+PT00437,30-44,Female,Orthopaedics,Bone/Joint Consultation,2/2/2025,Follow-up,8:26,9:06,40,4,Discharged
+PT00438,0-17,Female,General Medicine,Routine Check-up,2/22/2025,New,16:17,16:37,20,5,Discharged
+PT00439,18-29,Female,General Medicine,Laboratory Review,1/6/2025,Follow-up,12:56,13:25,29,4,Discharged
+PT00440,18-29,Female,Surgery,Wound Dressing,2/24/2025,Follow-up,13:42,13:59,17,4,Referred
+PT00441,45-59,Male,Dermatology,Skin Consultation,1/30/2025,New,10:50,10:57,7,4,Discharged
+PT00442,45-59,Female,Surgery,Surgical Consultation,8/5/2025,New,10:15,10:57,42,4,Discharged
+PT00443,45-59,Female,General Medicine,Laboratory Review,4/9/2025,Emergency,10:30,10:56,26,4,Discharged
+PT00444,45-59,Female,Paediatrics,Child Consultation,1/10/2025,Follow-up,13:23,13:43,20,4,Discharged
+PT00445,45-59,Female,Surgery,Surgical Consultation,4/15/2025,Emergency,12:56,13:25,29,3,Discharged
+PT00446,60+,Female,Maternity,Obstetric Consultation,10/29/2025,Follow-up,8:08,9:29,81,4,Discharged
+PT00447,0-17,Male,Eye Clinic,Eye Examination,6/27/2025,Follow-up,12:03,12:11,8,4,Discharged
+PT00448,0-17,Female,Maternity,Antenatal Care,9/3/2025,Follow-up,7:13,7:46,33,4,Discharged
+PT00449,30-44,Female,Surgery,Pre-operative Review,1/31/2025,Follow-up,13:37,14:19,42,3,Referred
+PT00450,30-44,Male,Eye Clinic,Eye Examination,8/12/2025,New,12:31,13:00,29,3,Discharged
+PT00451,60+,Male,Paediatrics,Routine Check-up,5/2/2025,Follow-up,9:34,10:19,45,4,Admitted
+PT00452,18-29,Male,General Medicine,Consultation,10/9/2025,Follow-up,14:55,15:15,20,5,Discharged
+PT00453,18-29,Male,General Medicine,Routine Check-up,7/9/2025,New,8:22,9:06,44,4,Discharged
+PT00454,30-44,Male,General Medicine,Laboratory Review,10/19/2025,Emergency,12:39,13:14,35,3,Discharged
+PT00455,60+,Female,Dental,Tooth Extraction,8/22/2025,Follow-up,8:38,8:54,16,5,Discharged
+PT00456,30-44,Female,Emergency,Trauma Care,8/29/2025,Follow-up,11:19,11:43,24,4,Discharged
+PT00457,45-59,Male,General Medicine,Routine Check-up,12/13/2025,New,15:44,16:00,16,4,Discharged
+PT00458,60+,Female,Paediatrics,Immunisation,7/26/2025,New,14:01,15:03,62,4,Discharged
+PT00459,0-17,Female,Orthopaedics,Bone/Joint Consultation,5/19/2025,Emergency,15:34,15:48,14,4,Discharged
+PT00460,18-29,Female,Surgery,Pre-operative Review,2/25/2025,Follow-up,12:29,14:35,126,4,Discharged
+PT00461,18-29,Female,General Medicine,Routine Check-up,10/26/2025,Follow-up,12:12,13:14,62,4,Discharged
+PT00462,45-59,Female,Eye Clinic,Vision Screening,12/4/2025,New,14:18,14:33,15,4,Discharged
+PT00463,18-29,Male,Dental,Dental Consultation,4/26/2025,Follow-up,10:21,10:33,12,5,Discharged
+PT00464,45-59,Female,Orthopaedics,Fracture Review,8/20/2025,Follow-up,12:18,13:42,84,4,Discharged
+PT00465,18-29,Male,Surgery,Surgical Consultation,9/4/2025,Emergency,9:17,9:24,7,4,Discharged
+PT00466,45-59,Male,Maternity,Postnatal Care,3/31/2025,New,14:45,15:26,41,5,Discharged
+PT00467,45-59,Female,Paediatrics,Child Consultation,3/18/2025,Follow-up,9:13,9:59,46,4,Admitted
+PT00468,60+,Female,Eye Clinic,Vision Screening,6/11/2025,Follow-up,14:27,14:51,24,4,Discharged
+PT00469,45-59,Female,General Medicine,Consultation,12/30/2025,Follow-up,10:12,10:25,13,5,Discharged
+PT00470,30-44,Female,Surgery,Pre-operative Review,8/7/2025,Follow-up,8:00,8:44,44,4,Referred
+PT00471,30-44,Male,Maternity,Antenatal Care,10/14/2025,Follow-up,14:28,14:43,15,5,Discharged
+PT00472,18-29,Male,Surgery,Surgical Consultation,9/7/2025,New,12:09,12:56,47,3,Discharged
+PT00473,60+,Male,Dermatology,Skin Treatment,8/26/2025,Emergency,8:16,8:49,33,4,Discharged
+PT00474,45-59,Female,Maternity,Obstetric Consultation,4/7/2025,New,8:54,9:24,30,4,Discharged
+PT00475,30-44,Female,General Medicine,Consultation,3/19/2025,Follow-up,8:46,9:58,72,4,Discharged
+PT00476,45-59,Male,Surgery,Surgical Consultation,9/14/2025,Follow-up,7:20,7:49,29,5,Discharged
+PT00477,60+,Female,Orthopaedics,Physiotherapy,5/9/2025,Emergency,12:38,12:48,10,4,Discharged
+PT00478,60+,Female,Eye Clinic,Eye Treatment,8/13/2025,New,12:18,12:23,5,3,Discharged
+PT00479,0-17,Female,Eye Clinic,Vision Screening,9/5/2025,New,9:57,10:32,35,5,Discharged
+PT00480,0-17,Female,Surgery,Pre-operative Review,5/25/2025,New,8:00,8:58,58,4,Discharged
+PT00481,18-29,Female,Emergency,Emergency Assessment,9/12/2025,New,8:11,8:21,10,4,Discharged
+PT00482,45-59,Male,Dental,Tooth Extraction,6/4/2025,Follow-up,11:12,11:51,39,3,Discharged
+PT00483,45-59,Male,General Medicine,Routine Check-up,10/1/2025,Emergency,10:03,10:28,25,5,Discharged
+PT00484,30-44,Male,Orthopaedics,Fracture Review,12/11/2025,New,8:54,9:51,57,3,Discharged
+PT00485,30-44,Female,Surgery,Pre-operative Review,10/4/2025,Emergency,16:26,16:52,26,4,Discharged
+PT00486,0-17,Male,Paediatrics,Child Consultation,6/19/2025,New,10:11,10:37,26,5,Discharged
+PT00487,0-17,Female,Eye Clinic,Eye Examination,4/20/2025,Follow-up,16:59,17:10,11,5,Referred
+PT00488,18-29,Male,Cardiology,Cardiac Consultation,5/23/2025,Follow-up,8:46,9:00,14,4,Discharged
+PT00489,30-44,Female,Emergency,Urgent Treatment,7/29/2025,Emergency,14:59,15:14,15,4,Discharged
+PT00490,30-44,Male,Emergency,Urgent Treatment,7/19/2025,New,14:40,14:49,9,4,Discharged
+PT00491,30-44,Female,Emergency,Urgent Treatment,7/23/2025,Follow-up,14:21,15:06,45,5,Discharged
+PT00492,30-44,Female,Eye Clinic,Eye Examination,7/6/2025,Follow-up,9:27,9:36,9,4,Discharged
+PT00493,60+,Female,Dermatology,Skin Treatment,12/23/2025,Follow-up,7:19,7:47,28,3,Discharged
+PT00494,30-44,Male,Emergency,Trauma Care,9/17/2025,Follow-up,10:25,11:12,47,3,Discharged
+PT00495,45-59,Female,Paediatrics,Routine Check-up,7/6/2025,Follow-up,15:32,15:56,24,4,Discharged
+PT00496,45-59,Male,Eye Clinic,Vision Screening,1/2/2025,Emergency,11:13,11:21,8,3,Discharged
+PT00497,30-44,Female,Dental,Tooth Extraction,6/22/2025,Emergency,10:26,10:52,26,5,Discharged
+PT00498,60+,Male,General Medicine,Routine Check-up,11/23/2025,Follow-up,9:52,10:28,36,5,Referred
+PT00499,45-59,Female,Dermatology,Skin Consultation,5/10/2025,New,12:11,12:40,29,5,Discharged
+PT00500,0-17,Male,Paediatrics,Immunisation,1/22/2025,New,11:47,12:50,63,4,Referred
+PT00501,30-44,Male,Emergency,Urgent Treatment,12/11/2025,Follow-up,12:40,13:02,22,4,Discharged
+PT00502,60+,Male,Paediatrics,Routine Check-up,4/12/2025,Follow-up,11:05,11:46,41,4,Discharged
+PT00503,18-29,Male,Paediatrics,Routine Check-up,6/4/2025,Follow-up,11:09,11:50,41,5,Discharged
+PT00504,45-59,Female,Cardiology,Blood Pressure Review,4/30/2025,New,10:56,13:35,159,4,Discharged
+PT00505,45-59,Male,General Medicine,Laboratory Review,4/17/2025,Follow-up,8:14,9:01,47,4,Discharged
+PT00506,30-44,Female,General Medicine,Laboratory Review,7/4/2025,Follow-up,10:39,11:03,24,4,Discharged
+PT00507,18-29,Male,Dental,Dental Cleaning,9/23/2025,New,15:32,15:40,8,4,Referred
+PT00508,30-44,Female,Maternity,Obstetric Consultation,6/12/2025,Emergency,7:15,7:22,7,5,Referred
+PT00509,60+,Female,General Medicine,Routine Check-up,10/31/2025,Follow-up,10:59,12:10,71,4,Referred
+PT00510,0-17,Female,Dermatology,Skin Consultation,6/27/2025,New,15:58,16:10,12,4,Referred
+PT00511,18-29,Male,Eye Clinic,Eye Treatment,4/16/2025,Follow-up,7:49,7:55,6,4,Discharged
+PT00512,60+,Male,Cardiology,ECG Review,5/19/2025,Follow-up,9:09,11:13,124,3,Admitted
+PT00513,60+,Female,Surgery,Pre-operative Review,11/30/2025,New,11:44,11:56,12,4,Discharged
+PT00514,0-17,Male,Paediatrics,Routine Check-up,1/24/2025,New,7:07,7:37,30,4,Discharged
+PT00515,45-59,Female,Maternity,Obstetric Consultation,10/12/2025,Follow-up,15:07,15:22,15,5,Referred
+PT00516,60+,Female,Paediatrics,Immunisation,3/18/2025,New,13:53,14:58,65,4,Admitted
+PT00517,60+,Male,Paediatrics,Immunisation,10/27/2025,New,11:17,12:13,56,4,Discharged
+PT00518,0-17,Male,General Medicine,Consultation,12/29/2025,New,7:42,8:12,30,4,Discharged
+PT00519,60+,Female,Paediatrics,Child Consultation,2/21/2025,Follow-up,14:30,15:07,37,4,Discharged
+PT00520,18-29,Male,Paediatrics,Immunisation,7/17/2025,Follow-up,11:37,12:40,63,4,Discharged
+PT00521,30-44,Female,Paediatrics,Child Consultation,8/24/2025,New,15:10,15:22,12,5,Discharged
+PT00522,30-44,Female,Surgery,Pre-operative Review,11/15/2025,New,7:56,9:27,91,3,Discharged
+PT00523,18-29,Male,General Medicine,Laboratory Review,9/9/2025,Follow-up,16:53,17:16,23,5,Referred
+PT00524,0-17,Male,Paediatrics,Immunisation,4/14/2025,Follow-up,8:35,9:03,28,5,Discharged
+PT00525,45-59,Female,General Medicine,Consultation,4/17/2025,Follow-up,15:46,16:14,28,5,Discharged
+PT00526,60+,Female,General Medicine,Routine Check-up,12/30/2025,Emergency,9:52,11:47,115,2,Discharged
+PT00527,60+,Female,Eye Clinic,Vision Screening,12/13/2025,Follow-up,10:32,11:40,68,4,Discharged
+PT00528,45-59,Male,Dental,Dental Cleaning,1/22/2025,New,10:31,11:21,50,3,Discharged
+PT00529,0-17,Female,Emergency,Urgent Treatment,9/2/2025,New,13:52,14:01,9,5,Discharged
+PT00530,45-59,Female,Surgery,Pre-operative Review,11/24/2025,Follow-up,10:20,11:16,56,4,Discharged
+PT00531,60+,Female,Paediatrics,Child Consultation,5/29/2025,Follow-up,11:34,11:47,13,2,Discharged
+PT00532,45-59,Male,Paediatrics,Routine Check-up,1/13/2025,New,14:21,15:11,50,4,Discharged
+PT00533,45-59,Male,Paediatrics,Routine Check-up,11/20/2025,New,7:33,7:46,13,4,Admitted
+PT00534,18-29,Female,General Medicine,Consultation,3/28/2025,New,10:00,10:29,29,4,Discharged
+PT00535,18-29,Female,Maternity,Obstetric Consultation,3/13/2025,New,8:29,9:17,48,4,Referred
+PT00536,60+,Female,Maternity,Obstetric Consultation,3/25/2025,Follow-up,16:57,17:28,31,5,Referred
+PT00537,60+,Male,General Medicine,Consultation,6/2/2025,Emergency,10:04,10:41,37,4,Discharged
+PT00538,30-44,Male,Maternity,Antenatal Care,12/16/2025,New,10:58,12:41,103,4,Discharged
+PT00539,18-29,Female,Maternity,Obstetric Consultation,9/24/2025,Emergency,11:13,11:50,37,3,Discharged
+PT00540,30-44,Female,General Medicine,Laboratory Review,10/4/2025,Emergency,13:15,13:39,24,4,Discharged
+PT00541,18-29,Male,General Medicine,Consultation,2/6/2025,Follow-up,12:57,13:11,14,4,Discharged
+PT00542,18-29,Female,Emergency,Emergency Assessment,9/22/2025,Follow-up,13:10,13:34,24,3,Referred
+PT00543,60+,Male,Surgery,Pre-operative Review,6/5/2025,Follow-up,10:53,11:42,49,5,Referred
+PT00544,45-59,Male,Emergency,Trauma Care,5/2/2025,New,9:08,9:32,24,5,Discharged
+PT00545,30-44,Male,Paediatrics,Routine Check-up,6/17/2025,New,9:06,9:41,35,5,Discharged
+PT00546,60+,Female,Paediatrics,Immunisation,3/26/2025,Emergency,9:55,10:04,9,3,Discharged
+PT00547,45-59,Male,Paediatrics,Child Consultation,12/23/2025,Emergency,10:12,10:41,29,4,Discharged
+PT00548,45-59,Male,Paediatrics,Child Consultation,6/2/2025,New,14:59,15:24,25,4,Discharged
+PT00549,60+,Male,General Medicine,Consultation,5/5/2025,New,9:09,9:37,28,4,Discharged
+PT00550,60+,Female,General Medicine,Laboratory Review,10/15/2025,Follow-up,7:27,9:10,103,4,Discharged
+PT00551,0-17,Female,General Medicine,Consultation,11/26/2025,New,8:27,9:09,42,4,Discharged
+PT00552,30-44,Female,General Medicine,Laboratory Review,3/30/2025,Follow-up,11:07,11:19,12,5,Discharged
+PT00553,0-17,Female,Cardiology,Cardiac Consultation,12/23/2025,Follow-up,10:56,11:56,60,4,Referred
+PT00554,30-44,Male,Emergency,Emergency Assessment,1/3/2025,New,9:13,9:28,15,4,Admitted
+PT00555,18-29,Male,Surgery,Pre-operative Review,11/5/2025,Follow-up,10:44,11:14,30,3,Referred
+PT00556,45-59,Female,General Medicine,Consultation,2/9/2025,New,16:55,17:20,25,4,Referred
+PT00557,0-17,Male,Emergency,Urgent Treatment,10/22/2025,Follow-up,9:12,9:30,18,4,Discharged
+PT00558,60+,Female,Dermatology,Skin Treatment,2/1/2025,Follow-up,12:34,12:49,15,3,Referred
+PT00559,45-59,Male,Eye Clinic,Vision Screening,12/10/2025,Follow-up,8:54,9:04,10,5,Discharged
+PT00560,45-59,Female,Paediatrics,Child Consultation,10/4/2025,New,13:27,14:22,55,5,Discharged
+PT00561,45-59,Female,Emergency,Emergency Assessment,4/24/2025,New,16:09,16:35,26,4,Discharged
+PT00562,30-44,Male,Maternity,Antenatal Care,8/24/2025,New,9:17,9:53,36,4,Discharged
+PT00563,30-44,Male,Eye Clinic,Eye Treatment,10/31/2025,Follow-up,11:19,12:03,44,3,Discharged
+PT00564,45-59,Male,General Medicine,Routine Check-up,9/18/2025,Emergency,10:09,10:17,8,3,Discharged
+PT00565,30-44,Male,Surgery,Wound Dressing,2/3/2025,New,11:27,12:39,72,4,Discharged
+PT00566,60+,Male,Surgery,Surgical Consultation,2/27/2025,Follow-up,11:52,12:06,14,4,Discharged
+PT00567,0-17,Female,Surgery,Pre-operative Review,1/17/2025,New,8:59,10:02,63,3,Discharged
+PT00568,18-29,Male,Paediatrics,Child Consultation,12/3/2025,New,12:26,13:29,63,2,Discharged
+PT00569,60+,Male,General Medicine,Routine Check-up,8/9/2025,Follow-up,11:27,12:08,41,3,Discharged
+PT00570,30-44,Female,Maternity,Postnatal Care,9/16/2025,Follow-up,7:20,8:11,51,4,Discharged
+PT00571,60+,Female,General Medicine,Consultation,1/21/2025,New,8:10,8:35,25,5,Discharged
+PT00572,60+,Female,Dental,Dental Cleaning,9/17/2025,Emergency,12:44,13:17,33,5,Referred
+PT00573,60+,Male,General Medicine,Laboratory Review,4/1/2025,Follow-up,9:39,10:16,37,3,Discharged
+PT00574,0-17,Male,Maternity,Obstetric Consultation,11/13/2025,Follow-up,14:52,15:15,23,4,Discharged
+PT00575,30-44,Male,Emergency,Emergency Assessment,12/16/2025,Emergency,11:16,11:22,6,4,Discharged
+PT00576,30-44,Male,General Medicine,Routine Check-up,10/14/2025,New,8:31,8:45,14,3,Discharged
+PT00577,45-59,Female,Dental,Tooth Extraction,9/15/2025,Follow-up,11:35,13:01,86,4,Discharged
+PT00578,45-59,Male,Maternity,Postnatal Care,3/31/2025,Follow-up,14:26,15:06,40,4,Discharged
+PT00579,60+,Male,Maternity,Antenatal Care,8/17/2025,Emergency,16:42,17:02,20,5,Discharged
+PT00580,18-29,Female,Eye Clinic,Vision Screening,7/8/2025,New,8:11,8:24,13,4,Discharged
+PT00581,45-59,Male,Dental,Tooth Extraction,5/7/2025,Emergency,10:30,10:37,7,4,Discharged
+PT00582,18-29,Male,General Medicine,Routine Check-up,9/8/2025,Follow-up,11:56,12:30,34,3,Referred
+PT00583,18-29,Male,Eye Clinic,Eye Examination,10/13/2025,New,12:25,12:45,20,5,Discharged
+PT00584,30-44,Female,General Medicine,Routine Check-up,1/12/2025,New,8:25,8:41,16,5,Admitted
+PT00585,45-59,Male,General Medicine,Laboratory Review,12/6/2025,Follow-up,10:32,10:59,27,4,Referred
+PT00586,45-59,Male,Emergency,Urgent Treatment,5/24/2025,Follow-up,9:44,9:48,4,4,Discharged
+PT00587,0-17,Male,Paediatrics,Routine Check-up,12/23/2025,New,10:57,11:52,55,4,Admitted
+PT00588,0-17,Male,Dermatology,Skin Consultation,4/13/2025,New,9:48,10:48,60,4,Discharged
+PT00589,30-44,Female,Cardiology,Cardiac Consultation,5/29/2025,Follow-up,10:23,11:29,66,4,Discharged
+PT00590,30-44,Male,Orthopaedics,Fracture Review,2/5/2025,New,11:36,12:55,79,5,Discharged
+PT00591,60+,Female,Emergency,Trauma Care,10/7/2025,New,8:45,9:02,17,4,Discharged
+PT00592,18-29,Female,Orthopaedics,Fracture Review,4/28/2025,New,12:04,12:44,40,4,Discharged
+PT00593,60+,Female,Surgery,Wound Dressing,1/19/2025,Follow-up,8:58,9:38,40,3,Discharged
+PT00594,30-44,Male,General Medicine,Consultation,5/17/2025,Follow-up,10:24,11:06,42,5,Discharged
+PT00595,0-17,Female,Emergency,Trauma Care,1/24/2025,Follow-up,9:48,11:11,83,2,Discharged
+PT00596,0-17,Female,Maternity,Postnatal Care,12/30/2025,New,10:43,11:32,49,5,Referred
+PT00597,18-29,Male,General Medicine,Consultation,9/17/2025,Follow-up,11:03,11:07,4,4,Discharged
+PT00598,45-59,Male,General Medicine,Laboratory Review,9/29/2025,New,12:17,12:23,6,4,Discharged
+PT00599,60+,Female,Orthopaedics,Fracture Review,1/22/2025,Follow-up,14:31,15:28,57,4,Discharged
+PT00600,45-59,Female,General Medicine,Consultation,6/30/2025,New,11:28,12:08,40,4,Discharged
+PT00601,30-44,Male,Cardiology,Cardiac Consultation,4/5/2025,Follow-up,12:17,14:54,157,3,Discharged
+PT00602,18-29,Female,Paediatrics,Child Consultation,7/31/2025,Follow-up,14:37,14:45,8,3,Discharged
+PT00603,30-44,Male,Paediatrics,Routine Check-up,7/20/2025,New,10:13,10:21,8,4,Discharged
+PT00604,45-59,Female,General Medicine,Consultation,1/27/2025,New,15:35,16:11,36,4,Discharged
+PT00605,60+,Female,General Medicine,Consultation,3/21/2025,New,8:27,9:31,64,4,Discharged
+PT00606,18-29,Female,Maternity,Antenatal Care,4/8/2025,New,9:12,9:57,45,3,Discharged
+PT00607,0-17,Male,Surgery,Wound Dressing,9/28/2025,New,7:31,8:29,58,5,Discharged
+PT00608,18-29,Male,Emergency,Emergency Assessment,12/28/2025,New,7:28,7:44,16,4,Discharged
+PT00609,18-29,Male,Emergency,Emergency Assessment,1/10/2025,Emergency,12:38,12:48,10,3,Discharged
+PT00610,18-29,Female,General Medicine,Laboratory Review,1/15/2025,Follow-up,10:31,11:59,88,3,Discharged
+PT00611,18-29,Male,Dental,Dental Cleaning,4/3/2025,Follow-up,9:02,9:35,33,4,Referred
+PT00612,60+,Female,General Medicine,Routine Check-up,5/17/2025,Follow-up,8:30,8:33,3,4,Discharged
+PT00613,0-17,Female,Emergency,Emergency Assessment,4/20/2025,New,12:16,12:25,9,4,Discharged
+PT00614,0-17,Female,Dermatology,Skin Treatment,5/3/2025,Emergency,7:21,7:49,28,3,Admitted
+PT00615,30-44,Female,Dermatology,Skin Consultation,7/17/2025,New,8:58,9:21,23,3,Discharged
+PT00616,30-44,Female,Dental,Dental Cleaning,12/8/2025,New,11:29,11:32,3,3,Discharged
+PT00617,30-44,Female,Surgery,Pre-operative Review,12/9/2025,Follow-up,10:55,11:58,63,3,Discharged
+PT00618,18-29,Male,Eye Clinic,Eye Treatment,12/23/2025,New,7:56,8:29,33,3,Discharged
+PT00619,30-44,Male,Maternity,Antenatal Care,1/30/2025,Follow-up,9:18,11:11,113,4,Referred
+PT00620,45-59,Female,Dental,Dental Cleaning,6/29/2025,New,11:12,11:23,11,4,Discharged
+PT00621,0-17,Male,General Medicine,Routine Check-up,1/24/2025,Follow-up,10:18,10:56,38,4,Referred
+PT00622,60+,Male,Orthopaedics,Bone/Joint Consultation,11/18/2025,New,10:18,10:26,8,4,Discharged
+PT00623,0-17,Male,General Medicine,Consultation,10/26/2025,New,8:44,9:38,54,4,Discharged
+PT00624,60+,Male,Cardiology,Blood Pressure Review,1/13/2025,Follow-up,11:49,14:01,132,4,Discharged
+PT00625,18-29,Female,Emergency,Trauma Care,3/30/2025,Follow-up,9:46,10:23,37,4,Discharged
+PT00626,30-44,Female,Maternity,Postnatal Care,4/28/2025,New,7:53,8:49,56,4,Referred
+PT00627,45-59,Female,General Medicine,Laboratory Review,11/21/2025,Follow-up,12:29,13:08,39,5,Discharged
+PT00628,30-44,Female,General Medicine,Routine Check-up,8/2/2025,Follow-up,9:08,10:06,58,4,Discharged
+PT00629,0-17,Female,Maternity,Antenatal Care,1/26/2025,New,14:21,14:38,17,3,Discharged
+PT00630,18-29,Male,Orthopaedics,Physiotherapy,2/9/2025,Emergency,9:32,9:59,27,4,Discharged
+PT00631,30-44,Female,Dental,Tooth Extraction,8/16/2025,Follow-up,8:44,9:56,72,4,Discharged
+PT00632,30-44,Female,General Medicine,Laboratory Review,8/1/2025,New,10:19,10:52,33,3,Admitted
+PT00633,45-59,Male,Dental,Dental Consultation,4/3/2025,Emergency,14:26,14:40,14,4,Discharged
+PT00634,0-17,Female,General Medicine,Laboratory Review,1/2/2025,New,8:59,9:12,13,4,Discharged
+PT00635,18-29,Male,Dermatology,Skin Consultation,12/12/2025,Follow-up,12:55,13:14,19,5,Discharged
+PT00636,18-29,Female,Emergency,Trauma Care,7/9/2025,New,11:37,12:19,42,4,Discharged
+PT00637,60+,Male,Maternity,Antenatal Care,11/26/2025,Follow-up,14:23,15:37,74,4,Discharged
+PT00638,60+,Male,Orthopaedics,Fracture Review,9/28/2025,New,9:46,10:39,53,4,Discharged
+PT00639,0-17,Male,General Medicine,Routine Check-up,6/28/2025,Follow-up,10:30,10:58,28,3,Discharged
+PT00640,45-59,Male,General Medicine,Consultation,3/20/2025,New,16:38,16:44,6,4,Discharged
+PT00641,30-44,Female,Maternity,Antenatal Care,12/24/2025,Emergency,12:33,12:38,5,4,Discharged
+PT00642,60+,Female,Surgery,Wound Dressing,3/22/2025,New,12:13,13:29,76,5,Discharged
+PT00643,30-44,Female,Paediatrics,Immunisation,2/28/2025,New,8:48,9:13,25,3,Discharged
+PT00644,30-44,Female,General Medicine,Routine Check-up,7/19/2025,New,11:36,12:50,74,3,Discharged
+PT00645,30-44,Female,General Medicine,Routine Check-up,10/9/2025,New,8:08,10:16,128,2,Discharged
+PT00646,30-44,Male,Maternity,Antenatal Care,12/12/2025,New,7:30,9:11,101,4,Discharged
+PT00647,60+,Female,Surgery,Wound Dressing,10/30/2025,Follow-up,12:13,13:43,90,4,Discharged
+PT00648,45-59,Female,Paediatrics,Routine Check-up,1/7/2025,Follow-up,8:46,9:18,32,2,Admitted
+PT00649,45-59,Female,Paediatrics,Routine Check-up,7/29/2025,Emergency,9:30,9:42,12,3,Referred
+PT00650,0-17,Male,Paediatrics,Routine Check-up,10/22/2025,New,8:23,9:43,80,4,Discharged
+PT00651,30-44,Female,Emergency,Trauma Care,9/15/2025,Emergency,9:53,9:56,3,4,Discharged
+PT00652,45-59,Male,Surgery,Surgical Consultation,6/17/2025,Follow-up,10:33,10:45,12,2,Discharged
+PT00653,60+,Male,General Medicine,Laboratory Review,6/23/2025,Emergency,7:15,7:19,4,4,Referred
+PT00654,45-59,Female,Emergency,Urgent Treatment,5/31/2025,Follow-up,9:33,9:45,12,4,Referred
+PT00655,0-17,Female,Cardiology,ECG Review,10/9/2025,Follow-up,10:45,11:48,63,3,Discharged
+PT00656,60+,Female,General Medicine,Laboratory Review,2/27/2025,New,14:59,16:06,67,5,Discharged
+PT00657,30-44,Male,Dermatology,Wound Review,10/8/2025,New,9:18,9:52,34,5,Discharged
+PT00658,30-44,Male,Emergency,Emergency Assessment,10/12/2025,New,9:04,9:38,34,4,Admitted
+PT00659,0-17,Female,General Medicine,Routine Check-up,6/28/2025,Follow-up,12:33,13:53,80,4,Discharged
+PT00660,60+,Female,General Medicine,Consultation,8/17/2025,Follow-up,9:23,10:23,60,4,Discharged
+PT00661,60+,Female,Orthopaedics,Fracture Review,9/12/2025,New,15:38,15:54,16,5,Referred
+PT00662,0-17,Female,Emergency,Emergency Assessment,1/1/2025,Follow-up,16:26,16:47,21,4,Discharged
+PT00663,30-44,Male,Cardiology,Blood Pressure Review,5/26/2025,Follow-up,15:34,16:49,75,3,Discharged
+PT00664,60+,Female,General Medicine,Consultation,6/5/2025,New,8:07,8:34,27,3,Discharged
+PT00665,18-29,Female,General Medicine,Laboratory Review,5/7/2025,Emergency,11:02,11:15,13,4,Discharged
+PT00666,0-17,Female,Surgery,Wound Dressing,4/27/2025,Emergency,8:07,8:30,23,4,Discharged
+PT00667,18-29,Female,General Medicine,Laboratory Review,2/20/2025,Emergency,9:29,9:36,7,5,Discharged
+PT00668,18-29,Female,Dermatology,Wound Review,12/12/2025,New,9:52,10:38,46,3,Admitted
+PT00669,0-17,Male,Maternity,Obstetric Consultation,8/4/2025,New,12:27,12:32,5,4,Discharged
+PT00670,45-59,Female,Orthopaedics,Physiotherapy,11/12/2025,New,8:32,10:14,102,4,Discharged
+PT00671,45-59,Female,Maternity,Postnatal Care,10/12/2025,New,7:10,8:08,58,3,Discharged
+PT00672,0-17,Male,Paediatrics,Immunisation,11/13/2025,Follow-up,11:09,12:11,62,3,Discharged
+PT00673,45-59,Male,General Medicine,Routine Check-up,12/16/2025,New,12:30,12:44,14,5,Discharged
+PT00674,18-29,Male,General Medicine,Consultation,6/1/2025,New,10:41,12:05,84,4,Discharged
+PT00675,18-29,Female,Maternity,Obstetric Consultation,4/25/2025,Follow-up,9:51,10:14,23,4,Discharged
+PT00676,0-17,Female,Emergency,Emergency Assessment,7/5/2025,New,13:28,13:54,26,3,Referred
+PT00677,18-29,Female,General Medicine,Routine Check-up,4/30/2025,Emergency,9:17,10:05,48,4,Referred
+PT00678,60+,Female,Dental,Tooth Extraction,11/2/2025,New,12:17,12:59,42,5,Discharged
+PT00679,60+,Female,Emergency,Trauma Care,12/1/2025,New,13:46,14:59,73,4,Discharged
+PT00680,60+,Male,General Medicine,Laboratory Review,8/9/2025,New,13:08,13:51,43,4,Discharged
+PT00681,18-29,Male,General Medicine,Consultation,11/27/2025,Follow-up,16:01,16:09,8,4,Discharged
+PT00682,60+,Female,Dental,Tooth Extraction,11/10/2025,Follow-up,15:42,15:45,3,3,Referred
+PT00683,45-59,Male,General Medicine,Laboratory Review,12/7/2025,Follow-up,16:45,17:20,35,3,Discharged
+PT00684,18-29,Male,Orthopaedics,Bone/Joint Consultation,8/30/2025,New,11:00,12:01,61,4,Discharged
+PT00685,30-44,Female,Emergency,Emergency Assessment,9/8/2025,New,13:34,13:57,23,3,Discharged
+PT00686,30-44,Female,Orthopaedics,Physiotherapy,8/20/2025,Follow-up,11:12,11:25,13,4,Admitted
+PT00687,18-29,Male,Surgery,Wound Dressing,3/26/2025,Follow-up,8:00,8:37,37,3,Discharged
+PT00688,45-59,Male,Surgery,Wound Dressing,7/10/2025,New,9:58,10:32,34,3,Discharged
+PT00689,18-29,Male,Cardiology,ECG Review,2/24/2025,Follow-up,7:32,9:59,147,3,Admitted
+PT00690,18-29,Female,General Medicine,Laboratory Review,6/9/2025,Follow-up,8:40,9:42,62,3,Discharged
+PT00691,45-59,Male,Cardiology,Blood Pressure Review,10/27/2025,New,15:02,17:19,137,3,Discharged
+PT00692,30-44,Male,Maternity,Obstetric Consultation,12/29/2025,New,16:06,16:32,26,3,Admitted
+PT00693,30-44,Male,Dental,Tooth Extraction,3/8/2025,Follow-up,8:54,9:26,32,5,Referred
+PT00694,18-29,Female,Surgery,Wound Dressing,12/12/2025,Follow-up,10:34,11:21,47,4,Discharged
+PT00695,30-44,Female,Paediatrics,Child Consultation,6/19/2025,New,16:36,17:03,27,5,Discharged
+PT00696,30-44,Female,Dermatology,Skin Consultation,7/15/2025,Follow-up,7:11,7:50,39,4,Referred
+PT00697,60+,Female,Maternity,Obstetric Consultation,6/23/2025,New,9:48,10:50,62,4,Discharged
+PT00698,0-17,Female,General Medicine,Consultation,3/20/2025,Emergency,8:49,8:56,7,5,Discharged
+PT00699,30-44,Female,General Medicine,Consultation,4/11/2025,Follow-up,13:36,13:43,7,4,Discharged
+PT00700,30-44,Male,Surgery,Pre-operative Review,3/29/2025,Follow-up,11:48,11:59,11,5,Discharged
+PT00701,18-29,Female,Maternity,Obstetric Consultation,9/15/2025,Emergency,13:50,13:57,7,4,Discharged
+PT00702,18-29,Male,General Medicine,Consultation,12/27/2025,New,7:28,7:55,27,4,Discharged
+PT00703,60+,Male,Dental,Dental Consultation,8/22/2025,New,12:24,13:10,46,5,Discharged
+PT00704,60+,Male,General Medicine,Routine Check-up,10/4/2025,New,9:10,9:18,8,4,Discharged
+PT00705,18-29,Female,Paediatrics,Routine Check-up,3/19/2025,Emergency,10:47,11:06,19,4,Discharged
+PT00706,18-29,Male,Surgery,Wound Dressing,11/19/2025,Follow-up,7:59,8:45,46,4,Discharged
+PT00707,18-29,Female,General Medicine,Routine Check-up,4/14/2025,Follow-up,9:17,9:34,17,5,Referred
+PT00708,30-44,Male,General Medicine,Consultation,8/17/2025,Follow-up,8:48,10:19,91,4,Discharged
+PT00709,30-44,Female,Maternity,Antenatal Care,9/8/2025,New,14:06,14:41,35,4,Discharged
+PT00710,30-44,Male,General Medicine,Routine Check-up,4/9/2025,Follow-up,9:12,10:53,101,3,Referred
+PT00711,18-29,Male,General Medicine,Consultation,5/1/2025,Follow-up,9:55,10:51,56,3,Admitted
+PT00712,30-44,Female,Eye Clinic,Eye Examination,3/11/2025,Follow-up,10:26,11:04,38,3,Discharged
+PT00713,0-17,Female,General Medicine,Routine Check-up,1/21/2025,Follow-up,16:04,17:37,93,4,Referred
+PT00714,30-44,Male,Emergency,Trauma Care,6/29/2025,New,8:56,9:28,32,4,Discharged
+PT00715,18-29,Male,General Medicine,Laboratory Review,7/22/2025,Follow-up,10:45,11:25,40,5,Discharged
+PT00716,60+,Male,Dental,Dental Cleaning,11/5/2025,New,13:18,14:02,44,4,Discharged
+PT00717,45-59,Female,Dental,Dental Consultation,7/24/2025,Emergency,13:38,13:52,14,4,Admitted
+PT00718,60+,Female,Dermatology,Wound Review,1/20/2025,Follow-up,15:48,15:57,9,4,Discharged
+PT00719,0-17,Female,General Medicine,Routine Check-up,10/2/2025,New,9:14,10:11,57,3,Discharged
+PT00720,0-17,Male,Surgery,Surgical Consultation,3/31/2025,Follow-up,11:39,13:26,107,4,Discharged
+PT00721,18-29,Female,Emergency,Trauma Care,9/18/2025,New,10:00,10:38,38,4,Discharged
+PT00722,60+,Female,Dermatology,Skin Treatment,5/2/2025,Follow-up,10:48,11:26,38,3,Discharged
+PT00723,30-44,Female,Emergency,Trauma Care,12/13/2025,New,12:20,12:27,7,4,Admitted
+PT00724,60+,Female,Dental,Tooth Extraction,1/29/2025,New,9:28,9:34,6,4,Admitted
+PT00725,30-44,Female,Eye Clinic,Eye Treatment,3/26/2025,Follow-up,12:25,12:33,8,4,Discharged
+PT00726,30-44,Male,Dermatology,Skin Treatment,8/10/2025,New,9:49,10:37,48,3,Discharged
+PT00727,45-59,Male,General Medicine,Consultation,12/31/2025,Follow-up,12:56,13:08,12,5,Discharged
+PT00728,18-29,Female,Dermatology,Skin Consultation,8/1/2025,New,13:32,13:37,5,4,Discharged
+PT00729,0-17,Female,Orthopaedics,Fracture Review,6/17/2025,Follow-up,14:24,15:14,50,4,Discharged
+PT00730,0-17,Female,Paediatrics,Immunisation,3/23/2025,New,12:48,13:12,24,4,Discharged
+PT00731,18-29,Female,Paediatrics,Routine Check-up,3/28/2025,Emergency,12:07,12:20,13,4,Discharged
+PT00732,30-44,Female,Emergency,Emergency Assessment,12/18/2025,Follow-up,12:26,13:07,41,4,Discharged
+PT00733,18-29,Female,Cardiology,Blood Pressure Review,8/19/2025,Follow-up,13:47,15:09,82,4,Admitted
+PT00734,30-44,Female,Orthopaedics,Bone/Joint Consultation,7/14/2025,New,9:56,10:37,41,3,Discharged
+PT00735,30-44,Male,General Medicine,Routine Check-up,11/10/2025,New,10:15,10:22,7,5,Discharged
+PT00736,0-17,Female,Dental,Dental Cleaning,2/4/2025,Follow-up,9:19,9:53,34,4,Discharged
+PT00737,30-44,Female,General Medicine,Laboratory Review,7/11/2025,Emergency,11:02,11:10,8,4,Discharged
+PT00738,45-59,Female,Cardiology,Cardiac Consultation,2/1/2025,Follow-up,11:27,12:18,51,4,Discharged
+PT00739,60+,Female,Paediatrics,Routine Check-up,11/13/2025,New,13:00,14:05,65,3,Discharged
+PT00740,30-44,Male,Emergency,Urgent Treatment,8/18/2025,New,10:29,10:49,20,4,Admitted
+PT00741,30-44,Female,Maternity,Antenatal Care,8/18/2025,Follow-up,9:09,9:33,24,3,Discharged
+PT00742,30-44,Male,Emergency,Emergency Assessment,9/10/2025,Follow-up,12:21,12:51,30,4,Discharged
+PT00743,30-44,Female,Cardiology,Cardiac Consultation,12/7/2025,Follow-up,10:56,13:04,128,4,Discharged
+PT00744,0-17,Female,Paediatrics,Immunisation,2/3/2025,New,16:02,17:02,60,4,Discharged
+PT00745,30-44,Male,Dental,Dental Cleaning,8/12/2025,Follow-up,10:30,10:53,23,3,Discharged
+PT00746,18-29,Male,Emergency,Urgent Treatment,12/20/2025,New,9:26,10:06,40,3,Discharged
+PT00747,30-44,Male,Orthopaedics,Physiotherapy,9/5/2025,Emergency,10:43,11:20,37,4,Discharged
+PT00748,30-44,Male,General Medicine,Laboratory Review,8/1/2025,New,14:13,14:41,28,4,Discharged
+PT00749,30-44,Male,Paediatrics,Routine Check-up,3/4/2025,Emergency,12:06,12:08,2,5,Discharged
+PT00750,45-59,Female,Eye Clinic,Vision Screening,2/2/2025,New,9:24,9:50,26,5,Discharged
+PT00751,30-44,Male,Emergency,Trauma Care,8/1/2025,Follow-up,14:01,14:39,38,5,Discharged
+PT00752,18-29,Female,General Medicine,Consultation,6/6/2025,New,8:01,8:11,10,4,Discharged
+PT00753,18-29,Female,Emergency,Urgent Treatment,6/26/2025,Follow-up,12:02,12:20,18,5,Discharged
+PT00754,18-29,Male,Dermatology,Skin Consultation,6/30/2025,Follow-up,10:08,10:47,39,4,Discharged
+PT00755,60+,Female,Emergency,Trauma Care,6/4/2025,Follow-up,7:24,8:11,47,5,Discharged
+PT00756,0-17,Male,General Medicine,Routine Check-up,8/18/2025,New,11:47,12:43,56,4,Discharged
+PT00757,0-17,Female,General Medicine,Consultation,10/23/2025,Follow-up,11:00,11:15,15,4,Discharged
+PT00758,60+,Female,Eye Clinic,Eye Treatment,3/23/2025,New,10:57,11:23,26,4,Referred
+PT00759,60+,Female,Cardiology,Cardiac Consultation,4/19/2025,New,9:14,9:59,45,4,Discharged
+PT00760,0-17,Male,Orthopaedics,Physiotherapy,7/15/2025,New,8:26,8:57,31,4,Discharged
+PT00761,60+,Female,Emergency,Trauma Care,9/16/2025,New,12:30,12:57,27,5,Discharged
+PT00762,45-59,Female,Emergency,Urgent Treatment,4/16/2025,New,10:22,10:31,9,4,Discharged
+PT00763,60+,Female,Cardiology,Cardiac Consultation,12/8/2025,Follow-up,16:05,16:19,14,3,Admitted
+PT00764,45-59,Male,Emergency,Urgent Treatment,12/31/2025,Follow-up,11:16,11:42,26,4,Discharged
+PT00765,30-44,Male,General Medicine,Laboratory Review,3/13/2025,New,10:08,11:00,52,4,Discharged
+PT00766,30-44,Female,Maternity,Obstetric Consultation,5/17/2025,Follow-up,15:22,15:59,37,4,Discharged
+PT00767,60+,Female,Dental,Dental Consultation,8/11/2025,New,13:15,13:23,8,4,Discharged
+PT00768,30-44,Female,Cardiology,Cardiac Consultation,8/13/2025,New,11:26,11:55,29,3,Discharged
+PT00769,60+,Female,Paediatrics,Routine Check-up,1/4/2025,New,7:30,8:07,37,4,Discharged
+PT00770,18-29,Female,Paediatrics,Immunisation,4/14/2025,Follow-up,9:23,10:44,81,4,Discharged
+PT00771,0-17,Female,Emergency,Trauma Care,8/27/2025,Emergency,10:02,10:14,12,4,Admitted
+PT00772,30-44,Male,Surgery,Pre-operative Review,1/31/2025,Follow-up,12:59,13:21,22,3,Discharged
+PT00773,30-44,Male,Orthopaedics,Bone/Joint Consultation,9/28/2025,Follow-up,11:20,12:26,66,4,Discharged
+PT00774,30-44,Male,General Medicine,Routine Check-up,3/25/2025,New,13:40,13:47,7,4,Discharged
+PT00775,0-17,Male,Orthopaedics,Fracture Review,1/3/2025,Follow-up,13:27,14:29,62,3,Referred
+PT00776,45-59,Female,Cardiology,Blood Pressure Review,10/16/2025,Emergency,9:17,9:23,6,3,Discharged
+PT00777,45-59,Male,Dental,Dental Cleaning,10/20/2025,Follow-up,9:01,9:12,11,4,Discharged
+PT00778,30-44,Male,General Medicine,Laboratory Review,4/14/2025,New,7:56,8:33,37,4,Discharged
+PT00779,18-29,Female,Surgery,Surgical Consultation,8/16/2025,Follow-up,13:50,15:30,100,4,Admitted
+PT00780,18-29,Female,General Medicine,Consultation,1/22/2025,Follow-up,14:00,14:13,13,4,Discharged
+PT00781,0-17,Female,General Medicine,Routine Check-up,12/13/2025,Emergency,13:31,14:01,30,3,Referred
+PT00782,45-59,Female,Emergency,Emergency Assessment,6/3/2025,Emergency,12:09,12:31,22,4,Discharged
+PT00783,18-29,Male,Orthopaedics,Physiotherapy,12/23/2025,Follow-up,7:24,7:59,35,5,Discharged
+PT00784,0-17,Female,Surgery,Wound Dressing,2/11/2025,Follow-up,15:01,15:33,32,4,Discharged
+PT00785,18-29,Male,General Medicine,Consultation,2/1/2025,Follow-up,12:51,13:08,17,3,Discharged
+PT00786,60+,Male,Cardiology,Cardiac Consultation,6/11/2025,New,8:48,9:53,65,4,Discharged
+PT00787,45-59,Male,Maternity,Postnatal Care,10/9/2025,Follow-up,14:27,14:45,18,5,Discharged
+PT00788,18-29,Male,Surgery,Wound Dressing,10/28/2025,Follow-up,13:47,14:06,19,5,Referred
+PT00789,18-29,Female,General Medicine,Laboratory Review,5/13/2025,New,11:41,12:07,26,5,Referred
+PT00790,60+,Female,Paediatrics,Immunisation,4/23/2025,Follow-up,16:51,17:14,23,3,Discharged
+PT00791,0-17,Male,Orthopaedics,Physiotherapy,1/23/2025,New,9:19,9:57,38,3,Discharged
+PT00792,30-44,Male,Dental,Tooth Extraction,4/2/2025,New,12:47,13:36,49,4,Discharged
+PT00793,0-17,Female,Emergency,Emergency Assessment,1/13/2025,Follow-up,8:36,8:51,15,5,Discharged
+PT00794,0-17,Female,Orthopaedics,Bone/Joint Consultation,1/22/2025,Follow-up,10:41,11:06,25,3,Discharged
+PT00795,45-59,Male,Paediatrics,Child Consultation,2/15/2025,New,9:57,10:16,19,4,Discharged
+PT00796,18-29,Male,Emergency,Trauma Care,7/31/2025,Follow-up,11:47,12:02,15,5,Discharged
+PT00797,45-59,Female,Emergency,Emergency Assessment,9/2/2025,Emergency,8:01,8:27,26,4,Discharged
+PT00798,45-59,Female,Orthopaedics,Bone/Joint Consultation,8/5/2025,Emergency,11:53,12:19,26,4,Discharged
+PT00799,0-17,Male,Dental,Tooth Extraction,11/21/2025,New,10:22,10:49,27,5,Discharged
+PT00800,0-17,Male,Emergency,Urgent Treatment,2/2/2025,New,14:24,15:08,44,4,Discharged
+PT00801,18-29,Female,Surgery,Pre-operative Review,4/10/2025,New,14:54,15:57,63,4,Discharged
+PT00802,60+,Female,General Medicine,Consultation,9/14/2025,Follow-up,11:39,11:58,19,5,Discharged
+PT00803,45-59,Female,Maternity,Postnatal Care,8/6/2025,Emergency,7:56,8:00,4,5,Discharged
+PT00804,45-59,Female,General Medicine,Laboratory Review,1/1/2025,Follow-up,7:34,8:04,30,4,Discharged
+PT00805,18-29,Female,General Medicine,Routine Check-up,11/4/2025,Follow-up,13:19,13:41,22,5,Discharged
+PT00806,45-59,Female,Paediatrics,Child Consultation,9/30/2025,Follow-up,16:55,17:03,8,3,Discharged
+PT00807,18-29,Male,Dermatology,Skin Treatment,7/19/2025,New,7:27,7:59,32,4,Discharged
+PT00808,30-44,Female,Emergency,Emergency Assessment,9/5/2025,Follow-up,11:08,11:16,8,5,Referred
+PT00809,30-44,Female,Maternity,Postnatal Care,5/17/2025,Follow-up,8:02,9:05,63,3,Discharged
+PT00810,0-17,Male,General Medicine,Consultation,11/9/2025,Emergency,14:08,15:03,55,4,Referred
+PT00811,18-29,Male,Dermatology,Skin Treatment,10/15/2025,New,13:00,13:13,13,4,Discharged
+PT00812,30-44,Female,Emergency,Emergency Assessment,10/2/2025,Follow-up,12:28,12:51,23,4,Discharged
+PT00813,60+,Female,General Medicine,Consultation,5/12/2025,Follow-up,10:36,12:34,118,2,Discharged
+PT00814,0-17,Female,Maternity,Antenatal Care,9/11/2025,New,10:31,11:40,69,4,Discharged
+PT00815,30-44,Female,Orthopaedics,Bone/Joint Consultation,4/19/2025,New,11:55,12:23,28,4,Discharged
+PT00816,45-59,Female,Surgery,Pre-operative Review,7/21/2025,New,14:05,15:08,63,4,Admitted
+PT00817,30-44,Male,Dental,Dental Consultation,3/11/2025,New,12:29,12:53,24,5,Discharged
+PT00818,0-17,Male,Cardiology,ECG Review,6/6/2025,Follow-up,7:10,7:26,16,3,Discharged
+PT00819,0-17,Female,Maternity,Antenatal Care,1/31/2025,New,14:39,15:17,38,4,Discharged
+PT00820,0-17,Male,Cardiology,Cardiac Consultation,3/16/2025,Emergency,9:24,10:05,41,3,Discharged
+PT00821,0-17,Male,General Medicine,Routine Check-up,2/26/2025,Follow-up,8:53,9:21,28,5,Referred
+PT00822,30-44,Female,Orthopaedics,Bone/Joint Consultation,7/29/2025,Follow-up,7:15,8:17,62,4,Discharged
+PT00823,45-59,Male,Dental,Tooth Extraction,1/16/2025,Follow-up,9:04,9:31,27,4,Discharged
+PT00824,18-29,Female,Emergency,Urgent Treatment,8/24/2025,Emergency,7:19,7:32,13,4,Discharged
+PT00825,45-59,Female,Maternity,Postnatal Care,11/15/2025,Follow-up,10:12,10:23,11,5,Discharged
+PT00826,60+,Female,General Medicine,Consultation,8/29/2025,Emergency,11:55,12:11,16,5,Discharged
+PT00827,30-44,Male,Cardiology,Cardiac Consultation,4/28/2025,Follow-up,12:48,13:03,15,4,Admitted
+PT00828,0-17,Female,Dermatology,Skin Consultation,10/16/2025,New,9:39,9:47,8,5,Admitted
+PT00829,60+,Female,Maternity,Obstetric Consultation,10/5/2025,Follow-up,7:23,8:09,46,3,Discharged
+PT00830,45-59,Female,Paediatrics,Routine Check-up,11/11/2025,Follow-up,13:49,14:39,50,4,Admitted
+PT00831,45-59,Male,Dermatology,Skin Treatment,5/31/2025,Follow-up,12:37,13:00,23,4,Discharged
+PT00832,45-59,Female,Emergency,Emergency Assessment,11/2/2025,Follow-up,13:48,14:08,20,4,Discharged
+PT00833,18-29,Male,Paediatrics,Routine Check-up,6/29/2025,Follow-up,13:31,13:54,23,4,Discharged
+PT00834,18-29,Female,General Medicine,Laboratory Review,10/11/2025,Follow-up,11:00,11:24,24,5,Discharged
+PT00835,30-44,Female,Cardiology,ECG Review,8/26/2025,Follow-up,10:12,11:23,71,4,Discharged
+PT00836,0-17,Female,Surgery,Pre-operative Review,3/29/2025,New,9:54,10:50,56,4,Discharged
+PT00837,45-59,Female,Paediatrics,Immunisation,8/16/2025,Follow-up,12:00,12:20,20,4,Discharged
+PT00838,30-44,Male,Maternity,Antenatal Care,3/4/2025,Follow-up,10:11,10:18,7,4,Discharged
+PT00839,30-44,Male,Surgery,Wound Dressing,1/13/2025,Follow-up,8:53,9:45,52,4,Discharged
+PT00840,45-59,Female,Dermatology,Wound Review,2/12/2025,Follow-up,12:20,12:49,29,5,Discharged
+PT00841,18-29,Male,Surgery,Wound Dressing,12/6/2025,New,12:33,13:03,30,3,Discharged
+PT00842,45-59,Male,Emergency,Trauma Care,12/24/2025,Follow-up,14:40,15:03,23,3,Admitted
+PT00843,45-59,Male,Surgery,Pre-operative Review,3/19/2025,New,9:41,9:49,8,4,Discharged
+PT00844,60+,Female,Eye Clinic,Eye Treatment,12/31/2025,Follow-up,8:28,8:36,8,5,Discharged
+PT00845,30-44,Female,Emergency,Emergency Assessment,5/29/2025,Follow-up,11:07,11:47,40,4,Discharged
+PT00846,18-29,Female,Maternity,Obstetric Consultation,2/12/2025,New,7:34,8:16,42,4,Discharged
+PT00847,60+,Female,Orthopaedics,Fracture Review,3/17/2025,Emergency,10:09,10:46,37,4,Discharged
+PT00848,60+,Male,Cardiology,ECG Review,1/27/2025,New,7:54,8:21,27,4,Discharged
+PT00849,18-29,Male,Surgery,Surgical Consultation,11/19/2025,Follow-up,8:42,9:52,70,3,Discharged
+PT00850,45-59,Male,Cardiology,ECG Review,12/18/2025,Follow-up,9:19,10:00,41,5,Discharged
+PT00851,0-17,Female,Maternity,Obstetric Consultation,12/19/2025,Follow-up,12:04,12:59,55,3,Discharged
+PT00852,45-59,Male,Dental,Dental Consultation,3/22/2025,Emergency,10:09,10:18,9,4,Discharged
+PT00853,60+,Male,Cardiology,Cardiac Consultation,1/24/2025,Follow-up,10:47,11:26,39,4,Discharged
+PT00854,18-29,Male,Paediatrics,Routine Check-up,4/26/2025,New,10:22,10:42,20,4,Discharged
+PT00855,18-29,Male,Maternity,Antenatal Care,1/8/2025,New,8:24,9:08,44,4,Referred
+PT00856,60+,Male,Eye Clinic,Vision Screening,11/26/2025,New,12:49,13:14,25,4,Discharged
+PT00857,18-29,Male,Surgery,Wound Dressing,10/10/2025,New,8:38,8:55,17,4,Referred
+PT00858,45-59,Female,Emergency,Emergency Assessment,7/24/2025,Emergency,16:22,16:45,23,5,Discharged
+PT00859,30-44,Female,Orthopaedics,Physiotherapy,9/4/2025,Emergency,10:35,10:53,18,4,Discharged
+PT00860,30-44,Male,General Medicine,Routine Check-up,6/21/2025,Follow-up,11:20,11:43,23,4,Discharged
+PT00861,60+,Female,Maternity,Antenatal Care,5/7/2025,Follow-up,12:33,12:42,9,3,Discharged
+PT00862,60+,Male,Surgery,Pre-operative Review,11/24/2025,Emergency,12:24,12:50,26,4,Discharged
+PT00863,30-44,Female,General Medicine,Laboratory Review,6/20/2025,New,13:50,14:06,16,4,Discharged
+PT00864,60+,Female,Maternity,Obstetric Consultation,3/20/2025,New,8:55,9:07,12,5,Admitted
+PT00865,18-29,Female,Dental,Dental Cleaning,5/10/2025,Follow-up,11:22,11:45,23,5,Discharged
+PT00866,18-29,Female,Paediatrics,Routine Check-up,9/27/2025,New,12:31,13:35,64,3,Discharged
+PT00867,30-44,Female,Dental,Tooth Extraction,2/2/2025,New,13:56,14:18,22,4,Discharged
+PT00868,45-59,Female,Paediatrics,Immunisation,9/14/2025,Follow-up,15:56,16:15,19,4,Referred
+PT00869,45-59,Female,Emergency,Emergency Assessment,9/20/2025,New,8:57,9:05,8,3,Discharged
+PT00870,45-59,Male,Surgery,Surgical Consultation,5/20/2025,Follow-up,14:08,15:41,93,4,Discharged
+PT00871,60+,Female,Surgery,Surgical Consultation,6/11/2025,New,9:45,10:32,47,5,Discharged
+PT00872,30-44,Female,General Medicine,Routine Check-up,5/1/2025,New,14:51,15:10,19,4,Discharged
+PT00873,30-44,Male,General Medicine,Laboratory Review,4/20/2025,New,15:16,15:45,29,5,Discharged
+PT00874,30-44,Male,Cardiology,Blood Pressure Review,11/11/2025,Emergency,10:19,11:23,64,3,Discharged
+PT00875,18-29,Female,General Medicine,Consultation,6/2/2025,Emergency,12:02,12:26,24,5,Discharged
+PT00876,45-59,Male,Paediatrics,Child Consultation,6/17/2025,Follow-up,11:19,12:08,49,3,Discharged
+PT00877,30-44,Male,Dermatology,Skin Treatment,9/10/2025,Follow-up,15:55,16:35,40,3,Discharged
+PT00878,18-29,Female,Cardiology,ECG Review,3/29/2025,New,8:31,9:10,39,5,Discharged
+PT00879,30-44,Female,Cardiology,Blood Pressure Review,2/8/2025,Follow-up,9:20,10:31,71,3,Discharged
+PT00880,18-29,Female,General Medicine,Laboratory Review,9/24/2025,New,7:44,8:15,31,5,Discharged
+PT00881,18-29,Female,Emergency,Trauma Care,10/5/2025,New,13:05,14:07,62,4,Discharged
+PT00882,30-44,Female,General Medicine,Routine Check-up,5/1/2025,Follow-up,10:34,10:40,6,5,Discharged
+PT00883,18-29,Female,General Medicine,Routine Check-up,2/8/2025,Follow-up,10:28,10:53,25,4,Discharged
+PT00884,18-29,Female,Dermatology,Wound Review,5/28/2025,Follow-up,11:16,11:46,30,4,Discharged
+PT00885,45-59,Female,Paediatrics,Immunisation,5/10/2025,Follow-up,12:13,12:36,23,4,Discharged
+PT00886,45-59,Female,Surgery,Wound Dressing,4/20/2025,New,14:12,15:49,97,5,Discharged
+PT00887,30-44,Female,General Medicine,Routine Check-up,11/9/2025,Follow-up,12:42,13:06,24,4,Referred
+PT00888,45-59,Female,Emergency,Trauma Care,6/1/2025,New,10:30,10:37,7,5,Discharged
+PT00889,18-29,Female,Cardiology,Cardiac Consultation,5/15/2025,Follow-up,7:26,9:01,95,4,Discharged
+PT00890,18-29,Male,Surgery,Wound Dressing,1/25/2025,Follow-up,16:37,17:25,48,4,Discharged
+PT00891,60+,Female,Maternity,Obstetric Consultation,6/10/2025,New,13:43,13:54,11,4,Discharged
+PT00892,18-29,Female,Emergency,Urgent Treatment,3/11/2025,New,10:04,10:29,25,3,Discharged
+PT00893,0-17,Male,Dermatology,Skin Treatment,8/14/2025,New,8:49,9:05,16,4,Discharged
+PT00894,60+,Male,Maternity,Antenatal Care,4/19/2025,Emergency,8:44,9:10,26,4,Discharged
+PT00895,18-29,Female,Dental,Dental Cleaning,11/22/2025,Emergency,13:16,13:19,3,5,Discharged
+PT00896,0-17,Male,Cardiology,Blood Pressure Review,12/11/2025,New,12:52,14:10,78,4,Discharged
+PT00897,30-44,Male,General Medicine,Consultation,10/27/2025,Follow-up,9:39,9:43,4,5,Discharged
+PT00898,30-44,Female,Surgery,Wound Dressing,10/17/2025,Emergency,11:13,11:18,5,4,Discharged
+PT00899,45-59,Female,Paediatrics,Child Consultation,7/19/2025,New,11:04,11:55,51,4,Discharged
+PT00900,45-59,Female,Dental,Dental Consultation,6/2/2025,New,14:38,15:00,22,5,Referred
+PT00901,18-29,Female,Cardiology,Blood Pressure Review,4/29/2025,Follow-up,12:10,12:38,28,5,Discharged
+PT00902,45-59,Female,Maternity,Obstetric Consultation,10/18/2025,Emergency,8:35,8:41,6,4,Discharged
+PT00903,60+,Female,Cardiology,Cardiac Consultation,8/17/2025,Follow-up,13:03,13:53,50,4,Discharged
+PT00904,0-17,Male,General Medicine,Routine Check-up,11/11/2025,Follow-up,10:01,10:17,16,4,Admitted
+PT00905,30-44,Female,Emergency,Urgent Treatment,12/6/2025,New,12:29,12:43,14,5,Discharged
+PT00906,18-29,Male,Maternity,Antenatal Care,2/7/2025,New,8:21,8:46,25,3,Discharged
+PT00907,18-29,Male,Surgery,Pre-operative Review,8/17/2025,Emergency,7:24,8:31,67,3,Discharged
+PT00908,18-29,Male,General Medicine,Routine Check-up,9/11/2025,Follow-up,16:14,17:00,46,5,Referred
+PT00909,45-59,Female,General Medicine,Consultation,3/23/2025,New,10:55,12:01,66,4,Discharged
+PT00910,30-44,Male,General Medicine,Routine Check-up,2/23/2025,Follow-up,12:38,12:54,16,3,Discharged
+PT00911,0-17,Female,General Medicine,Laboratory Review,9/7/2025,Emergency,12:58,13:11,13,4,Discharged
+PT00912,18-29,Male,Eye Clinic,Eye Examination,9/16/2025,Follow-up,10:25,10:54,29,5,Admitted
+PT00913,0-17,Female,General Medicine,Routine Check-up,1/1/2025,Follow-up,9:48,10:12,24,5,Discharged
+PT00914,0-17,Male,Dermatology,Skin Consultation,3/22/2025,Emergency,11:53,12:12,19,4,Referred
+PT00915,30-44,Female,Dental,Tooth Extraction,5/20/2025,New,9:42,10:02,20,4,Discharged
+PT00916,60+,Female,Dermatology,Skin Treatment,5/15/2025,Follow-up,10:07,10:56,49,4,Discharged
+PT00917,0-17,Female,Dermatology,Skin Treatment,2/23/2025,New,12:48,13:13,25,4,Discharged
+PT00918,30-44,Female,Emergency,Trauma Care,11/27/2025,New,12:36,12:44,8,4,Discharged
+PT00919,18-29,Male,Maternity,Antenatal Care,9/9/2025,Follow-up,10:53,11:19,26,5,Discharged
+PT00920,0-17,Female,Paediatrics,Routine Check-up,11/16/2025,New,12:26,13:55,89,3,Discharged
+PT00921,60+,Female,Maternity,Antenatal Care,12/29/2025,New,8:35,8:45,10,4,Discharged
+PT00922,0-17,Female,Paediatrics,Immunisation,2/4/2025,New,13:18,13:29,11,5,Discharged
+PT00923,45-59,Male,General Medicine,Laboratory Review,5/13/2025,New,16:21,16:51,30,5,Discharged
+PT00924,30-44,Male,Paediatrics,Routine Check-up,3/12/2025,New,9:27,10:26,59,5,Discharged
+PT00925,0-17,Male,General Medicine,Consultation,7/26/2025,Follow-up,8:53,10:08,75,3,Discharged
+PT00926,0-17,Male,Dermatology,Wound Review,12/7/2025,Follow-up,8:51,8:56,5,3,Discharged
+PT00927,45-59,Female,Dental,Tooth Extraction,4/22/2025,Follow-up,9:40,9:44,4,4,Discharged
+PT00928,18-29,Male,Emergency,Urgent Treatment,5/25/2025,New,12:04,12:08,4,4,Discharged
+PT00929,45-59,Male,Dermatology,Skin Consultation,5/3/2025,New,16:56,17:28,32,4,Discharged
+PT00930,18-29,Female,Emergency,Emergency Assessment,11/23/2025,New,8:58,9:24,26,3,Referred
+PT00931,60+,Male,Dental,Dental Consultation,2/17/2025,New,11:34,11:58,24,3,Discharged
+PT00932,18-29,Male,Emergency,Emergency Assessment,12/19/2025,New,11:53,12:35,42,4,Admitted
+PT00933,30-44,Male,Dental,Dental Cleaning,10/26/2025,Follow-up,9:30,9:59,29,4,Admitted
+PT00934,30-44,Male,Surgery,Wound Dressing,12/12/2025,Emergency,16:50,17:34,44,4,Admitted
+PT00935,18-29,Female,Emergency,Urgent Treatment,4/24/2025,Follow-up,12:23,12:38,15,5,Discharged
+PT00936,30-44,Male,Maternity,Postnatal Care,9/11/2025,New,8:25,9:20,55,4,Discharged
+PT00937,18-29,Male,Dental,Tooth Extraction,3/13/2025,New,11:33,12:01,28,3,Discharged
+PT00938,45-59,Male,Emergency,Trauma Care,10/21/2025,Emergency,9:11,9:14,3,4,Referred
+PT00939,30-44,Female,Orthopaedics,Bone/Joint Consultation,9/10/2025,Follow-up,13:58,15:20,82,4,Discharged
+PT00940,30-44,Female,Emergency,Urgent Treatment,8/17/2025,Follow-up,13:47,13:50,3,4,Discharged
+PT00941,18-29,Female,Paediatrics,Routine Check-up,5/28/2025,New,8:21,9:00,39,5,Admitted
+PT00942,60+,Female,Orthopaedics,Fracture Review,12/16/2025,New,14:52,15:20,28,4,Discharged
+PT00943,18-29,Male,Emergency,Emergency Assessment,1/22/2025,Follow-up,10:57,11:00,3,4,Discharged
+PT00944,30-44,Female,Paediatrics,Child Consultation,11/18/2025,New,9:46,9:50,4,5,Admitted
+PT00945,60+,Female,Orthopaedics,Bone/Joint Consultation,7/7/2025,New,11:45,12:48,63,3,Discharged
+PT00946,60+,Male,General Medicine,Consultation,4/1/2025,New,8:32,9:26,54,4,Discharged
+PT00947,0-17,Female,General Medicine,Routine Check-up,10/24/2025,Follow-up,15:09,15:36,27,4,Admitted
+PT00948,45-59,Male,Orthopaedics,Fracture Review,1/9/2025,Follow-up,9:00,9:45,45,5,Discharged
+PT00949,45-59,Female,General Medicine,Consultation,2/20/2025,New,13:21,14:12,51,3,Discharged
+PT00950,30-44,Male,Cardiology,ECG Review,2/12/2025,Follow-up,8:22,9:21,59,4,Referred
+PT00951,45-59,Male,General Medicine,Routine Check-up,2/22/2025,Follow-up,13:57,15:03,66,4,Discharged
+PT00952,18-29,Female,Dermatology,Wound Review,10/30/2025,Follow-up,8:46,9:28,42,4,Discharged
+PT00953,18-29,Male,Paediatrics,Child Consultation,12/10/2025,Follow-up,7:59,8:07,8,4,Discharged
+PT00954,30-44,Female,Paediatrics,Routine Check-up,10/20/2025,Emergency,9:43,9:58,15,4,Discharged
+PT00955,45-59,Female,Surgery,Pre-operative Review,7/2/2025,New,8:40,10:15,95,4,Discharged
+PT00956,30-44,Male,General Medicine,Routine Check-up,8/29/2025,Follow-up,14:48,15:09,21,4,Admitted
+PT00957,45-59,Male,Emergency,Emergency Assessment,10/16/2025,Follow-up,10:15,11:13,58,3,Discharged
+PT00958,18-29,Female,Emergency,Urgent Treatment,7/27/2025,Follow-up,9:33,9:59,26,4,Discharged
+PT00959,18-29,Female,Dermatology,Skin Consultation,4/29/2025,New,15:57,16:32,35,4,Discharged
+PT00960,30-44,Female,Cardiology,Blood Pressure Review,10/28/2025,New,13:17,13:31,14,3,Discharged
+PT00961,45-59,Female,General Medicine,Consultation,3/13/2025,Follow-up,12:41,13:08,27,3,Discharged
+PT00962,45-59,Female,General Medicine,Consultation,7/11/2025,New,10:57,11:19,22,4,Discharged
+PT00963,18-29,Female,Emergency,Emergency Assessment,12/31/2025,New,11:25,11:52,27,3,Discharged
+PT00964,60+,Male,General Medicine,Consultation,10/28/2025,Follow-up,9:38,10:02,24,3,Discharged
+PT00965,0-17,Male,Emergency,Urgent Treatment,6/19/2025,New,9:32,10:44,72,5,Discharged
+PT00966,18-29,Female,Orthopaedics,Bone/Joint Consultation,3/10/2025,Follow-up,9:41,10:33,52,3,Discharged
+PT00967,18-29,Female,General Medicine,Routine Check-up,9/12/2025,New,12:36,13:13,37,5,Discharged
+PT00968,30-44,Male,Paediatrics,Child Consultation,7/31/2025,Follow-up,10:27,11:17,50,3,Discharged
+PT00969,18-29,Male,Dental,Dental Consultation,6/19/2025,New,8:58,9:04,6,5,Discharged
+PT00970,60+,Female,Maternity,Antenatal Care,12/4/2025,New,11:59,12:43,44,4,Discharged
+PT00971,18-29,Female,Cardiology,Blood Pressure Review,7/31/2025,Follow-up,8:47,9:00,13,5,Discharged
+PT00972,45-59,Male,Paediatrics,Child Consultation,9/8/2025,New,14:38,14:55,17,4,Referred
+PT00973,60+,Female,Emergency,Urgent Treatment,4/8/2025,Follow-up,11:33,11:55,22,4,Discharged
+PT00974,60+,Female,Paediatrics,Immunisation,9/24/2025,Follow-up,14:43,14:53,10,4,Discharged
+PT00975,18-29,Female,Cardiology,Cardiac Consultation,1/13/2025,New,15:23,15:28,5,5,Discharged
+PT00976,18-29,Male,Maternity,Obstetric Consultation,9/27/2025,Emergency,7:30,8:29,59,4,Discharged
+PT00977,45-59,Female,General Medicine,Laboratory Review,4/20/2025,New,9:35,10:52,77,3,Discharged
+PT00978,30-44,Male,Maternity,Postnatal Care,3/22/2025,Follow-up,13:49,14:08,19,4,Admitted
+PT00979,45-59,Female,Orthopaedics,Bone/Joint Consultation,3/6/2025,Follow-up,7:44,8:09,25,4,Discharged
+PT00980,30-44,Male,Paediatrics,Child Consultation,5/12/2025,Follow-up,14:50,15:37,47,5,Discharged
+PT00981,0-17,Female,Emergency,Trauma Care,5/9/2025,Follow-up,10:00,11:00,60,4,Referred
+PT00982,60+,Male,General Medicine,Routine Check-up,4/18/2025,Emergency,8:55,9:08,13,3,Discharged
+PT00983,0-17,Male,Paediatrics,Child Consultation,8/27/2025,Follow-up,13:41,14:27,46,3,Discharged
+PT00984,30-44,Male,Maternity,Postnatal Care,8/7/2025,Emergency,9:49,10:00,11,4,Discharged
+PT00985,18-29,Female,General Medicine,Routine Check-up,12/20/2025,Emergency,11:20,11:40,20,3,Discharged
+PT00986,18-29,Female,Paediatrics,Routine Check-up,11/8/2025,Emergency,12:08,12:31,23,5,Referred
+PT00987,30-44,Female,Paediatrics,Routine Check-up,10/13/2025,Follow-up,9:48,10:41,53,4,Referred
+PT00988,0-17,Male,Orthopaedics,Bone/Joint Consultation,12/30/2025,Emergency,14:28,14:43,15,4,Discharged
+PT00989,60+,Male,General Medicine,Laboratory Review,11/19/2025,Follow-up,14:16,15:54,98,3,Discharged
+PT00990,30-44,Male,General Medicine,Laboratory Review,10/3/2025,New,9:24,10:15,51,3,Discharged
+PT00991,30-44,Male,Surgery,Wound Dressing,10/8/2025,New,13:35,14:05,30,4,Discharged
+PT00992,18-29,Male,Surgery,Surgical Consultation,2/5/2025,Emergency,12:37,12:55,18,4,Referred
+PT00993,60+,Male,Eye Clinic,Eye Treatment,4/4/2025,Follow-up,7:00,7:11,11,4,Discharged
+PT00994,60+,Female,Emergency,Urgent Treatment,8/11/2025,New,9:52,10:03,11,5,Discharged
+PT00995,45-59,Male,Emergency,Urgent Treatment,1/2/2025,Follow-up,7:44,9:10,86,4,Discharged
+PT00996,45-59,Male,Emergency,Urgent Treatment,4/22/2025,New,15:53,16:24,31,4,Discharged
+PT00997,18-29,Female,Emergency,Trauma Care,8/13/2025,New,8:30,8:37,7,5,Discharged
+PT00998,18-29,Female,Orthopaedics,Fracture Review,10/5/2025,Follow-up,10:38,12:08,90,3,Referred
+PT00999,18-29,Female,Surgery,Wound Dressing,9/24/2025,New,7:26,8:50,84,4,Discharged
+PT01000,60+,Female,Maternity,Obstetric Consultation,8/23/2025,New,15:11,15:40,29,4,Discharged
+PT01001,18-29,Male,Orthopaedics,Physiotherapy,1/8/2025,New,8:02,9:08,66,4,Admitted
+PT01002,45-59,Female,Dental,Dental Consultation,6/21/2025,New,12:05,12:19,14,4,Discharged
+PT01003,60+,Male,Maternity,Antenatal Care,8/21/2025,Follow-up,12:25,12:52,27,4,Discharged
+PT01004,0-17,Male,Maternity,Postnatal Care,10/28/2025,Follow-up,9:54,10:02,8,3,Discharged
+PT01005,45-59,Male,Paediatrics,Child Consultation,7/25/2025,Follow-up,11:18,12:03,45,4,Discharged
+PT01006,45-59,Female,Surgery,Wound Dressing,5/4/2025,New,7:34,7:50,16,4,Discharged
+PT01007,45-59,Male,Cardiology,Cardiac Consultation,6/4/2025,New,10:34,11:16,42,4,Discharged
+PT01008,60+,Female,Dental,Dental Cleaning,7/10/2025,New,9:46,10:31,45,4,Discharged
+PT01009,30-44,Female,General Medicine,Routine Check-up,7/4/2025,Emergency,9:26,9:45,19,4,Discharged
+PT01010,18-29,Female,Paediatrics,Child Consultation,1/11/2025,Follow-up,12:20,12:35,15,4,Discharged
+PT01011,45-59,Male,Orthopaedics,Physiotherapy,8/4/2025,Emergency,7:15,7:23,8,3,Discharged
+PT01012,30-44,Male,Emergency,Urgent Treatment,2/3/2025,New,7:48,7:53,5,4,Discharged
+PT01013,30-44,Female,Paediatrics,Immunisation,6/29/2025,Follow-up,14:45,15:35,50,3,Discharged
+PT01014,60+,Female,Cardiology,Blood Pressure Review,7/10/2025,Follow-up,14:35,15:44,69,4,Discharged
+PT01015,30-44,Female,Emergency,Emergency Assessment,3/19/2025,Emergency,13:29,13:37,8,4,Referred
+PT01016,60+,Male,Paediatrics,Immunisation,2/17/2025,Follow-up,8:27,8:35,8,3,Discharged
+PT01017,60+,Male,General Medicine,Consultation,8/20/2025,New,13:11,13:49,38,5,Discharged
+PT01018,45-59,Female,Dermatology,Skin Treatment,7/20/2025,New,8:26,8:54,28,4,Discharged
+PT01019,60+,Female,Emergency,Urgent Treatment,7/31/2025,Follow-up,11:19,11:34,15,4,Discharged
+PT01020,60+,Female,General Medicine,Consultation,5/6/2025,New,7:22,8:11,49,5,Discharged
+PT01021,0-17,Female,Maternity,Obstetric Consultation,5/30/2025,Follow-up,9:25,10:03,38,4,Discharged
+PT01022,45-59,Male,Surgery,Surgical Consultation,7/19/2025,Follow-up,8:56,9:50,54,4,Discharged
+PT01023,60+,Female,Orthopaedics,Physiotherapy,6/8/2025,New,11:36,12:04,28,5,Discharged
+PT01024,45-59,Male,Maternity,Postnatal Care,7/28/2025,Emergency,7:39,7:50,11,5,Discharged
+PT01025,0-17,Female,Maternity,Antenatal Care,1/14/2025,Follow-up,7:30,8:40,70,4,Discharged
+PT01026,60+,Male,Paediatrics,Child Consultation,8/11/2025,Follow-up,10:44,11:32,48,4,Referred
+PT01027,18-29,Male,Maternity,Antenatal Care,5/27/2025,Follow-up,8:03,8:21,18,5,Admitted
+PT01028,30-44,Male,General Medicine,Consultation,10/2/2025,Emergency,10:34,10:53,19,4,Referred
+PT01029,45-59,Male,General Medicine,Laboratory Review,8/18/2025,Emergency,9:53,10:35,42,5,Admitted
+PT01030,45-59,Female,Dental,Dental Consultation,12/19/2025,Follow-up,12:29,12:36,7,4,Referred
+PT01031,30-44,Male,Emergency,Emergency Assessment,4/10/2025,New,9:49,10:11,22,5,Discharged
+PT01032,45-59,Female,Paediatrics,Routine Check-up,1/29/2025,New,10:26,11:14,48,3,Discharged
+PT01033,30-44,Female,General Medicine,Routine Check-up,8/14/2025,New,8:38,9:13,35,4,Referred
+PT01034,30-44,Female,Emergency,Urgent Treatment,6/25/2025,Follow-up,8:14,8:29,15,3,Discharged
+PT01035,30-44,Male,General Medicine,Laboratory Review,2/1/2025,New,16:00,16:09,9,5,Admitted
+PT01036,30-44,Male,Emergency,Emergency Assessment,7/10/2025,Follow-up,9:17,9:31,14,5,Discharged
+PT01037,18-29,Female,General Medicine,Consultation,8/2/2025,New,9:42,10:37,55,4,Discharged
+PT01038,45-59,Male,General Medicine,Routine Check-up,4/11/2025,New,9:53,10:28,35,5,Referred
+PT01039,45-59,Female,Dental,Dental Cleaning,10/20/2025,New,11:10,12:20,70,3,Referred
+PT01040,18-29,Female,Dental,Dental Consultation,9/10/2025,New,11:08,11:43,35,4,Discharged
+PT01041,45-59,Female,General Medicine,Routine Check-up,10/11/2025,Follow-up,11:58,12:22,24,3,Discharged
+PT01042,60+,Female,Emergency,Trauma Care,3/10/2025,Follow-up,8:12,8:41,29,4,Discharged
+PT01043,30-44,Male,Cardiology,ECG Review,11/18/2025,Follow-up,8:34,9:16,42,4,Discharged
+PT01044,0-17,Male,Emergency,Trauma Care,5/11/2025,Follow-up,9:12,9:32,20,4,Discharged
+PT01045,30-44,Female,Dental,Dental Cleaning,8/1/2025,New,9:01,9:52,51,3,Discharged
+PT01046,45-59,Female,Surgery,Pre-operative Review,11/29/2025,Follow-up,13:05,15:00,115,3,Discharged
+PT01047,0-17,Male,Emergency,Urgent Treatment,9/29/2025,Emergency,9:53,9:59,6,4,Discharged
+PT01048,45-59,Male,Eye Clinic,Eye Treatment,1/19/2025,New,12:51,13:10,19,4,Discharged
+PT01049,18-29,Female,General Medicine,Routine Check-up,10/23/2025,Follow-up,12:31,12:57,26,3,Discharged
+PT01050,45-59,Male,Cardiology,Blood Pressure Review,10/24/2025,Emergency,9:14,9:34,20,4,Discharged
+PT01051,0-17,Female,Paediatrics,Routine Check-up,2/24/2025,Follow-up,7:33,8:03,30,4,Admitted
+PT01052,45-59,Female,General Medicine,Laboratory Review,7/25/2025,New,8:02,8:26,24,3,Discharged
+PT01053,30-44,Female,Paediatrics,Immunisation,10/24/2025,Follow-up,11:06,11:23,17,5,Discharged
+PT01054,60+,Male,Dental,Tooth Extraction,11/21/2025,Follow-up,11:57,12:32,35,5,Discharged
+PT01055,45-59,Female,Dental,Dental Consultation,11/4/2025,Follow-up,10:44,11:00,16,4,Discharged
+PT01056,30-44,Male,Surgery,Pre-operative Review,1/3/2025,Follow-up,9:36,10:18,42,2,Referred
+PT01057,60+,Male,Orthopaedics,Bone/Joint Consultation,11/1/2025,Follow-up,14:43,16:24,101,2,Discharged
+PT01058,18-29,Female,Paediatrics,Immunisation,8/4/2025,New,13:03,13:34,31,4,Discharged
+PT01059,18-29,Female,Emergency,Urgent Treatment,2/20/2025,Follow-up,7:13,7:32,19,3,Discharged
+PT01060,45-59,Male,Surgery,Wound Dressing,4/9/2025,New,13:06,13:34,28,4,Discharged
+PT01061,30-44,Male,Maternity,Antenatal Care,8/22/2025,Emergency,12:52,13:00,8,4,Discharged
+PT01062,30-44,Female,Maternity,Antenatal Care,8/19/2025,New,8:20,9:21,61,3,Discharged
+PT01063,18-29,Male,Orthopaedics,Bone/Joint Consultation,6/18/2025,Follow-up,14:25,16:42,137,3,Discharged
+PT01064,60+,Male,Dermatology,Skin Treatment,8/28/2025,New,10:02,10:20,18,4,Discharged
+PT01065,18-29,Male,General Medicine,Routine Check-up,12/21/2025,Follow-up,15:27,16:17,50,4,Discharged
+PT01066,18-29,Female,Paediatrics,Routine Check-up,9/1/2025,Follow-up,7:22,7:38,16,4,Referred
+PT01067,0-17,Male,Orthopaedics,Fracture Review,2/13/2025,Follow-up,8:04,8:17,13,5,Discharged
+PT01068,30-44,Male,Paediatrics,Child Consultation,1/19/2025,Emergency,9:56,10:04,8,4,Discharged
+PT01069,60+,Male,Paediatrics,Child Consultation,2/14/2025,New,7:37,7:53,16,5,Discharged
+PT01070,60+,Male,General Medicine,Consultation,1/26/2025,New,12:40,13:06,26,3,Discharged
+PT01071,30-44,Female,Emergency,Emergency Assessment,3/25/2025,Follow-up,12:29,13:00,31,4,Discharged
+PT01072,45-59,Female,Cardiology,Cardiac Consultation,8/23/2025,Emergency,15:10,16:06,56,4,Discharged
+PT01073,30-44,Female,Surgery,Pre-operative Review,5/9/2025,Emergency,15:23,15:56,33,4,Discharged
+PT01074,45-59,Female,Cardiology,Blood Pressure Review,8/13/2025,Emergency,10:49,11:40,51,4,Discharged
+PT01075,30-44,Female,Orthopaedics,Fracture Review,2/15/2025,New,7:22,7:56,34,4,Discharged
+PT01076,60+,Male,Maternity,Obstetric Consultation,9/8/2025,Follow-up,10:32,11:01,29,4,Discharged
+PT01077,30-44,Male,Emergency,Urgent Treatment,3/2/2025,Follow-up,9:50,10:46,56,3,Discharged
+PT01078,60+,Female,Orthopaedics,Physiotherapy,5/21/2025,New,11:33,12:04,31,4,Discharged
+PT01079,45-59,Male,Paediatrics,Child Consultation,2/2/2025,Emergency,11:56,12:09,13,5,Discharged
+PT01080,45-59,Female,General Medicine,Laboratory Review,10/12/2025,New,8:55,9:03,8,4,Referred
+PT01081,18-29,Female,General Medicine,Consultation,7/4/2025,New,7:44,8:08,24,5,Discharged
+PT01082,30-44,Female,Dental,Tooth Extraction,10/16/2025,New,11:46,12:28,42,3,Discharged
+PT01083,30-44,Female,Maternity,Obstetric Consultation,11/28/2025,Follow-up,13:25,14:42,77,5,Discharged
+PT01084,30-44,Male,General Medicine,Consultation,11/20/2025,Emergency,9:29,9:56,27,5,Discharged
+PT01085,45-59,Male,Maternity,Obstetric Consultation,4/7/2025,Emergency,8:08,8:17,9,5,Discharged
+PT01086,30-44,Female,General Medicine,Laboratory Review,5/21/2025,Follow-up,12:47,13:22,35,4,Discharged
+PT01087,60+,Male,Dental,Dental Consultation,2/18/2025,Follow-up,9:06,10:09,63,3,Discharged
+PT01088,45-59,Female,Paediatrics,Routine Check-up,10/20/2025,Follow-up,10:02,10:30,28,4,Discharged
+PT01089,18-29,Male,Surgery,Pre-operative Review,3/18/2025,New,8:22,9:24,62,3,Discharged
+PT01090,0-17,Male,General Medicine,Laboratory Review,1/29/2025,New,13:23,13:57,34,4,Referred
+PT01091,60+,Female,Paediatrics,Immunisation,5/27/2025,New,8:27,8:51,24,4,Discharged
+PT01092,45-59,Female,Maternity,Antenatal Care,4/5/2025,New,9:51,10:22,31,3,Discharged
+PT01093,30-44,Male,Surgery,Wound Dressing,11/12/2025,New,15:53,16:37,44,5,Discharged
+PT01094,30-44,Female,Maternity,Postnatal Care,7/26/2025,Emergency,13:00,13:13,13,4,Admitted
+PT01095,60+,Male,Paediatrics,Routine Check-up,8/12/2025,Follow-up,16:40,16:55,15,5,Discharged
+PT01096,30-44,Female,Maternity,Postnatal Care,3/30/2025,Emergency,8:43,9:05,22,4,Admitted
+PT01097,60+,Female,Cardiology,Cardiac Consultation,6/9/2025,New,16:00,16:22,22,4,Discharged
+PT01098,45-59,Male,General Medicine,Routine Check-up,1/11/2025,New,14:51,15:07,16,4,Discharged
+PT01099,18-29,Female,General Medicine,Routine Check-up,11/5/2025,Follow-up,8:09,8:57,48,4,Discharged
+PT01100,30-44,Male,Emergency,Emergency Assessment,3/7/2025,Follow-up,11:37,11:40,3,5,Discharged
+PT01101,45-59,Male,Dental,Dental Cleaning,7/19/2025,Follow-up,12:57,13:14,17,5,Discharged
+PT01102,60+,Male,Eye Clinic,Vision Screening,1/17/2025,New,11:42,12:31,49,4,Discharged
+PT01103,60+,Female,Cardiology,Blood Pressure Review,7/5/2025,Follow-up,15:06,15:56,50,4,Discharged
+PT01104,45-59,Male,Maternity,Postnatal Care,2/5/2025,Follow-up,14:17,14:48,31,4,Discharged
+PT01105,30-44,Female,Orthopaedics,Bone/Joint Consultation,8/27/2025,Follow-up,9:40,10:18,38,3,Discharged
+PT01106,45-59,Male,Emergency,Trauma Care,4/18/2025,New,12:21,13:07,46,4,Discharged
+PT01107,30-44,Female,Paediatrics,Routine Check-up,10/15/2025,Follow-up,13:41,15:12,91,3,Discharged
+PT01108,60+,Male,Surgery,Surgical Consultation,1/21/2025,Emergency,14:38,15:01,23,4,Referred
+PT01109,30-44,Male,Orthopaedics,Physiotherapy,2/12/2025,New,10:20,14:04,224,1,Discharged
+PT01110,60+,Female,Dental,Dental Cleaning,11/21/2025,New,12:20,12:51,31,3,Referred
+PT01111,0-17,Female,General Medicine,Laboratory Review,8/28/2025,Follow-up,15:22,16:32,70,3,Discharged
+PT01112,60+,Female,Emergency,Urgent Treatment,5/30/2025,Emergency,13:30,13:42,12,3,Discharged
+PT01113,18-29,Male,General Medicine,Laboratory Review,11/19/2025,New,9:39,10:10,31,4,Discharged
+PT01114,30-44,Female,Maternity,Postnatal Care,8/4/2025,Follow-up,13:30,13:43,13,3,Discharged
+PT01115,45-59,Male,General Medicine,Laboratory Review,10/1/2025,New,9:19,9:46,27,3,Discharged
+PT01116,0-17,Male,Surgery,Pre-operative Review,5/18/2025,Follow-up,8:21,9:44,83,3,Discharged
+PT01117,18-29,Male,General Medicine,Routine Check-up,6/9/2025,Follow-up,10:39,11:03,24,4,Discharged
+PT01118,30-44,Male,General Medicine,Routine Check-up,11/6/2025,New,9:24,9:46,22,4,Discharged
+PT01119,30-44,Female,Dermatology,Wound Review,4/29/2025,Emergency,10:21,10:29,8,2,Referred
+PT01120,60+,Female,Emergency,Trauma Care,9/22/2025,Follow-up,8:57,9:26,29,5,Admitted
+PT01121,60+,Male,Emergency,Urgent Treatment,5/22/2025,New,9:09,9:49,40,4,Referred
+PT01122,18-29,Female,Paediatrics,Routine Check-up,5/16/2025,New,7:39,7:45,6,5,Discharged
+PT01123,18-29,Male,Orthopaedics,Fracture Review,1/17/2025,New,11:02,11:27,25,4,Referred
+PT01124,60+,Male,Emergency,Emergency Assessment,7/25/2025,New,9:59,10:02,3,4,Discharged
+PT01125,60+,Female,General Medicine,Laboratory Review,12/7/2025,New,14:43,14:57,14,3,Discharged
+PT01126,30-44,Female,Paediatrics,Immunisation,10/15/2025,New,10:11,10:38,27,4,Discharged
+PT01127,0-17,Female,Surgery,Wound Dressing,9/15/2025,Follow-up,12:32,13:36,64,5,Discharged
+PT01128,30-44,Female,General Medicine,Routine Check-up,6/2/2025,New,8:30,9:03,33,3,Discharged
+PT01129,18-29,Male,Dermatology,Skin Treatment,12/3/2025,New,10:36,11:49,73,4,Admitted
+PT01130,60+,Female,Cardiology,Cardiac Consultation,3/22/2025,New,13:26,13:52,26,5,Admitted
+PT01131,30-44,Female,Cardiology,Cardiac Consultation,4/16/2025,Follow-up,12:25,12:54,29,4,Discharged
+PT01132,45-59,Female,Emergency,Emergency Assessment,2/17/2025,Follow-up,11:36,12:02,26,5,Referred
+PT01133,18-29,Female,Dermatology,Wound Review,12/11/2025,Emergency,10:31,11:22,51,3,Discharged
+PT01134,60+,Female,Cardiology,Blood Pressure Review,2/28/2025,Follow-up,13:24,14:22,58,4,Discharged
+PT01135,0-17,Male,Dental,Tooth Extraction,11/26/2025,Follow-up,10:42,10:57,15,5,Discharged
+PT01136,45-59,Female,Dermatology,Skin Treatment,2/16/2025,Follow-up,10:43,11:18,35,4,Discharged
+PT01137,18-29,Male,Cardiology,Blood Pressure Review,4/26/2025,Emergency,15:15,15:45,30,4,Discharged
+PT01138,60+,Female,Surgery,Pre-operative Review,6/10/2025,Follow-up,7:18,8:18,60,4,Discharged
+PT01139,45-59,Male,Dermatology,Skin Consultation,7/22/2025,Follow-up,10:11,10:49,38,3,Discharged
+PT01140,45-59,Male,Emergency,Emergency Assessment,10/10/2025,New,7:06,7:41,35,3,Discharged
+PT01141,30-44,Male,Dermatology,Skin Treatment,9/14/2025,New,13:49,14:58,69,3,Discharged
+PT01142,45-59,Female,Paediatrics,Routine Check-up,8/16/2025,New,10:36,11:12,36,5,Discharged
+PT01143,30-44,Female,Emergency,Urgent Treatment,1/11/2025,Follow-up,14:09,14:16,7,2,Referred
+PT01144,45-59,Male,Orthopaedics,Bone/Joint Consultation,1/13/2025,New,13:59,14:20,21,4,Discharged
+PT01145,45-59,Female,General Medicine,Routine Check-up,5/28/2025,Follow-up,8:29,9:18,49,4,Discharged
+PT01146,45-59,Female,General Medicine,Consultation,8/19/2025,Follow-up,14:05,14:23,18,4,Discharged
+PT01147,30-44,Female,Maternity,Obstetric Consultation,8/7/2025,New,9:24,12:04,160,3,Discharged
+PT01148,0-17,Male,General Medicine,Consultation,8/7/2025,Follow-up,9:26,9:35,9,4,Discharged
+PT01149,30-44,Female,Maternity,Postnatal Care,12/3/2025,Follow-up,11:22,11:28,6,5,Discharged
+PT01150,60+,Female,Dental,Dental Consultation,9/5/2025,Emergency,15:29,16:19,50,3,Discharged
+PT01151,45-59,Female,Surgery,Wound Dressing,6/28/2025,Follow-up,8:12,9:03,51,2,Discharged
+PT01152,60+,Female,Surgery,Wound Dressing,11/20/2025,Follow-up,15:39,16:07,28,3,Discharged
+PT01153,60+,Female,General Medicine,Laboratory Review,4/9/2025,New,11:07,11:18,11,4,Discharged
+PT01154,0-17,Female,General Medicine,Laboratory Review,11/8/2025,Follow-up,15:14,16:27,73,4,Discharged
+PT01155,45-59,Male,Paediatrics,Routine Check-up,4/28/2025,Follow-up,11:04,11:24,20,5,Referred
+PT01156,18-29,Female,Paediatrics,Routine Check-up,2/19/2025,Follow-up,14:41,14:53,12,5,Discharged
+PT01157,60+,Female,General Medicine,Routine Check-up,12/24/2025,Emergency,10:38,10:46,8,4,Discharged
+PT01158,45-59,Female,Surgery,Surgical Consultation,1/24/2025,Follow-up,11:09,12:11,62,4,Discharged
+PT01159,60+,Male,Maternity,Antenatal Care,1/1/2025,Follow-up,13:26,13:55,29,5,Discharged
+PT01160,45-59,Female,General Medicine,Laboratory Review,7/11/2025,Follow-up,9:17,9:57,40,4,Discharged
+PT01161,18-29,Female,Surgery,Wound Dressing,1/10/2025,New,9:04,9:54,50,3,Discharged
+PT01162,0-17,Male,Orthopaedics,Fracture Review,7/2/2025,Follow-up,9:52,10:22,30,4,Discharged
+PT01163,30-44,Female,Maternity,Postnatal Care,1/3/2025,New,12:39,13:01,22,4,Discharged
+PT01164,18-29,Female,Emergency,Trauma Care,12/10/2025,New,7:14,7:43,29,4,Discharged
+PT01165,45-59,Female,Eye Clinic,Eye Examination,3/5/2025,Follow-up,16:58,17:43,45,4,Referred
+PT01166,0-17,Male,General Medicine,Routine Check-up,12/13/2025,Follow-up,10:20,10:57,37,5,Discharged
+PT01167,45-59,Female,Maternity,Obstetric Consultation,1/3/2025,New,11:28,12:34,66,3,Discharged
+PT01168,30-44,Male,Dental,Dental Consultation,3/10/2025,New,9:37,10:48,71,3,Referred
+PT01169,0-17,Female,Orthopaedics,Fracture Review,4/1/2025,New,14:49,15:10,21,4,Discharged
+PT01170,0-17,Male,Surgery,Pre-operative Review,7/13/2025,Follow-up,14:18,14:58,40,4,Discharged
+PT01171,45-59,Male,Eye Clinic,Eye Examination,9/2/2025,Emergency,7:19,7:22,3,5,Discharged
+PT01172,18-29,Female,Emergency,Emergency Assessment,8/27/2025,Follow-up,16:45,17:00,15,4,Discharged
+PT01173,18-29,Male,Paediatrics,Routine Check-up,2/14/2025,Follow-up,12:46,13:12,26,4,Admitted
+PT01174,45-59,Male,Paediatrics,Immunisation,5/19/2025,Emergency,10:18,10:24,6,3,Discharged
+PT01175,0-17,Female,Dental,Dental Cleaning,12/25/2025,New,13:08,13:11,3,3,Referred
+PT01176,18-29,Female,Orthopaedics,Physiotherapy,12/15/2025,Follow-up,11:00,12:06,66,4,Discharged
+PT01177,30-44,Female,Dental,Dental Cleaning,7/18/2025,Follow-up,11:55,12:33,38,4,Discharged
+PT01178,60+,Female,Dental,Dental Consultation,1/30/2025,Follow-up,10:08,11:09,61,5,Discharged
+PT01179,18-29,Male,General Medicine,Laboratory Review,10/13/2025,Follow-up,13:41,14:30,49,4,Discharged
+PT01180,45-59,Male,Emergency,Urgent Treatment,10/20/2025,New,9:38,10:14,36,4,Discharged
+PT01181,18-29,Female,Orthopaedics,Physiotherapy,5/6/2025,Follow-up,7:18,7:34,16,4,Referred
+PT01182,30-44,Male,Surgery,Surgical Consultation,12/6/2025,New,8:40,9:02,22,4,Referred
+PT01183,30-44,Male,General Medicine,Laboratory Review,9/7/2025,New,11:41,12:06,25,5,Discharged
+PT01184,45-59,Female,Orthopaedics,Bone/Joint Consultation,1/8/2025,Follow-up,10:34,10:50,16,4,Discharged
+PT01185,18-29,Male,Orthopaedics,Physiotherapy,11/23/2025,Emergency,8:19,8:33,14,2,Discharged
+PT01186,0-17,Male,General Medicine,Routine Check-up,4/2/2025,Follow-up,16:11,17:13,62,4,Discharged
+PT01187,0-17,Male,Paediatrics,Immunisation,12/22/2025,Emergency,16:42,17:01,19,3,Discharged
+PT01188,60+,Male,General Medicine,Consultation,4/11/2025,New,8:04,8:26,22,5,Discharged
+PT01189,30-44,Female,Emergency,Trauma Care,4/8/2025,Follow-up,14:47,14:55,8,4,Discharged
+PT01190,18-29,Male,Orthopaedics,Fracture Review,3/3/2025,Follow-up,10:17,10:50,33,4,Discharged
+PT01191,30-44,Male,Paediatrics,Routine Check-up,10/3/2025,Follow-up,11:37,12:38,61,4,Discharged
+PT01192,18-29,Female,Orthopaedics,Fracture Review,4/24/2025,New,8:08,8:39,31,4,Discharged
+PT01193,30-44,Female,General Medicine,Consultation,6/17/2025,New,8:29,8:43,14,5,Discharged
+PT01194,45-59,Female,Paediatrics,Routine Check-up,4/28/2025,New,16:24,16:33,9,3,Discharged
+PT01195,18-29,Male,General Medicine,Laboratory Review,9/15/2025,New,7:01,7:32,31,3,Discharged
+PT01196,45-59,Female,General Medicine,Routine Check-up,10/8/2025,Follow-up,11:07,12:13,66,3,Discharged
+PT01197,60+,Male,Emergency,Trauma Care,4/14/2025,Follow-up,7:25,7:51,26,3,Discharged
+PT01198,30-44,Female,General Medicine,Consultation,4/30/2025,New,8:16,9:46,90,4,Discharged
+PT01199,18-29,Female,Emergency,Trauma Care,11/1/2025,New,11:36,12:21,45,4,Discharged
+PT01200,60+,Male,General Medicine,Consultation,11/2/2025,Emergency,10:26,10:46,20,5,Discharged
+PT01201,18-29,Male,Maternity,Obstetric Consultation,12/9/2025,Follow-up,10:41,11:17,36,4,Discharged
+PT01202,30-44,Male,General Medicine,Consultation,4/13/2025,New,7:13,7:44,31,4,Discharged
+PT01203,18-29,Male,Eye Clinic,Eye Treatment,4/21/2025,New,15:47,16:41,54,5,Admitted
+PT01204,0-17,Female,Eye Clinic,Eye Treatment,6/2/2025,New,11:08,12:10,62,4,Discharged
+PT01205,18-29,Female,Surgery,Wound Dressing,6/24/2025,New,8:15,8:38,23,4,Referred
+PT01206,30-44,Female,Maternity,Postnatal Care,2/15/2025,Emergency,12:20,12:28,8,5,Discharged
+PT01207,30-44,Female,General Medicine,Consultation,2/3/2025,New,12:00,12:23,23,4,Discharged
+PT01208,45-59,Female,Maternity,Postnatal Care,5/2/2025,Follow-up,12:57,13:28,31,5,Discharged
+PT01209,60+,Female,Paediatrics,Immunisation,11/12/2025,Follow-up,9:43,10:21,38,5,Discharged
+PT01210,0-17,Female,Maternity,Antenatal Care,8/6/2025,New,9:44,10:46,62,3,Discharged
+PT01211,30-44,Female,Eye Clinic,Eye Examination,9/17/2025,New,15:38,15:48,10,4,Discharged
+PT01212,18-29,Male,Orthopaedics,Bone/Joint Consultation,6/18/2025,New,9:46,10:04,18,4,Discharged
+PT01213,45-59,Female,Cardiology,ECG Review,3/10/2025,Emergency,9:06,9:24,18,5,Discharged
+PT01214,0-17,Male,Orthopaedics,Fracture Review,5/13/2025,New,10:17,10:41,24,4,Discharged
+PT01215,45-59,Female,Surgery,Surgical Consultation,10/5/2025,Follow-up,10:05,10:36,31,3,Discharged
+PT01216,30-44,Female,Eye Clinic,Eye Treatment,4/1/2025,Emergency,8:09,8:24,15,5,Discharged
+PT01217,30-44,Male,Paediatrics,Child Consultation,5/2/2025,New,14:48,14:58,10,3,Admitted
+PT01218,45-59,Male,Orthopaedics,Fracture Review,6/3/2025,Follow-up,8:48,9:11,23,4,Discharged
+PT01219,30-44,Male,Maternity,Obstetric Consultation,6/10/2025,New,10:54,11:13,19,3,Discharged
+PT01220,45-59,Female,Surgery,Pre-operative Review,1/7/2025,New,8:34,9:12,38,3,Discharged
+PT01221,45-59,Female,Emergency,Trauma Care,3/16/2025,New,10:32,10:39,7,5,Discharged
+PT01222,30-44,Female,Emergency,Trauma Care,7/8/2025,Follow-up,13:06,13:20,14,5,Discharged
+PT01223,30-44,Female,General Medicine,Routine Check-up,10/18/2025,New,8:41,9:29,48,4,Discharged
+PT01224,18-29,Male,Emergency,Trauma Care,12/6/2025,Follow-up,15:57,16:31,34,4,Discharged
+PT01225,60+,Male,General Medicine,Consultation,1/19/2025,Emergency,14:33,15:10,37,4,Admitted
+PT01226,45-59,Male,Maternity,Postnatal Care,1/10/2025,New,9:01,10:07,66,3,Discharged
+PT01227,60+,Female,Surgery,Surgical Consultation,4/28/2025,New,13:19,15:15,116,3,Discharged
+PT01228,0-17,Female,Dermatology,Skin Treatment,8/5/2025,Follow-up,8:39,9:21,42,3,Discharged
+PT01229,18-29,Male,General Medicine,Laboratory Review,3/27/2025,New,10:48,11:07,19,3,Referred
+PT01230,60+,Male,Eye Clinic,Vision Screening,11/17/2025,Follow-up,10:48,11:19,31,4,Discharged
+PT01231,30-44,Male,General Medicine,Routine Check-up,8/25/2025,Follow-up,10:54,10:57,3,5,Referred
+PT01232,18-29,Male,Maternity,Obstetric Consultation,9/12/2025,Follow-up,8:44,9:49,65,4,Discharged
+PT01233,60+,Female,Maternity,Obstetric Consultation,7/10/2025,Follow-up,8:59,9:55,56,5,Discharged
+PT01234,18-29,Female,Maternity,Obstetric Consultation,1/22/2025,Follow-up,11:51,12:41,50,5,Discharged
+PT01235,45-59,Female,Paediatrics,Routine Check-up,8/12/2025,New,11:49,12:02,13,5,Referred
+PT01236,18-29,Male,Cardiology,ECG Review,9/23/2025,Follow-up,14:14,15:45,91,4,Discharged
+PT01237,45-59,Male,Dermatology,Skin Consultation,3/18/2025,Follow-up,8:06,8:11,5,4,Discharged
+PT01238,30-44,Male,Surgery,Pre-operative Review,3/27/2025,Emergency,11:36,11:38,2,3,Discharged
+PT01239,30-44,Male,Emergency,Emergency Assessment,7/20/2025,Emergency,9:55,9:58,3,4,Discharged
+PT01240,45-59,Female,Dental,Dental Consultation,1/31/2025,New,9:36,10:48,72,4,Discharged
+PT01241,60+,Male,Maternity,Antenatal Care,1/7/2025,Emergency,10:13,10:39,26,4,Discharged
+PT01242,30-44,Male,Orthopaedics,Physiotherapy,8/16/2025,Follow-up,9:07,9:25,18,4,Discharged
+PT01243,30-44,Female,Orthopaedics,Fracture Review,5/31/2025,New,8:43,9:36,53,4,Discharged
+PT01244,18-29,Female,Dental,Dental Cleaning,7/8/2025,Emergency,10:04,10:17,13,4,Discharged
+PT01245,0-17,Female,General Medicine,Consultation,8/30/2025,New,10:54,11:02,8,4,Discharged
+PT01246,45-59,Female,Surgery,Wound Dressing,6/11/2025,New,10:30,11:33,63,3,Discharged
+PT01247,0-17,Male,General Medicine,Consultation,1/3/2025,New,15:55,16:58,63,3,Discharged
+PT01248,30-44,Male,Cardiology,Blood Pressure Review,4/24/2025,Emergency,7:38,8:01,23,5,Discharged
+PT01249,0-17,Male,Paediatrics,Immunisation,11/6/2025,New,16:22,16:34,12,4,Discharged
+PT01250,45-59,Female,Surgery,Wound Dressing,1/7/2025,Emergency,16:04,16:36,32,4,Discharged
+PT01251,30-44,Male,Dermatology,Skin Treatment,2/13/2025,New,16:56,18:27,91,4,Discharged
+PT01252,18-29,Female,Cardiology,Cardiac Consultation,8/3/2025,Follow-up,8:14,8:57,43,4,Discharged
+PT01253,0-17,Male,Cardiology,ECG Review,4/28/2025,Follow-up,9:34,9:51,17,4,Discharged
+PT01254,45-59,Male,Orthopaedics,Fracture Review,8/5/2025,Emergency,7:52,7:58,6,5,Discharged
+PT01255,18-29,Female,Eye Clinic,Vision Screening,2/25/2025,Follow-up,9:44,10:21,37,3,Discharged
+PT01256,18-29,Male,Paediatrics,Child Consultation,8/13/2025,Follow-up,8:17,9:26,69,4,Discharged
+PT01257,60+,Male,Maternity,Antenatal Care,1/8/2025,Follow-up,12:45,13:40,55,5,Discharged
+PT01258,30-44,Male,Dental,Tooth Extraction,2/2/2025,Follow-up,9:56,10:24,28,5,Discharged
+PT01259,45-59,Female,Maternity,Obstetric Consultation,7/14/2025,Follow-up,14:24,15:26,62,3,Discharged
+PT01260,60+,Male,Orthopaedics,Bone/Joint Consultation,6/19/2025,New,12:22,13:02,40,4,Discharged
+PT01261,30-44,Male,Emergency,Emergency Assessment,8/5/2025,Follow-up,8:56,9:16,20,5,Discharged
+PT01262,0-17,Female,Dental,Dental Consultation,12/20/2025,Emergency,9:22,10:06,44,4,Discharged
+PT01263,18-29,Female,Orthopaedics,Bone/Joint Consultation,9/1/2025,Emergency,12:37,12:56,19,4,Discharged
+PT01264,45-59,Female,Dental,Dental Consultation,11/12/2025,Follow-up,9:07,9:23,16,4,Discharged
+PT01265,60+,Female,Paediatrics,Immunisation,10/7/2025,Follow-up,8:37,9:00,23,5,Discharged
+PT01266,18-29,Male,Eye Clinic,Eye Treatment,11/21/2025,New,13:26,14:00,34,3,Discharged
+PT01267,0-17,Male,Eye Clinic,Eye Treatment,1/19/2025,Follow-up,9:34,10:22,48,5,Discharged
+PT01268,45-59,Male,Eye Clinic,Eye Treatment,8/24/2025,Follow-up,9:52,10:22,30,5,Discharged
+PT01269,18-29,Female,Maternity,Antenatal Care,7/4/2025,New,11:24,11:43,19,5,Admitted
+PT01270,45-59,Male,Surgery,Pre-operative Review,4/10/2025,Follow-up,9:26,10:05,39,3,Discharged
+PT01271,45-59,Female,General Medicine,Consultation,12/12/2025,Follow-up,8:45,9:11,26,5,Discharged
+PT01272,18-29,Male,General Medicine,Routine Check-up,7/17/2025,New,10:26,11:25,59,4,Discharged
+PT01273,18-29,Male,General Medicine,Routine Check-up,3/20/2025,New,10:14,11:05,51,3,Discharged
+PT01274,18-29,Female,General Medicine,Laboratory Review,2/12/2025,New,7:39,7:51,12,4,Discharged
+PT01275,30-44,Female,Surgery,Wound Dressing,4/1/2025,Emergency,9:13,9:27,14,5,Discharged
+PT01276,18-29,Male,Paediatrics,Routine Check-up,12/30/2025,Follow-up,15:37,16:02,25,5,Discharged
+PT01277,60+,Female,Surgery,Wound Dressing,1/13/2025,New,15:30,15:57,27,3,Discharged
+PT01278,18-29,Female,General Medicine,Routine Check-up,8/24/2025,Follow-up,9:27,9:56,29,3,Discharged
+PT01279,18-29,Female,General Medicine,Consultation,12/23/2025,Follow-up,8:26,8:38,12,5,Discharged
+PT01280,45-59,Female,General Medicine,Consultation,6/1/2025,Follow-up,12:53,13:39,46,3,Discharged
+PT01281,0-17,Male,Maternity,Obstetric Consultation,11/29/2025,Follow-up,9:21,10:28,67,3,Discharged
+PT01282,45-59,Male,Paediatrics,Routine Check-up,6/12/2025,New,14:05,14:48,43,4,Discharged
+PT01283,0-17,Female,Maternity,Postnatal Care,1/8/2025,New,11:13,12:12,59,5,Discharged
+PT01284,45-59,Female,Dermatology,Skin Treatment,10/24/2025,New,11:44,12:10,26,4,Discharged
+PT01285,45-59,Female,Maternity,Antenatal Care,12/11/2025,Emergency,13:36,13:43,7,4,Discharged
+PT01286,18-29,Female,Maternity,Antenatal Care,5/19/2025,New,16:16,16:21,5,5,Discharged
+PT01287,30-44,Male,Paediatrics,Child Consultation,7/14/2025,Follow-up,7:30,7:53,23,4,Discharged
+PT01288,18-29,Female,General Medicine,Laboratory Review,8/22/2025,Follow-up,8:54,9:21,27,4,Referred
+PT01289,45-59,Female,Emergency,Urgent Treatment,9/27/2025,New,11:38,12:11,33,5,Discharged
+PT01290,18-29,Female,General Medicine,Routine Check-up,1/15/2025,New,8:44,9:42,58,3,Discharged
+PT01291,30-44,Male,Dental,Tooth Extraction,9/23/2025,Follow-up,11:05,11:45,40,3,Discharged
+PT01292,60+,Male,Surgery,Wound Dressing,11/13/2025,Follow-up,9:13,9:46,33,5,Discharged
+PT01293,60+,Female,Eye Clinic,Eye Treatment,7/29/2025,New,8:24,8:36,12,5,Admitted
+PT01294,45-59,Male,Maternity,Antenatal Care,5/7/2025,New,12:52,14:28,96,3,Discharged
+PT01295,60+,Female,Surgery,Pre-operative Review,3/8/2025,Follow-up,9:00,9:16,16,4,Referred
+PT01296,60+,Male,Maternity,Obstetric Consultation,6/2/2025,Follow-up,10:45,11:45,60,4,Discharged
+PT01297,45-59,Female,Paediatrics,Routine Check-up,2/14/2025,Emergency,11:49,11:55,6,5,Discharged
+PT01298,60+,Male,Maternity,Obstetric Consultation,10/13/2025,Follow-up,12:44,13:02,18,4,Discharged
+PT01299,18-29,Male,Paediatrics,Immunisation,5/22/2025,Follow-up,9:51,10:04,13,5,Referred
+PT01300,30-44,Female,Paediatrics,Routine Check-up,7/1/2025,Follow-up,16:18,16:55,37,4,Admitted
+PT01301,45-59,Male,General Medicine,Laboratory Review,12/21/2025,Follow-up,8:58,9:28,30,5,Discharged
+PT01302,60+,Female,Dental,Tooth Extraction,9/17/2025,New,7:02,7:59,57,4,Discharged
+PT01303,60+,Male,General Medicine,Routine Check-up,11/19/2025,Follow-up,14:49,14:54,5,4,Discharged
+PT01304,60+,Male,Paediatrics,Routine Check-up,2/19/2025,Emergency,8:05,8:51,46,5,Discharged
+PT01305,0-17,Female,General Medicine,Consultation,10/12/2025,Emergency,13:48,14:03,15,5,Discharged
+PT01306,18-29,Male,Maternity,Antenatal Care,12/20/2025,Follow-up,11:05,11:21,16,4,Discharged
+PT01307,60+,Female,General Medicine,Consultation,8/5/2025,Emergency,7:59,8:36,37,4,Discharged
+PT01308,30-44,Male,Paediatrics,Child Consultation,7/17/2025,Follow-up,11:54,13:34,100,4,Referred
+PT01309,30-44,Male,Maternity,Antenatal Care,2/18/2025,Follow-up,10:17,11:10,53,4,Discharged
+PT01310,18-29,Male,General Medicine,Routine Check-up,10/17/2025,Follow-up,13:07,13:47,40,4,Discharged
+PT01311,18-29,Male,Paediatrics,Immunisation,4/17/2025,Follow-up,12:50,13:02,12,4,Referred
+PT01312,18-29,Female,Cardiology,ECG Review,9/27/2025,New,9:49,10:08,19,4,Admitted
+PT01313,18-29,Female,Cardiology,Cardiac Consultation,10/16/2025,New,9:02,10:38,96,3,Discharged
+PT01314,18-29,Female,Paediatrics,Routine Check-up,6/30/2025,New,9:49,9:56,7,5,Referred
+PT01315,60+,Female,Paediatrics,Routine Check-up,12/6/2025,Follow-up,7:28,7:38,10,5,Referred
+PT01316,45-59,Male,Emergency,Urgent Treatment,4/23/2025,Emergency,15:01,15:05,4,4,Discharged
+PT01317,30-44,Female,Orthopaedics,Bone/Joint Consultation,2/2/2025,Emergency,8:53,9:40,47,5,Discharged
+PT01318,0-17,Male,Orthopaedics,Fracture Review,9/17/2025,Follow-up,8:29,9:13,44,4,Discharged
+PT01319,45-59,Male,Cardiology,ECG Review,8/16/2025,Follow-up,10:18,12:05,107,3,Discharged
+PT01320,30-44,Female,Surgery,Pre-operative Review,11/5/2025,New,9:31,10:13,42,4,Discharged
+PT01321,18-29,Female,General Medicine,Consultation,11/25/2025,Follow-up,8:56,9:20,24,4,Admitted
+PT01322,18-29,Female,Surgery,Wound Dressing,5/10/2025,Follow-up,13:15,15:15,120,4,Discharged
+PT01323,30-44,Female,Eye Clinic,Eye Treatment,9/20/2025,Follow-up,10:34,10:49,15,5,Discharged
+PT01324,0-17,Male,Paediatrics,Immunisation,8/28/2025,New,9:57,11:17,80,3,Discharged
+PT01325,30-44,Male,Emergency,Emergency Assessment,4/17/2025,Follow-up,14:55,15:02,7,4,Discharged
+PT01326,30-44,Female,Dental,Tooth Extraction,11/6/2025,New,8:36,8:57,21,5,Discharged
+PT01327,30-44,Male,Eye Clinic,Eye Treatment,3/29/2025,New,10:47,10:58,11,5,Discharged
+PT01328,18-29,Female,Emergency,Emergency Assessment,8/21/2025,Follow-up,13:32,13:49,17,5,Discharged
+PT01329,30-44,Female,General Medicine,Routine Check-up,5/4/2025,New,10:28,10:41,13,3,Discharged
+PT01330,30-44,Male,Surgery,Pre-operative Review,8/18/2025,New,11:10,11:34,24,4,Referred
+PT01331,60+,Female,Eye Clinic,Eye Examination,1/17/2025,New,10:02,10:46,44,5,Admitted
+PT01332,30-44,Female,Emergency,Urgent Treatment,4/18/2025,Follow-up,8:42,8:49,7,5,Referred
+PT01333,18-29,Female,Maternity,Obstetric Consultation,3/26/2025,New,14:37,15:25,48,3,Discharged
+PT01334,60+,Male,Cardiology,Blood Pressure Review,7/7/2025,Follow-up,7:11,8:40,89,3,Discharged
+PT01335,60+,Male,General Medicine,Routine Check-up,8/23/2025,New,14:35,15:46,71,4,Discharged
+PT01336,45-59,Female,Orthopaedics,Physiotherapy,12/31/2025,New,11:37,12:45,68,3,Discharged
+PT01337,30-44,Male,Cardiology,Cardiac Consultation,4/6/2025,Emergency,9:55,10:39,44,4,Discharged
+PT01338,30-44,Female,Emergency,Emergency Assessment,12/10/2025,Follow-up,11:49,12:06,17,5,Discharged
+PT01339,60+,Female,General Medicine,Consultation,6/3/2025,Follow-up,12:39,13:21,42,4,Discharged
+PT01340,18-29,Female,General Medicine,Routine Check-up,8/11/2025,Emergency,12:45,12:52,7,3,Discharged
+PT01341,30-44,Male,General Medicine,Consultation,8/25/2025,New,14:08,15:18,70,5,Discharged
+PT01342,45-59,Female,General Medicine,Routine Check-up,5/30/2025,Emergency,15:27,16:08,41,5,Discharged
+PT01343,0-17,Female,Emergency,Trauma Care,12/20/2025,New,9:17,9:23,6,4,Discharged
+PT01344,60+,Female,Paediatrics,Child Consultation,5/21/2025,Emergency,13:06,13:30,24,3,Discharged
+PT01345,0-17,Male,Cardiology,ECG Review,3/5/2025,Follow-up,12:49,15:09,140,3,Discharged
+PT01346,45-59,Female,Maternity,Antenatal Care,12/23/2025,New,9:19,11:03,104,4,Discharged
+PT01347,18-29,Male,Paediatrics,Immunisation,11/23/2025,New,14:36,14:45,9,2,Discharged
+PT01348,30-44,Female,General Medicine,Consultation,12/15/2025,Follow-up,8:11,8:55,44,4,Discharged
+PT01349,18-29,Male,Dental,Tooth Extraction,2/15/2025,Follow-up,11:00,11:17,17,4,Discharged
+PT01350,60+,Female,General Medicine,Laboratory Review,1/31/2025,Emergency,9:39,10:34,55,4,Referred
+PT01351,18-29,Male,Dental,Dental Cleaning,4/30/2025,Emergency,8:38,8:53,15,4,Admitted
+PT01352,0-17,Male,General Medicine,Consultation,11/8/2025,New,13:16,14:06,50,4,Discharged
+PT01353,30-44,Female,Paediatrics,Immunisation,9/25/2025,Follow-up,9:44,9:49,5,4,Discharged
+PT01354,0-17,Female,General Medicine,Consultation,1/11/2025,Follow-up,9:47,10:39,52,4,Discharged
+PT01355,0-17,Female,General Medicine,Laboratory Review,4/24/2025,Emergency,13:40,14:02,22,3,Discharged
+PT01356,0-17,Female,General Medicine,Consultation,4/2/2025,New,8:01,8:13,12,5,Discharged
+PT01357,45-59,Male,Surgery,Wound Dressing,4/24/2025,Follow-up,7:36,8:07,31,5,Discharged
+PT01358,45-59,Female,Eye Clinic,Eye Examination,11/21/2025,New,8:26,8:43,17,4,Discharged
+PT01359,45-59,Female,General Medicine,Routine Check-up,9/4/2025,New,9:04,10:19,75,5,Discharged
+PT01360,30-44,Female,Maternity,Obstetric Consultation,10/8/2025,New,8:13,8:55,42,4,Referred
+PT01361,30-44,Female,Maternity,Antenatal Care,2/1/2025,New,8:14,8:30,16,5,Discharged
+PT01362,30-44,Female,General Medicine,Consultation,1/12/2025,Follow-up,13:08,13:17,9,4,Discharged
+PT01363,30-44,Male,Dental,Tooth Extraction,6/13/2025,Follow-up,14:26,14:53,27,3,Discharged
+PT01364,45-59,Male,Eye Clinic,Eye Examination,3/13/2025,New,8:26,8:52,26,5,Discharged
+PT01365,18-29,Male,Dental,Dental Consultation,12/27/2025,New,12:51,13:04,13,5,Discharged
+PT01366,0-17,Female,General Medicine,Routine Check-up,3/14/2025,New,12:17,12:40,23,5,Discharged
+PT01367,30-44,Female,Maternity,Obstetric Consultation,10/11/2025,New,9:00,9:06,6,3,Discharged
+PT01368,60+,Male,Orthopaedics,Bone/Joint Consultation,6/16/2025,Emergency,12:11,12:19,8,4,Discharged
+PT01369,30-44,Male,General Medicine,Consultation,8/18/2025,Emergency,12:18,12:59,41,4,Discharged
+PT01370,30-44,Female,Surgery,Pre-operative Review,7/11/2025,New,11:59,13:19,80,4,Discharged
+PT01371,18-29,Male,Maternity,Obstetric Consultation,5/13/2025,New,15:31,16:15,44,4,Discharged
+PT01372,0-17,Male,General Medicine,Routine Check-up,4/22/2025,New,8:49,9:37,48,4,Discharged
+PT01373,18-29,Male,Orthopaedics,Bone/Joint Consultation,4/14/2025,New,9:30,10:09,39,3,Referred
+PT01374,60+,Male,Emergency,Urgent Treatment,6/16/2025,New,9:35,10:13,38,4,Discharged
+PT01375,0-17,Male,General Medicine,Consultation,3/3/2025,New,9:04,9:33,29,3,Discharged
+PT01376,0-17,Female,General Medicine,Laboratory Review,8/22/2025,Follow-up,12:41,13:20,39,3,Discharged
+PT01377,30-44,Male,General Medicine,Consultation,3/10/2025,Follow-up,7:16,7:25,9,5,Discharged
+PT01378,0-17,Female,Maternity,Postnatal Care,2/20/2025,Follow-up,8:46,9:08,22,5,Discharged
+PT01379,18-29,Male,General Medicine,Routine Check-up,3/23/2025,New,11:46,12:13,27,4,Discharged
+PT01380,30-44,Female,Orthopaedics,Bone/Joint Consultation,12/31/2025,Follow-up,9:09,9:22,13,4,Referred
+PT01381,60+,Male,Maternity,Antenatal Care,11/10/2025,Follow-up,8:41,8:52,11,3,Discharged
+PT01382,18-29,Female,Emergency,Trauma Care,1/29/2025,Emergency,9:00,9:03,3,3,Discharged
+PT01383,30-44,Female,Dental,Tooth Extraction,10/27/2025,Follow-up,7:39,7:55,16,4,Discharged
+PT01384,60+,Male,Paediatrics,Child Consultation,9/7/2025,New,8:14,9:36,82,3,Discharged
+PT01385,0-17,Female,Paediatrics,Routine Check-up,2/11/2025,Follow-up,9:55,10:08,13,4,Discharged
+PT01386,30-44,Female,Surgery,Wound Dressing,7/26/2025,Emergency,13:03,13:28,25,5,Discharged
+PT01387,45-59,Male,General Medicine,Laboratory Review,1/12/2025,Follow-up,9:00,9:34,34,3,Admitted
+PT01388,0-17,Female,Surgery,Surgical Consultation,7/1/2025,Follow-up,10:52,11:58,66,3,Discharged
+PT01389,30-44,Male,General Medicine,Routine Check-up,5/10/2025,New,9:45,11:59,134,3,Discharged
+PT01390,0-17,Male,Emergency,Trauma Care,5/24/2025,New,12:53,13:12,19,5,Discharged
+PT01391,60+,Male,Surgery,Pre-operative Review,1/20/2025,Emergency,13:10,13:24,14,3,Discharged
+PT01392,30-44,Female,Paediatrics,Routine Check-up,10/7/2025,Follow-up,12:59,13:38,39,4,Discharged
+PT01393,0-17,Female,Surgery,Pre-operative Review,4/11/2025,New,11:43,12:35,52,4,Discharged
+PT01394,30-44,Female,Orthopaedics,Physiotherapy,11/28/2025,New,16:51,17:23,32,4,Discharged
+PT01395,45-59,Female,General Medicine,Routine Check-up,3/29/2025,Follow-up,10:17,12:44,147,3,Admitted
+PT01396,30-44,Male,General Medicine,Routine Check-up,3/2/2025,New,9:04,9:21,17,3,Discharged
+PT01397,30-44,Male,Maternity,Postnatal Care,9/29/2025,Follow-up,9:35,9:39,4,3,Referred
+PT01398,60+,Male,Maternity,Antenatal Care,5/31/2025,Follow-up,11:55,12:14,19,5,Discharged
+PT01399,30-44,Male,Cardiology,Blood Pressure Review,3/8/2025,Follow-up,13:09,13:13,4,5,Discharged
+PT01400,60+,Male,General Medicine,Laboratory Review,10/30/2025,Follow-up,9:02,9:33,31,5,Discharged
+PT01401,18-29,Female,Maternity,Antenatal Care,8/28/2025,New,8:33,8:40,7,4,Discharged
+PT01402,30-44,Female,Eye Clinic,Eye Examination,8/12/2025,Follow-up,11:47,12:22,35,4,Discharged
+PT01403,18-29,Female,Dermatology,Skin Treatment,3/12/2025,New,10:45,11:20,35,4,Discharged
+PT01404,60+,Male,Surgery,Pre-operative Review,7/20/2025,New,9:05,9:29,24,3,Discharged
+PT01405,30-44,Male,Maternity,Antenatal Care,1/12/2025,Emergency,9:04,9:11,7,4,Discharged
+PT01406,18-29,Male,Dermatology,Skin Treatment,2/22/2025,New,13:02,13:47,45,4,Discharged
+PT01407,30-44,Male,General Medicine,Routine Check-up,8/29/2025,New,16:17,16:37,20,4,Discharged
+PT01408,30-44,Male,Paediatrics,Immunisation,2/21/2025,New,16:42,16:57,15,3,Discharged
+PT01409,30-44,Female,General Medicine,Consultation,1/15/2025,Follow-up,8:32,10:36,124,4,Referred
+PT01410,60+,Female,Orthopaedics,Fracture Review,11/15/2025,Emergency,9:57,10:15,18,4,Discharged
+PT01411,60+,Male,Emergency,Urgent Treatment,5/18/2025,New,10:18,10:44,26,3,Discharged
+PT01412,30-44,Male,Dermatology,Skin Treatment,1/18/2025,Follow-up,8:54,9:21,27,4,Discharged
+PT01413,18-29,Female,Surgery,Pre-operative Review,7/14/2025,Follow-up,9:29,10:19,50,4,Discharged
+PT01414,30-44,Female,Surgery,Wound Dressing,3/4/2025,New,9:33,10:14,41,4,Discharged
+PT01415,30-44,Female,Dermatology,Wound Review,6/24/2025,New,9:14,9:29,15,4,Discharged
+PT01416,60+,Female,Cardiology,ECG Review,5/7/2025,New,7:50,9:14,84,4,Discharged
+PT01417,30-44,Female,General Medicine,Routine Check-up,8/15/2025,New,12:26,12:48,22,3,Referred
+PT01418,0-17,Male,Orthopaedics,Bone/Joint Consultation,9/2/2025,Follow-up,7:34,7:40,6,4,Admitted
+PT01419,45-59,Female,Orthopaedics,Physiotherapy,1/21/2025,Follow-up,9:13,10:53,100,4,Referred
+PT01420,18-29,Male,Paediatrics,Immunisation,10/1/2025,Follow-up,11:48,11:55,7,4,Discharged
+PT01421,30-44,Male,Eye Clinic,Eye Examination,9/22/2025,New,8:50,9:02,12,4,Discharged
+PT01422,0-17,Female,Paediatrics,Immunisation,5/8/2025,Emergency,10:42,10:57,15,4,Discharged
+PT01423,18-29,Female,Surgery,Wound Dressing,11/30/2025,New,9:06,10:09,63,3,Discharged
+PT01424,60+,Female,Orthopaedics,Fracture Review,9/5/2025,New,13:31,13:57,26,4,Discharged
+PT01425,30-44,Male,Dental,Tooth Extraction,3/16/2025,Follow-up,10:43,11:03,20,4,Referred
+PT01426,60+,Male,Orthopaedics,Fracture Review,12/19/2025,Follow-up,10:19,10:45,26,4,Discharged
+PT01427,0-17,Male,Dermatology,Skin Treatment,7/4/2025,Follow-up,8:08,8:24,16,4,Admitted
+PT01428,45-59,Female,General Medicine,Routine Check-up,4/19/2025,Follow-up,11:12,11:57,45,4,Referred
+PT01429,18-29,Male,Paediatrics,Immunisation,1/3/2025,Follow-up,12:20,13:17,57,3,Discharged
+PT01430,0-17,Female,Paediatrics,Immunisation,6/9/2025,Follow-up,12:16,12:24,8,3,Discharged
+PT01431,30-44,Female,Surgery,Wound Dressing,7/3/2025,New,7:34,7:54,20,4,Discharged
+PT01432,45-59,Female,Surgery,Surgical Consultation,7/3/2025,New,9:24,9:51,27,4,Discharged
+PT01433,30-44,Male,Emergency,Urgent Treatment,6/8/2025,Follow-up,9:20,10:04,44,4,Discharged
+PT01434,45-59,Male,Maternity,Antenatal Care,11/10/2025,New,16:08,17:38,90,5,Discharged
+PT01435,30-44,Male,Emergency,Trauma Care,2/15/2025,New,11:32,11:40,8,3,Discharged
+PT01436,0-17,Female,Cardiology,Cardiac Consultation,10/6/2025,New,13:07,14:14,67,3,Discharged
+PT01437,0-17,Male,General Medicine,Laboratory Review,3/31/2025,New,9:46,10:30,44,5,Discharged
+PT01438,30-44,Male,Cardiology,ECG Review,1/13/2025,Follow-up,10:30,11:07,37,4,Discharged
+PT01439,30-44,Female,Surgery,Pre-operative Review,5/26/2025,Follow-up,11:23,12:57,94,4,Discharged
+PT01440,0-17,Female,General Medicine,Laboratory Review,9/13/2025,Emergency,7:37,7:59,22,5,Discharged
+PT01441,45-59,Male,Emergency,Trauma Care,12/18/2025,Follow-up,8:17,8:35,18,3,Discharged
+PT01442,60+,Male,Surgery,Pre-operative Review,7/8/2025,New,11:14,12:22,68,3,Discharged
+PT01443,18-29,Female,Dermatology,Wound Review,10/28/2025,Follow-up,13:40,13:59,19,5,Discharged
+PT01444,18-29,Male,Maternity,Antenatal Care,8/1/2025,New,15:01,16:05,64,4,Discharged
+PT01445,45-59,Female,Dental,Dental Cleaning,3/10/2025,Follow-up,10:13,10:59,46,3,Admitted
+PT01446,18-29,Male,General Medicine,Laboratory Review,4/24/2025,Follow-up,8:02,8:43,41,4,Discharged
+PT01447,18-29,Female,Emergency,Trauma Care,12/9/2025,New,9:01,9:42,41,4,Discharged
+PT01448,45-59,Male,General Medicine,Consultation,3/28/2025,Follow-up,16:08,18:07,119,4,Referred
+PT01449,30-44,Female,Paediatrics,Immunisation,3/3/2025,Follow-up,10:49,11:12,23,5,Referred
+PT01450,18-29,Male,Orthopaedics,Fracture Review,12/23/2025,Follow-up,11:45,12:32,47,5,Discharged
+PT01451,30-44,Female,General Medicine,Routine Check-up,2/17/2025,New,11:50,12:27,37,4,Discharged
+PT01452,0-17,Female,Dental,Dental Cleaning,1/10/2025,New,9:37,9:41,4,5,Discharged
+PT01453,18-29,Male,Paediatrics,Routine Check-up,9/4/2025,Follow-up,8:35,9:29,54,5,Discharged
+PT01454,60+,Female,Maternity,Antenatal Care,7/8/2025,Follow-up,8:43,8:57,14,5,Referred
+PT01455,60+,Female,General Medicine,Laboratory Review,8/28/2025,Follow-up,9:09,9:22,13,4,Discharged
+PT01456,0-17,Female,General Medicine,Routine Check-up,4/5/2025,Follow-up,7:54,8:27,33,4,Discharged
+PT01457,60+,Male,General Medicine,Consultation,3/10/2025,New,12:41,12:58,17,3,Discharged
+PT01458,60+,Male,General Medicine,Consultation,9/5/2025,Follow-up,8:24,8:30,6,5,Discharged
+PT01459,30-44,Female,Surgery,Pre-operative Review,7/2/2025,Follow-up,10:08,10:41,33,5,Discharged
+PT01460,60+,Male,Eye Clinic,Vision Screening,11/14/2025,New,11:23,11:35,12,4,Discharged
+PT01461,45-59,Female,Eye Clinic,Vision Screening,5/8/2025,Follow-up,13:07,13:34,27,4,Discharged
+PT01462,45-59,Female,General Medicine,Consultation,8/2/2025,Follow-up,10:53,11:34,41,4,Admitted
+PT01463,0-17,Female,Emergency,Urgent Treatment,11/8/2025,New,12:44,13:05,21,4,Discharged
+PT01464,45-59,Female,Paediatrics,Routine Check-up,2/13/2025,Follow-up,10:55,11:33,38,5,Discharged
+PT01465,18-29,Female,Eye Clinic,Eye Treatment,1/2/2025,Follow-up,11:54,12:25,31,4,Discharged
+PT01466,30-44,Male,Orthopaedics,Fracture Review,11/13/2025,New,11:34,11:43,9,4,Discharged
+PT01467,18-29,Female,General Medicine,Laboratory Review,4/1/2025,Follow-up,13:25,13:56,31,5,Discharged
+PT01468,30-44,Female,General Medicine,Consultation,8/19/2025,New,10:02,10:07,5,5,Discharged
+PT01469,45-59,Female,Surgery,Pre-operative Review,3/2/2025,Follow-up,12:40,13:17,37,4,Discharged
+PT01470,45-59,Male,Dermatology,Wound Review,10/24/2025,New,12:48,13:17,29,4,Discharged
+PT01471,30-44,Female,Paediatrics,Child Consultation,3/4/2025,New,10:10,10:44,34,3,Discharged
+PT01472,45-59,Female,Emergency,Trauma Care,11/10/2025,Follow-up,15:56,16:23,27,3,Discharged
+PT01473,0-17,Female,General Medicine,Laboratory Review,11/10/2025,Follow-up,9:01,9:58,57,4,Discharged
+PT01474,30-44,Female,Cardiology,Blood Pressure Review,8/21/2025,Follow-up,9:35,10:27,52,3,Admitted
+PT01475,45-59,Female,Paediatrics,Routine Check-up,10/14/2025,Follow-up,11:37,12:02,25,5,Discharged
+PT01476,45-59,Female,Surgery,Wound Dressing,2/11/2025,Emergency,10:08,10:39,31,5,Referred
+PT01477,18-29,Female,Eye Clinic,Eye Treatment,3/2/2025,New,10:15,11:26,71,3,Discharged
+PT01478,45-59,Male,Maternity,Postnatal Care,8/17/2025,Follow-up,8:26,9:06,40,4,Discharged
+PT01479,18-29,Female,General Medicine,Routine Check-up,6/14/2025,Follow-up,11:37,12:02,25,4,Discharged
+PT01480,30-44,Female,Surgery,Surgical Consultation,11/1/2025,Follow-up,8:32,9:04,32,3,Discharged
+PT01481,30-44,Female,Orthopaedics,Bone/Joint Consultation,5/21/2025,New,7:04,9:29,145,3,Discharged
+PT01482,30-44,Female,Emergency,Emergency Assessment,10/3/2025,New,8:36,8:46,10,4,Discharged
+PT01483,45-59,Male,Paediatrics,Child Consultation,4/1/2025,New,15:35,16:08,33,2,Referred
+PT01484,18-29,Male,Dental,Dental Cleaning,2/5/2025,Follow-up,9:31,10:19,48,4,Discharged
+PT01485,45-59,Female,Surgery,Pre-operative Review,8/3/2025,Emergency,9:05,9:42,37,4,Discharged
+PT01486,0-17,Female,Paediatrics,Immunisation,1/14/2025,Follow-up,12:17,12:32,15,3,Referred
+PT01487,30-44,Female,Maternity,Postnatal Care,1/29/2025,New,13:31,13:45,14,4,Discharged
+PT01488,30-44,Male,Surgery,Surgical Consultation,10/11/2025,Emergency,9:33,10:08,35,4,Discharged
+PT01489,60+,Male,General Medicine,Laboratory Review,11/27/2025,Follow-up,8:44,9:22,38,3,Discharged
+PT01490,0-17,Male,General Medicine,Laboratory Review,9/10/2025,New,8:38,9:09,31,4,Discharged
+PT01491,45-59,Female,Orthopaedics,Bone/Joint Consultation,6/20/2025,Follow-up,8:38,8:49,11,5,Discharged
+PT01492,30-44,Male,Cardiology,ECG Review,9/23/2025,New,12:27,13:37,70,4,Discharged
+PT01493,30-44,Female,Maternity,Obstetric Consultation,8/26/2025,Follow-up,8:11,9:26,75,5,Discharged
+PT01494,30-44,Female,Paediatrics,Child Consultation,12/3/2025,Follow-up,13:38,14:09,31,5,Discharged
+PT01495,30-44,Male,General Medicine,Consultation,3/10/2025,New,9:42,9:45,3,4,Discharged
+PT01496,30-44,Male,Cardiology,Cardiac Consultation,4/16/2025,Emergency,16:52,17:28,36,4,Discharged
+PT01497,30-44,Female,Emergency,Urgent Treatment,8/4/2025,Follow-up,14:01,14:17,16,5,Discharged
+PT01498,60+,Female,Eye Clinic,Eye Treatment,12/31/2025,Follow-up,12:33,13:35,62,4,Discharged
+PT01499,0-17,Female,Paediatrics,Child Consultation,10/12/2025,New,12:00,12:39,39,3,Discharged
+PT01500,30-44,Male,Cardiology,ECG Review,1/19/2025,Emergency,9:21,10:07,46,4,Discharged
+PT01501,30-44,Female,Orthopaedics,Fracture Review,7/26/2025,Follow-up,16:54,17:26,32,4,Referred
+PT01502,45-59,Male,Paediatrics,Child Consultation,1/28/2025,New,11:35,11:50,15,3,Discharged
+PT01503,18-29,Male,Dental,Dental Consultation,11/25/2025,Follow-up,15:46,16:10,24,3,Discharged
+PT01504,30-44,Male,General Medicine,Laboratory Review,8/10/2025,New,8:25,8:54,29,3,Discharged
+PT01505,45-59,Male,Orthopaedics,Bone/Joint Consultation,12/9/2025,Follow-up,11:45,12:10,25,5,Discharged
+PT01506,45-59,Female,Paediatrics,Immunisation,12/1/2025,Follow-up,10:58,11:57,59,4,Discharged
+PT01507,30-44,Female,Maternity,Obstetric Consultation,8/2/2025,New,10:41,11:14,33,4,Discharged
+PT01508,60+,Male,Emergency,Trauma Care,6/15/2025,Follow-up,13:43,13:52,9,4,Referred
+PT01509,18-29,Female,General Medicine,Laboratory Review,7/8/2025,Follow-up,14:01,14:32,31,3,Discharged
+PT01510,45-59,Male,Maternity,Postnatal Care,8/11/2025,New,8:36,9:10,34,5,Discharged
+PT01511,0-17,Female,Dental,Dental Consultation,7/3/2025,New,7:17,7:28,11,4,Discharged
+PT01512,18-29,Female,Emergency,Urgent Treatment,5/21/2025,Follow-up,8:09,8:38,29,5,Discharged
+PT01513,30-44,Female,Maternity,Obstetric Consultation,7/2/2025,Follow-up,10:25,11:47,82,3,Discharged
+PT01514,0-17,Female,General Medicine,Routine Check-up,4/11/2025,New,8:46,9:14,28,5,Discharged
+PT01515,18-29,Female,Maternity,Postnatal Care,9/6/2025,Emergency,10:35,10:42,7,4,Discharged
+PT01516,60+,Female,General Medicine,Routine Check-up,6/30/2025,New,7:59,9:16,77,4,Discharged
+PT01517,60+,Female,Emergency,Trauma Care,7/25/2025,Follow-up,9:24,9:43,19,4,Referred
+PT01518,18-29,Male,Paediatrics,Immunisation,8/30/2025,Follow-up,7:41,8:22,41,4,Discharged
+PT01519,30-44,Female,Orthopaedics,Physiotherapy,6/26/2025,Emergency,8:39,9:20,41,5,Discharged
+PT01520,18-29,Female,General Medicine,Routine Check-up,1/24/2025,Follow-up,10:50,11:24,34,4,Discharged
+PT01521,60+,Female,Emergency,Urgent Treatment,2/10/2025,New,11:48,12:01,13,5,Discharged
+PT01522,0-17,Female,Cardiology,ECG Review,10/4/2025,New,13:53,14:19,26,4,Admitted
+PT01523,45-59,Female,Maternity,Antenatal Care,4/5/2025,New,11:56,12:49,53,4,Referred
+PT01524,18-29,Male,Maternity,Obstetric Consultation,2/2/2025,Follow-up,10:10,11:17,67,4,Discharged
+PT01525,18-29,Female,Orthopaedics,Physiotherapy,9/15/2025,New,9:19,9:47,28,5,Discharged
+PT01526,45-59,Female,Emergency,Urgent Treatment,2/4/2025,Follow-up,15:06,15:43,37,4,Admitted
+PT01527,30-44,Male,Maternity,Obstetric Consultation,9/11/2025,New,8:09,9:32,83,3,Discharged
+PT01528,18-29,Male,Surgery,Wound Dressing,9/3/2025,New,9:36,10:07,31,4,Discharged
+PT01529,18-29,Female,Emergency,Trauma Care,7/18/2025,Follow-up,14:19,14:26,7,4,Discharged
+PT01530,18-29,Female,Emergency,Trauma Care,7/8/2025,Follow-up,12:44,13:26,42,4,Discharged
+PT01531,45-59,Male,General Medicine,Consultation,9/15/2025,New,7:50,9:10,80,4,Discharged
+PT01532,30-44,Female,General Medicine,Laboratory Review,10/18/2025,Follow-up,10:18,11:07,49,3,Referred
+PT01533,0-17,Female,Dermatology,Wound Review,6/24/2025,New,13:39,14:19,40,5,Discharged
+PT01534,60+,Female,Surgery,Surgical Consultation,8/8/2025,New,9:58,10:28,30,4,Admitted
+PT01535,18-29,Female,Surgery,Surgical Consultation,10/27/2025,Emergency,12:36,13:21,45,4,Discharged
+PT01536,30-44,Female,General Medicine,Consultation,6/6/2025,New,8:33,9:21,48,5,Discharged
+PT01537,60+,Female,Orthopaedics,Physiotherapy,8/5/2025,Follow-up,10:14,10:47,33,4,Admitted
+PT01538,45-59,Female,Maternity,Postnatal Care,4/10/2025,New,12:06,12:27,21,4,Discharged
+PT01539,60+,Male,Dental,Dental Consultation,12/18/2025,New,10:46,11:24,38,5,Discharged
+PT01540,60+,Female,General Medicine,Laboratory Review,1/21/2025,New,8:07,9:28,81,4,Discharged
+PT01541,0-17,Female,Surgery,Pre-operative Review,8/20/2025,New,12:57,13:09,12,4,Discharged
+PT01542,0-17,Female,Paediatrics,Routine Check-up,1/17/2025,Follow-up,9:08,9:28,20,4,Discharged
+PT01543,0-17,Female,Dermatology,Wound Review,4/9/2025,Emergency,16:29,16:41,12,5,Discharged
+PT01544,30-44,Female,Maternity,Obstetric Consultation,2/22/2025,New,7:23,7:35,12,5,Discharged
+PT01545,45-59,Male,General Medicine,Consultation,12/12/2025,New,14:09,14:54,45,4,Discharged
+PT01546,18-29,Female,Dermatology,Wound Review,9/17/2025,Follow-up,15:01,15:22,21,3,Discharged
+PT01547,45-59,Female,General Medicine,Consultation,10/14/2025,New,10:31,11:46,75,3,Discharged
+PT01548,45-59,Female,Surgery,Pre-operative Review,10/27/2025,Follow-up,11:47,12:29,42,4,Discharged
+PT01549,0-17,Male,Eye Clinic,Eye Treatment,2/1/2025,Follow-up,15:46,16:08,22,4,Referred
+PT01550,0-17,Female,General Medicine,Routine Check-up,12/15/2025,New,12:11,12:37,26,5,Discharged
+PT01551,0-17,Female,Paediatrics,Immunisation,3/23/2025,Follow-up,9:47,9:59,12,4,Discharged
+PT01552,30-44,Female,Orthopaedics,Physiotherapy,11/13/2025,Follow-up,9:32,9:55,23,4,Referred
+PT01553,60+,Female,Surgery,Surgical Consultation,8/24/2025,New,9:55,10:31,36,4,Discharged
+PT01554,45-59,Male,Surgery,Pre-operative Review,7/28/2025,Follow-up,9:21,11:13,112,3,Referred
+PT01555,45-59,Female,Paediatrics,Routine Check-up,7/3/2025,New,10:52,11:09,17,5,Discharged
+PT01556,30-44,Female,Dermatology,Skin Consultation,12/21/2025,Emergency,16:11,16:33,22,4,Discharged
+PT01557,30-44,Female,Emergency,Urgent Treatment,5/6/2025,New,13:34,15:00,86,4,Discharged
+PT01558,30-44,Male,Maternity,Antenatal Care,11/23/2025,New,9:31,10:02,31,5,Discharged
+PT01559,30-44,Male,Eye Clinic,Eye Examination,8/31/2025,New,11:12,11:37,25,5,Discharged
+PT01560,30-44,Female,Maternity,Obstetric Consultation,1/3/2025,New,11:49,12:27,38,4,Discharged
+PT01561,30-44,Female,Orthopaedics,Physiotherapy,8/17/2025,Follow-up,8:05,8:55,50,4,Discharged
+PT01562,45-59,Male,Dermatology,Skin Treatment,4/17/2025,New,13:26,14:39,73,4,Discharged
+PT01563,18-29,Male,General Medicine,Consultation,10/3/2025,Emergency,11:40,12:05,25,3,Discharged
+PT01564,18-29,Female,Dental,Dental Cleaning,10/3/2025,Follow-up,11:42,12:23,41,4,Discharged
+PT01565,30-44,Male,Paediatrics,Immunisation,4/14/2025,Follow-up,8:09,8:21,12,2,Discharged
+PT01566,45-59,Female,Surgery,Surgical Consultation,4/30/2025,New,8:40,9:34,54,4,Discharged
+PT01567,30-44,Female,Emergency,Emergency Assessment,6/16/2025,New,9:29,9:54,25,5,Discharged
+PT01568,0-17,Male,General Medicine,Consultation,10/11/2025,New,11:46,12:41,55,5,Discharged
+PT01569,30-44,Female,Emergency,Trauma Care,9/20/2025,New,8:56,10:13,77,4,Discharged
+PT01570,30-44,Female,Surgery,Surgical Consultation,11/21/2025,New,11:32,11:55,23,5,Discharged
+PT01571,0-17,Female,Surgery,Wound Dressing,7/3/2025,Follow-up,12:33,13:01,28,5,Discharged
+PT01572,0-17,Female,Orthopaedics,Physiotherapy,2/15/2025,Follow-up,14:10,14:41,31,5,Discharged
+PT01573,45-59,Female,Dermatology,Wound Review,7/5/2025,Follow-up,8:38,9:09,31,4,Discharged
+PT01574,30-44,Male,Paediatrics,Routine Check-up,6/24/2025,Follow-up,15:43,16:08,25,4,Admitted
+PT01575,30-44,Female,Emergency,Urgent Treatment,10/12/2025,New,15:06,15:42,36,4,Discharged
+PT01576,30-44,Female,Orthopaedics,Physiotherapy,9/14/2025,Follow-up,10:55,11:36,41,5,Discharged
+PT01577,18-29,Female,Orthopaedics,Physiotherapy,5/25/2025,Follow-up,9:02,9:39,37,4,Admitted
+PT01578,30-44,Female,Maternity,Obstetric Consultation,9/6/2025,Emergency,9:14,10:15,61,5,Discharged
+PT01579,30-44,Female,Dental,Dental Cleaning,7/23/2025,Follow-up,10:44,11:02,18,4,Discharged
+PT01580,30-44,Female,Eye Clinic,Eye Treatment,7/22/2025,Emergency,7:57,8:11,14,4,Discharged
+PT01581,18-29,Male,Surgery,Pre-operative Review,7/27/2025,Follow-up,10:11,10:39,28,3,Discharged
+PT01582,30-44,Female,Emergency,Trauma Care,5/17/2025,Follow-up,15:45,16:02,17,4,Discharged
+PT01583,18-29,Male,Paediatrics,Immunisation,4/15/2025,New,8:18,8:58,40,5,Discharged
+PT01584,0-17,Female,Emergency,Urgent Treatment,8/16/2025,New,14:21,15:04,43,3,Discharged
+PT01585,60+,Male,General Medicine,Consultation,9/19/2025,New,10:32,10:45,13,4,Admitted
+PT01586,60+,Male,General Medicine,Laboratory Review,5/22/2025,Follow-up,13:35,13:46,11,4,Discharged
+PT01587,0-17,Female,Paediatrics,Child Consultation,9/24/2025,Follow-up,14:25,15:04,39,4,Discharged
+PT01588,45-59,Female,General Medicine,Consultation,8/21/2025,New,13:23,13:49,26,4,Discharged
+PT01589,45-59,Female,Maternity,Postnatal Care,1/1/2025,New,13:32,14:16,44,4,Discharged
+PT01590,60+,Female,Paediatrics,Routine Check-up,11/21/2025,Follow-up,11:23,12:16,53,3,Discharged
+PT01591,45-59,Female,Dental,Tooth Extraction,4/5/2025,New,8:23,9:12,49,5,Discharged
+PT01592,30-44,Male,Dermatology,Skin Treatment,1/22/2025,New,14:21,14:51,30,5,Discharged
+PT01593,30-44,Female,Maternity,Obstetric Consultation,10/28/2025,Follow-up,9:47,10:48,61,3,Discharged
+PT01594,45-59,Male,General Medicine,Laboratory Review,9/8/2025,Emergency,10:05,10:30,25,3,Discharged
+PT01595,30-44,Male,Emergency,Emergency Assessment,7/26/2025,Follow-up,10:24,10:40,16,4,Discharged
+PT01596,45-59,Female,Surgery,Pre-operative Review,5/7/2025,Follow-up,8:01,9:08,67,3,Discharged
+PT01597,60+,Male,General Medicine,Laboratory Review,9/23/2025,Follow-up,12:01,12:28,27,4,Discharged
+PT01598,30-44,Female,Surgery,Pre-operative Review,12/16/2025,Follow-up,8:44,10:06,82,4,Discharged
+PT01599,30-44,Female,Paediatrics,Immunisation,4/12/2025,New,9:56,10:03,7,3,Discharged
+PT01600,30-44,Female,Surgery,Wound Dressing,2/13/2025,Follow-up,14:33,16:14,101,4,Discharged
+PT01601,18-29,Male,Paediatrics,Immunisation,8/1/2025,New,12:24,13:22,58,4,Discharged
+PT01602,18-29,Male,Maternity,Antenatal Care,2/5/2025,Emergency,7:45,7:59,14,3,Discharged
+PT01603,0-17,Female,Maternity,Postnatal Care,12/8/2025,Follow-up,12:12,12:51,39,5,Discharged
+PT01604,60+,Male,Maternity,Antenatal Care,4/20/2025,New,9:46,10:09,23,4,Discharged
+PT01605,30-44,Male,Eye Clinic,Eye Examination,6/5/2025,New,8:49,8:54,5,4,Discharged
+PT01606,0-17,Female,Cardiology,Blood Pressure Review,1/25/2025,Follow-up,10:23,11:00,37,5,Discharged
+PT01607,60+,Female,Paediatrics,Routine Check-up,11/25/2025,Emergency,11:32,12:09,37,3,Discharged
+PT01608,30-44,Female,General Medicine,Routine Check-up,6/1/2025,New,16:52,17:28,36,4,Referred
+PT01609,60+,Female,Dental,Dental Cleaning,11/26/2025,Follow-up,10:02,10:35,33,5,Discharged
+PT01610,0-17,Female,Emergency,Emergency Assessment,3/28/2025,Emergency,13:10,13:21,11,3,Discharged
+PT01611,18-29,Female,Emergency,Trauma Care,11/15/2025,New,12:55,13:08,13,4,Discharged
+PT01612,60+,Female,Orthopaedics,Bone/Joint Consultation,12/26/2025,Follow-up,13:31,14:17,46,3,Discharged
+PT01613,30-44,Female,Dental,Dental Consultation,7/14/2025,Follow-up,13:20,13:42,22,4,Discharged
+PT01614,30-44,Male,General Medicine,Consultation,2/20/2025,Follow-up,10:11,11:28,77,3,Discharged
+PT01615,45-59,Female,General Medicine,Laboratory Review,7/1/2025,Follow-up,8:01,8:28,27,4,Referred
+PT01616,30-44,Male,Maternity,Obstetric Consultation,6/1/2025,Follow-up,15:38,17:02,84,4,Discharged
+PT01617,45-59,Female,General Medicine,Routine Check-up,9/2/2025,New,12:15,12:32,17,5,Discharged
+PT01618,45-59,Female,Orthopaedics,Physiotherapy,12/6/2025,Follow-up,10:18,11:05,47,5,Admitted
+PT01619,18-29,Male,Paediatrics,Routine Check-up,4/10/2025,Follow-up,9:08,9:22,14,4,Discharged
+PT01620,18-29,Male,Dermatology,Skin Treatment,10/21/2025,New,13:25,14:00,35,4,Discharged
+PT01621,18-29,Female,Surgery,Pre-operative Review,7/8/2025,New,15:37,15:58,21,4,Discharged
+PT01622,30-44,Female,Maternity,Antenatal Care,8/12/2025,New,9:39,10:19,40,3,Discharged
+PT01623,45-59,Female,Emergency,Urgent Treatment,9/18/2025,Follow-up,9:37,10:21,44,5,Discharged
+PT01624,30-44,Female,Emergency,Emergency Assessment,12/11/2025,Emergency,10:34,10:39,5,5,Discharged
+PT01625,18-29,Female,Cardiology,ECG Review,4/5/2025,Emergency,9:27,9:44,17,4,Discharged
+PT01626,30-44,Male,Surgery,Surgical Consultation,7/19/2025,New,13:52,14:11,19,4,Discharged
+PT01627,60+,Male,Emergency,Urgent Treatment,6/22/2025,Emergency,12:48,12:58,10,5,Discharged
+PT01628,18-29,Male,Paediatrics,Child Consultation,10/7/2025,Follow-up,9:59,10:24,25,5,Discharged
+PT01629,0-17,Female,Orthopaedics,Fracture Review,2/22/2025,Follow-up,8:03,9:21,78,3,Discharged
+PT01630,30-44,Female,Eye Clinic,Vision Screening,11/7/2025,Follow-up,9:59,10:04,5,4,Referred
+PT01631,30-44,Female,General Medicine,Laboratory Review,11/11/2025,Follow-up,10:12,11:56,104,4,Discharged
+PT01632,60+,Female,Dermatology,Skin Treatment,12/4/2025,New,9:14,9:42,28,5,Discharged
+PT01633,0-17,Male,Emergency,Urgent Treatment,5/8/2025,New,7:41,8:00,19,4,Discharged
+PT01634,18-29,Female,Emergency,Urgent Treatment,1/2/2025,Emergency,15:19,15:24,5,5,Discharged
+PT01635,0-17,Female,Emergency,Emergency Assessment,7/14/2025,New,14:12,14:16,4,5,Discharged
+PT01636,60+,Male,General Medicine,Routine Check-up,12/6/2025,New,12:29,12:32,3,4,Discharged
+PT01637,30-44,Male,Cardiology,Blood Pressure Review,3/3/2025,New,14:55,16:15,80,4,Discharged
+PT01638,45-59,Female,Orthopaedics,Fracture Review,4/24/2025,Follow-up,9:50,10:43,53,4,Discharged
+PT01639,0-17,Female,Surgery,Surgical Consultation,6/12/2025,Follow-up,8:02,9:31,89,3,Discharged
+PT01640,0-17,Male,General Medicine,Laboratory Review,11/25/2025,Follow-up,16:02,16:51,49,4,Discharged
+PT01641,18-29,Male,Paediatrics,Immunisation,5/15/2025,New,15:59,16:26,27,4,Discharged
+PT01642,18-29,Male,Emergency,Emergency Assessment,11/16/2025,New,15:44,16:10,26,4,Discharged
+PT01643,18-29,Female,Surgery,Pre-operative Review,10/9/2025,Emergency,8:31,8:40,9,5,Discharged
+PT01644,18-29,Female,Surgery,Pre-operative Review,2/25/2025,Follow-up,13:30,13:52,22,4,Discharged
+PT01645,30-44,Male,Orthopaedics,Bone/Joint Consultation,3/29/2025,New,9:12,9:26,14,4,Discharged
+PT01646,45-59,Female,Paediatrics,Routine Check-up,11/24/2025,Follow-up,7:16,8:24,68,3,Discharged
+PT01647,60+,Female,Paediatrics,Child Consultation,9/6/2025,Emergency,7:49,8:12,23,4,Admitted
+PT01648,60+,Female,General Medicine,Consultation,11/7/2025,Follow-up,8:23,9:04,41,3,Discharged
+PT01649,45-59,Male,Dermatology,Skin Consultation,2/13/2025,Follow-up,7:30,8:03,33,3,Discharged
+PT01650,18-29,Female,Surgery,Wound Dressing,1/2/2025,Follow-up,16:23,17:14,51,5,Discharged
+PT01651,18-29,Female,Emergency,Trauma Care,12/6/2025,Follow-up,13:44,14:12,28,3,Discharged
+PT01652,18-29,Male,General Medicine,Consultation,8/9/2025,Follow-up,12:32,13:25,53,4,Discharged
+PT01653,30-44,Female,Paediatrics,Immunisation,11/29/2025,New,8:49,9:29,40,5,Admitted
+PT01654,30-44,Female,Maternity,Obstetric Consultation,6/10/2025,New,7:36,8:19,43,3,Discharged
+PT01655,30-44,Female,Surgery,Pre-operative Review,5/11/2025,Emergency,10:59,12:19,80,3,Referred
+PT01656,45-59,Female,General Medicine,Laboratory Review,11/14/2025,Emergency,15:03,15:09,6,4,Discharged
+PT01657,60+,Female,General Medicine,Laboratory Review,5/17/2025,Follow-up,11:22,11:50,28,4,Discharged
+PT01658,18-29,Male,General Medicine,Consultation,1/18/2025,Follow-up,14:20,14:55,35,4,Referred
+PT01659,30-44,Female,Emergency,Urgent Treatment,12/5/2025,New,8:18,8:42,24,5,Discharged
+PT01660,45-59,Male,General Medicine,Routine Check-up,4/19/2025,Emergency,14:00,14:13,13,5,Discharged
+PT01661,45-59,Male,Eye Clinic,Eye Examination,5/25/2025,New,8:40,9:02,22,4,Discharged
+PT01662,60+,Female,Paediatrics,Immunisation,7/27/2025,Follow-up,9:28,10:05,37,4,Discharged
+PT01663,18-29,Female,Cardiology,ECG Review,1/28/2025,Follow-up,14:11,15:09,58,4,Discharged
+PT01664,18-29,Male,Emergency,Trauma Care,9/8/2025,Follow-up,11:36,11:59,23,4,Discharged
+PT01665,30-44,Female,Dermatology,Skin Treatment,7/12/2025,New,9:01,9:16,15,4,Discharged
+PT01666,18-29,Male,Orthopaedics,Fracture Review,9/25/2025,Follow-up,10:24,10:29,5,4,Discharged
+PT01667,45-59,Male,Surgery,Wound Dressing,4/5/2025,New,12:35,13:22,47,4,Discharged
+PT01668,60+,Female,Emergency,Urgent Treatment,6/10/2025,New,12:43,12:52,9,4,Admitted
+PT01669,0-17,Female,Dermatology,Skin Consultation,8/30/2025,Follow-up,9:42,10:31,49,4,Discharged
+PT01670,18-29,Male,Paediatrics,Immunisation,12/31/2025,New,9:31,9:53,22,4,Discharged
+PT01671,0-17,Male,Maternity,Postnatal Care,1/9/2025,Follow-up,12:09,12:57,48,4,Discharged
+PT01672,30-44,Female,Maternity,Antenatal Care,10/11/2025,Emergency,12:17,12:32,15,5,Discharged
+PT01673,18-29,Female,General Medicine,Laboratory Review,3/28/2025,Follow-up,15:18,16:10,52,3,Discharged
+PT01674,45-59,Male,Maternity,Antenatal Care,3/20/2025,Emergency,11:14,11:56,42,3,Discharged
+PT01675,0-17,Female,Emergency,Urgent Treatment,6/7/2025,Follow-up,9:54,10:10,16,5,Discharged
+PT01676,45-59,Female,Emergency,Trauma Care,9/26/2025,Emergency,8:15,8:25,10,4,Discharged
+PT01677,60+,Male,Paediatrics,Routine Check-up,9/11/2025,New,8:46,9:14,28,4,Discharged
+PT01678,60+,Female,General Medicine,Consultation,1/30/2025,Follow-up,7:44,8:38,54,4,Referred
+PT01679,0-17,Male,Maternity,Obstetric Consultation,4/13/2025,New,11:10,12:09,59,3,Discharged
+PT01680,45-59,Male,General Medicine,Laboratory Review,12/20/2025,New,7:20,8:06,46,5,Referred
+PT01681,0-17,Male,Orthopaedics,Fracture Review,10/24/2025,Follow-up,15:55,16:01,6,3,Discharged
+PT01682,45-59,Female,General Medicine,Routine Check-up,5/11/2025,New,11:42,12:11,29,5,Discharged
+PT01683,30-44,Male,Paediatrics,Routine Check-up,9/6/2025,New,13:45,14:01,16,4,Discharged
+PT01684,30-44,Male,Eye Clinic,Eye Treatment,11/7/2025,New,9:36,9:39,3,3,Discharged
+PT01685,0-17,Male,Paediatrics,Routine Check-up,1/20/2025,Follow-up,15:39,16:04,25,5,Discharged
+PT01686,45-59,Male,Emergency,Emergency Assessment,4/29/2025,New,7:26,7:47,21,4,Discharged
+PT01687,30-44,Male,Dental,Dental Cleaning,4/28/2025,New,7:08,7:29,21,5,Discharged
+PT01688,45-59,Male,Cardiology,Cardiac Consultation,6/15/2025,New,10:10,10:51,41,4,Discharged
+PT01689,60+,Female,Cardiology,Cardiac Consultation,4/9/2025,Emergency,9:27,10:00,33,4,Discharged
+PT01690,45-59,Male,Emergency,Urgent Treatment,4/23/2025,Follow-up,11:12,11:32,20,5,Discharged
+PT01691,30-44,Female,Cardiology,ECG Review,7/2/2025,Emergency,11:37,11:59,22,3,Discharged
+PT01692,0-17,Male,Cardiology,Blood Pressure Review,3/23/2025,New,15:43,16:44,61,5,Discharged
+PT01693,30-44,Male,Emergency,Urgent Treatment,9/2/2025,Follow-up,10:37,11:01,24,3,Discharged
+PT01694,18-29,Female,Eye Clinic,Eye Examination,3/23/2025,Follow-up,14:50,15:17,27,4,Discharged
+PT01695,60+,Female,General Medicine,Consultation,5/27/2025,Follow-up,13:02,13:46,44,3,Discharged
+PT01696,0-17,Female,Eye Clinic,Eye Treatment,11/29/2025,Follow-up,11:45,12:05,20,4,Discharged
+PT01697,30-44,Male,General Medicine,Consultation,11/7/2025,New,9:25,9:59,34,4,Discharged
+PT01698,0-17,Male,Surgery,Surgical Consultation,9/29/2025,Follow-up,9:25,10:54,89,3,Discharged
+PT01699,30-44,Male,General Medicine,Routine Check-up,8/21/2025,Follow-up,14:38,15:32,54,4,Discharged
+PT01700,18-29,Female,General Medicine,Laboratory Review,12/6/2025,New,13:38,13:54,16,4,Referred
+PT01701,30-44,Female,General Medicine,Routine Check-up,2/16/2025,New,9:53,10:21,28,3,Discharged
+PT01702,18-29,Male,General Medicine,Laboratory Review,4/13/2025,New,12:50,13:05,15,3,Discharged
+PT01703,18-29,Female,Orthopaedics,Bone/Joint Consultation,12/23/2025,New,11:45,13:21,96,3,Discharged
+PT01704,30-44,Female,Eye Clinic,Vision Screening,6/20/2025,Follow-up,10:28,11:09,41,3,Discharged
+PT01705,30-44,Male,General Medicine,Laboratory Review,10/21/2025,Follow-up,8:21,9:03,42,3,Discharged
+PT01706,30-44,Female,General Medicine,Routine Check-up,2/13/2025,New,11:53,12:31,38,4,Discharged
+PT01707,60+,Female,Surgery,Surgical Consultation,9/13/2025,New,10:41,11:53,72,5,Discharged
+PT01708,18-29,Male,Orthopaedics,Bone/Joint Consultation,6/25/2025,Emergency,8:42,8:48,6,3,Discharged
+PT01709,60+,Male,Orthopaedics,Physiotherapy,1/21/2025,Follow-up,15:07,15:47,40,4,Referred
+PT01710,60+,Female,General Medicine,Routine Check-up,3/30/2025,New,9:20,10:42,82,3,Discharged
+PT01711,0-17,Female,Maternity,Postnatal Care,11/13/2025,Follow-up,11:48,12:02,14,4,Discharged
+PT01712,45-59,Female,General Medicine,Routine Check-up,7/13/2025,Follow-up,12:05,12:28,23,4,Referred
+PT01713,30-44,Male,General Medicine,Routine Check-up,3/11/2025,New,12:22,13:23,61,2,Discharged
+PT01714,60+,Male,General Medicine,Routine Check-up,10/7/2025,Follow-up,8:23,9:44,81,4,Discharged
+PT01715,30-44,Female,Emergency,Trauma Care,9/15/2025,Follow-up,8:17,8:46,29,5,Discharged
+PT01716,18-29,Female,Emergency,Emergency Assessment,5/22/2025,New,10:06,11:08,62,3,Discharged
+PT01717,60+,Male,Paediatrics,Child Consultation,2/2/2025,Follow-up,15:55,16:32,37,4,Discharged
+PT01718,60+,Male,General Medicine,Laboratory Review,8/27/2025,New,10:18,11:38,80,2,Discharged
+PT01719,60+,Male,Maternity,Antenatal Care,7/21/2025,New,12:56,13:12,16,4,Referred
+PT01720,60+,Male,General Medicine,Routine Check-up,7/21/2025,New,13:12,14:32,80,4,Discharged
+PT01721,45-59,Male,Emergency,Trauma Care,10/30/2025,Follow-up,7:47,8:04,17,4,Discharged
+PT01722,45-59,Male,General Medicine,Consultation,12/29/2025,New,11:09,12:27,78,3,Discharged
+PT01723,45-59,Male,General Medicine,Consultation,6/23/2025,New,11:35,12:22,47,4,Discharged
+PT01724,45-59,Male,General Medicine,Laboratory Review,3/15/2025,Follow-up,14:50,15:12,22,5,Referred
+PT01725,0-17,Male,Maternity,Postnatal Care,7/28/2025,Follow-up,13:47,13:53,6,4,Discharged
+PT01726,45-59,Female,Maternity,Obstetric Consultation,9/22/2025,New,9:43,9:52,9,4,Discharged
+PT01727,18-29,Female,Maternity,Antenatal Care,1/14/2025,New,9:52,12:07,135,4,Discharged
+PT01728,45-59,Male,Paediatrics,Routine Check-up,11/10/2025,New,9:59,11:30,91,3,Referred
+PT01729,45-59,Male,Surgery,Surgical Consultation,5/30/2025,Follow-up,9:09,9:42,33,5,Discharged
+PT01730,45-59,Female,General Medicine,Consultation,9/13/2025,Emergency,13:17,13:37,20,5,Discharged
+PT01731,60+,Female,Maternity,Postnatal Care,3/31/2025,New,11:29,12:59,90,4,Discharged
+PT01732,30-44,Male,General Medicine,Routine Check-up,8/18/2025,Emergency,13:59,14:20,21,5,Discharged
+PT01733,18-29,Male,Emergency,Emergency Assessment,4/5/2025,Follow-up,12:07,12:20,13,4,Discharged
+PT01734,60+,Female,Dental,Tooth Extraction,10/30/2025,Follow-up,9:00,9:12,12,4,Discharged
+PT01735,0-17,Female,Dental,Dental Consultation,4/5/2025,Follow-up,11:25,11:54,29,4,Discharged
+PT01736,45-59,Male,General Medicine,Consultation,11/17/2025,Emergency,9:44,9:52,8,4,Discharged
+PT01737,30-44,Male,Cardiology,ECG Review,11/16/2025,Follow-up,10:29,11:10,41,4,Discharged
+PT01738,60+,Female,Surgery,Surgical Consultation,2/18/2025,Emergency,10:01,10:25,24,5,Referred
+PT01739,60+,Male,Cardiology,ECG Review,11/16/2025,Follow-up,8:26,9:29,63,5,Discharged
+PT01740,18-29,Female,Surgery,Surgical Consultation,6/12/2025,New,11:40,11:43,3,4,Discharged
+PT01741,60+,Female,Dental,Dental Cleaning,2/12/2025,Follow-up,14:33,14:42,9,4,Discharged
+PT01742,30-44,Female,Emergency,Urgent Treatment,8/27/2025,New,10:59,11:15,16,4,Discharged
+PT01743,0-17,Male,Emergency,Emergency Assessment,2/11/2025,New,15:32,16:00,28,4,Admitted
+PT01744,18-29,Male,Paediatrics,Child Consultation,3/6/2025,Follow-up,12:49,13:16,27,5,Referred
+PT01745,0-17,Female,Paediatrics,Immunisation,10/29/2025,Follow-up,11:03,11:26,23,4,Discharged
+PT01746,45-59,Male,Maternity,Postnatal Care,3/2/2025,Follow-up,9:47,10:05,18,4,Discharged
+PT01747,45-59,Male,Emergency,Emergency Assessment,12/7/2025,Follow-up,8:22,8:31,9,4,Discharged
+PT01748,30-44,Female,Cardiology,ECG Review,10/8/2025,Follow-up,7:55,8:29,34,2,Referred
+PT01749,0-17,Female,Paediatrics,Routine Check-up,3/11/2025,New,10:05,11:15,70,5,Discharged
+PT01750,60+,Female,General Medicine,Routine Check-up,7/10/2025,New,10:24,11:03,39,3,Discharged
+PT01751,30-44,Male,General Medicine,Routine Check-up,4/27/2025,New,13:26,13:51,25,4,Discharged
+PT01752,18-29,Male,Eye Clinic,Vision Screening,6/3/2025,New,8:26,8:41,15,5,Discharged
+PT01753,18-29,Male,General Medicine,Laboratory Review,11/21/2025,New,12:08,12:43,35,4,Admitted
+PT01754,60+,Female,General Medicine,Routine Check-up,11/1/2025,New,9:37,9:56,19,3,Discharged
+PT01755,0-17,Male,Dental,Tooth Extraction,11/29/2025,New,16:43,17:11,28,3,Discharged
+PT01756,18-29,Male,Paediatrics,Child Consultation,11/10/2025,Follow-up,14:24,15:12,48,4,Referred
+PT01757,0-17,Male,Surgery,Surgical Consultation,11/17/2025,New,9:08,10:27,79,4,Discharged
+PT01758,0-17,Female,Emergency,Trauma Care,7/25/2025,New,11:53,12:02,9,4,Discharged
+PT01759,45-59,Female,General Medicine,Routine Check-up,10/10/2025,New,11:00,11:30,30,4,Referred
+PT01760,45-59,Male,Dental,Dental Cleaning,6/29/2025,Follow-up,11:48,12:40,52,3,Discharged
+PT01761,45-59,Female,Surgery,Surgical Consultation,1/6/2025,Follow-up,10:36,10:48,12,4,Discharged
+PT01762,60+,Male,Maternity,Antenatal Care,8/11/2025,Emergency,8:42,8:57,15,5,Discharged
+PT01763,30-44,Female,Emergency,Urgent Treatment,8/13/2025,New,10:54,11:18,24,3,Discharged
+PT01764,18-29,Female,Paediatrics,Immunisation,11/14/2025,Emergency,10:26,11:21,55,3,Referred
+PT01765,0-17,Female,General Medicine,Routine Check-up,7/27/2025,Follow-up,12:20,12:26,6,5,Admitted
+PT01766,45-59,Female,Maternity,Postnatal Care,1/20/2025,New,9:01,10:19,78,4,Discharged
+PT01767,18-29,Male,Emergency,Urgent Treatment,4/11/2025,New,12:45,12:58,13,4,Referred
+PT01768,60+,Female,Maternity,Postnatal Care,11/22/2025,Emergency,9:23,9:45,22,4,Discharged
+PT01769,30-44,Male,Dental,Tooth Extraction,10/5/2025,New,13:58,14:41,43,4,Referred
+PT01770,45-59,Male,Paediatrics,Immunisation,4/25/2025,New,7:10,7:17,7,4,Discharged
+PT01771,60+,Male,Paediatrics,Child Consultation,2/5/2025,New,10:00,10:57,57,4,Discharged
+PT01772,45-59,Male,Emergency,Urgent Treatment,3/27/2025,Follow-up,11:41,11:50,9,3,Discharged
+PT01773,30-44,Female,Paediatrics,Child Consultation,10/25/2025,Emergency,12:57,13:15,18,5,Discharged
+PT01774,60+,Female,General Medicine,Consultation,4/15/2025,Follow-up,10:51,11:29,38,3,Discharged
+PT01775,0-17,Female,General Medicine,Laboratory Review,1/25/2025,Follow-up,8:55,10:08,73,4,Discharged
+PT01776,30-44,Male,Maternity,Obstetric Consultation,3/15/2025,Follow-up,10:44,10:59,15,5,Discharged
+PT01777,18-29,Male,Maternity,Antenatal Care,4/22/2025,Follow-up,16:05,16:46,41,5,Discharged
+PT01778,18-29,Female,General Medicine,Consultation,6/27/2025,Follow-up,7:13,7:37,24,4,Discharged
+PT01779,45-59,Male,General Medicine,Laboratory Review,2/20/2025,New,10:00,10:41,41,5,Discharged
+PT01780,18-29,Female,General Medicine,Laboratory Review,8/28/2025,New,9:52,9:57,5,3,Discharged
+PT01781,30-44,Male,Cardiology,Cardiac Consultation,6/21/2025,New,15:11,16:28,77,4,Discharged
+PT01782,60+,Female,Paediatrics,Child Consultation,6/19/2025,New,14:38,14:51,13,4,Discharged
+PT01783,30-44,Male,Maternity,Antenatal Care,5/3/2025,Emergency,9:50,10:21,31,4,Discharged
+PT01784,45-59,Female,Dental,Tooth Extraction,11/20/2025,Follow-up,11:43,11:57,14,4,Referred
+PT01785,18-29,Male,General Medicine,Consultation,8/3/2025,New,15:16,15:58,42,4,Discharged
+PT01786,30-44,Female,Maternity,Obstetric Consultation,1/17/2025,Follow-up,7:09,7:40,31,3,Discharged
+PT01787,60+,Female,Eye Clinic,Vision Screening,11/9/2025,New,10:51,11:02,11,4,Discharged
+PT01788,45-59,Female,Eye Clinic,Eye Examination,7/15/2025,Follow-up,13:24,13:34,10,4,Discharged
+PT01789,45-59,Female,Maternity,Postnatal Care,5/14/2025,Emergency,15:09,15:21,12,5,Referred
+PT01790,60+,Female,Dermatology,Skin Treatment,5/12/2025,Follow-up,16:37,16:47,10,4,Referred
+PT01791,18-29,Female,Cardiology,Blood Pressure Review,4/15/2025,New,7:54,8:39,45,4,Discharged
+PT01792,30-44,Female,General Medicine,Laboratory Review,2/16/2025,New,15:04,16:13,69,4,Discharged
+PT01793,18-29,Male,Eye Clinic,Eye Treatment,2/4/2025,Follow-up,14:13,14:57,44,4,Discharged
+PT01794,18-29,Male,General Medicine,Routine Check-up,9/18/2025,Follow-up,8:32,9:40,68,3,Discharged
+PT01795,30-44,Female,Paediatrics,Child Consultation,10/11/2025,New,14:38,15:40,62,3,Discharged
+PT01796,45-59,Male,Dermatology,Skin Consultation,12/16/2025,Follow-up,13:29,13:42,13,4,Discharged
+PT01797,60+,Male,General Medicine,Laboratory Review,5/19/2025,Follow-up,9:31,9:48,17,5,Discharged
+PT01798,30-44,Female,General Medicine,Laboratory Review,2/24/2025,Follow-up,10:21,10:59,38,3,Admitted
+PT01799,60+,Female,Eye Clinic,Eye Examination,2/24/2025,Follow-up,9:34,9:38,4,4,Discharged
+PT01800,60+,Male,Cardiology,Cardiac Consultation,11/24/2025,Emergency,14:54,14:57,3,4,Referred
+PT01801,45-59,Female,General Medicine,Consultation,8/3/2025,New,11:44,12:30,46,5,Discharged
+PT01802,18-29,Female,Cardiology,ECG Review,9/25/2025,Follow-up,10:47,11:46,59,4,Discharged
+PT01803,18-29,Male,Emergency,Emergency Assessment,6/1/2025,Follow-up,11:58,12:57,59,4,Discharged
+PT01804,18-29,Female,Dental,Dental Consultation,3/15/2025,Follow-up,9:38,10:50,72,3,Discharged
+PT01805,45-59,Male,Orthopaedics,Fracture Review,5/17/2025,Emergency,13:32,13:57,25,4,Discharged
+PT01806,60+,Female,Eye Clinic,Eye Examination,9/17/2025,Follow-up,7:01,7:09,8,3,Discharged
+PT01807,18-29,Male,Paediatrics,Routine Check-up,9/29/2025,Emergency,14:35,15:17,42,3,Discharged
+PT01808,45-59,Male,Maternity,Postnatal Care,4/9/2025,Follow-up,12:33,12:42,9,5,Discharged
+PT01809,0-17,Female,Surgery,Wound Dressing,6/8/2025,New,13:28,14:33,65,4,Discharged
+PT01810,60+,Female,Cardiology,Cardiac Consultation,8/14/2025,New,10:16,11:05,49,4,Discharged
+PT01811,30-44,Male,Eye Clinic,Vision Screening,9/19/2025,Emergency,10:46,11:00,14,4,Discharged
+PT01812,30-44,Male,Orthopaedics,Fracture Review,8/14/2025,Follow-up,7:06,7:40,34,4,Discharged
+PT01813,0-17,Female,Dermatology,Skin Treatment,5/9/2025,Emergency,11:20,11:53,33,4,Discharged
+PT01814,45-59,Female,General Medicine,Consultation,7/4/2025,New,15:45,16:29,44,4,Discharged
+PT01815,60+,Male,Dental,Tooth Extraction,12/3/2025,New,12:46,14:26,100,3,Discharged
+PT01816,60+,Male,General Medicine,Consultation,2/22/2025,Follow-up,11:15,12:10,55,4,Discharged
+PT01817,45-59,Female,Paediatrics,Routine Check-up,8/9/2025,Emergency,16:33,16:37,4,5,Discharged
+PT01818,45-59,Female,Emergency,Emergency Assessment,10/6/2025,New,9:40,9:44,4,4,Discharged
+PT01819,18-29,Female,Maternity,Antenatal Care,8/10/2025,New,7:22,8:46,84,4,Discharged
+PT01820,60+,Male,Maternity,Obstetric Consultation,12/31/2025,New,8:43,9:32,49,3,Discharged
+PT01821,0-17,Female,Paediatrics,Routine Check-up,12/10/2025,Follow-up,11:07,11:34,27,3,Discharged
+PT01822,30-44,Male,Emergency,Urgent Treatment,6/15/2025,New,7:44,8:05,21,5,Discharged
+PT01823,18-29,Male,Dermatology,Skin Treatment,2/25/2025,Follow-up,11:21,12:30,69,3,Referred
+PT01824,45-59,Male,Maternity,Antenatal Care,10/20/2025,New,12:43,13:22,39,3,Discharged
+PT01825,18-29,Female,Surgery,Pre-operative Review,3/11/2025,Follow-up,12:05,12:18,13,5,Discharged
+PT01826,30-44,Female,Emergency,Trauma Care,2/28/2025,Follow-up,14:12,14:44,32,4,Discharged
+PT01827,45-59,Female,Surgery,Surgical Consultation,8/12/2025,Follow-up,10:38,11:22,44,5,Discharged
+PT01828,45-59,Male,Paediatrics,Child Consultation,11/13/2025,New,8:04,8:26,22,4,Discharged
+PT01829,45-59,Female,Orthopaedics,Physiotherapy,1/3/2025,New,14:22,15:10,48,3,Discharged
+PT01830,18-29,Male,Surgery,Surgical Consultation,9/26/2025,Follow-up,12:08,12:47,39,5,Admitted
+PT01831,45-59,Male,Maternity,Obstetric Consultation,8/25/2025,New,12:39,14:03,84,3,Discharged
+PT01832,18-29,Female,Maternity,Postnatal Care,5/28/2025,New,10:34,10:59,25,5,Discharged
+PT01833,45-59,Male,General Medicine,Routine Check-up,7/7/2025,New,14:06,14:51,45,3,Discharged
+PT01834,60+,Male,Surgery,Surgical Consultation,10/22/2025,New,9:36,11:45,129,2,Discharged
+PT01835,30-44,Female,Surgery,Pre-operative Review,4/1/2025,New,14:29,15:18,49,4,Discharged
+PT01836,18-29,Female,General Medicine,Consultation,4/19/2025,New,9:16,10:31,75,4,Admitted
+PT01837,0-17,Female,General Medicine,Routine Check-up,1/5/2025,Follow-up,9:56,10:13,17,4,Discharged
+PT01838,18-29,Female,General Medicine,Routine Check-up,10/21/2025,New,12:47,14:46,119,4,Discharged
+PT01839,0-17,Female,Cardiology,Blood Pressure Review,2/2/2025,New,7:50,8:45,55,3,Discharged
+PT01840,60+,Female,Orthopaedics,Bone/Joint Consultation,7/15/2025,Emergency,8:53,9:07,14,5,Discharged
+PT01841,60+,Female,General Medicine,Routine Check-up,8/2/2025,Follow-up,11:01,13:32,151,3,Discharged
+PT01842,60+,Female,General Medicine,Laboratory Review,6/23/2025,Follow-up,12:30,12:38,8,5,Discharged
+PT01843,60+,Male,General Medicine,Laboratory Review,9/5/2025,New,12:48,14:30,102,3,Discharged
+PT01844,0-17,Female,General Medicine,Consultation,10/27/2025,New,12:05,12:35,30,4,Discharged
+PT01845,60+,Female,Dermatology,Skin Treatment,2/25/2025,Follow-up,10:44,11:35,51,5,Discharged
+PT01846,45-59,Male,Maternity,Antenatal Care,1/4/2025,New,9:02,9:17,15,4,Admitted
+PT01847,0-17,Male,Emergency,Emergency Assessment,2/3/2025,Follow-up,7:46,7:49,3,4,Discharged
+PT01848,60+,Female,Surgery,Surgical Consultation,12/15/2025,Follow-up,14:35,15:09,34,4,Discharged
+PT01849,18-29,Female,Surgery,Pre-operative Review,5/24/2025,Emergency,10:15,10:46,31,4,Discharged
+PT01850,45-59,Male,Surgery,Pre-operative Review,11/30/2025,New,9:14,10:31,77,4,Discharged
+PT01851,18-29,Male,Emergency,Emergency Assessment,9/1/2025,New,14:18,14:24,6,5,Discharged
+PT01852,30-44,Female,General Medicine,Laboratory Review,11/11/2025,Follow-up,8:32,9:01,29,5,Discharged
+PT01853,18-29,Male,Emergency,Trauma Care,5/3/2025,Follow-up,8:56,9:34,38,5,Referred
+PT01854,18-29,Female,Cardiology,ECG Review,5/7/2025,Follow-up,11:31,13:17,106,3,Discharged
+PT01855,60+,Female,Paediatrics,Child Consultation,8/23/2025,Follow-up,14:56,15:20,24,5,Discharged
+PT01856,60+,Female,Emergency,Trauma Care,5/4/2025,New,14:05,14:56,51,4,Discharged
+PT01857,0-17,Female,Paediatrics,Child Consultation,3/7/2025,Emergency,12:54,14:19,85,4,Discharged
+PT01858,45-59,Female,Emergency,Emergency Assessment,4/7/2025,Follow-up,9:45,10:08,23,4,Discharged
+PT01859,30-44,Female,Orthopaedics,Bone/Joint Consultation,2/24/2025,New,14:51,15:12,21,4,Discharged
+PT01860,60+,Female,Paediatrics,Routine Check-up,9/2/2025,Emergency,13:43,14:05,22,3,Discharged
+PT01861,60+,Male,Maternity,Antenatal Care,9/22/2025,New,8:01,8:46,45,4,Discharged
+PT01862,0-17,Female,Paediatrics,Child Consultation,1/21/2025,Follow-up,13:23,14:27,64,5,Discharged
+PT01863,45-59,Female,Cardiology,Cardiac Consultation,6/28/2025,Follow-up,15:23,16:04,41,3,Referred
+PT01864,30-44,Male,Paediatrics,Routine Check-up,7/17/2025,New,7:08,8:22,74,4,Discharged
+PT01865,30-44,Male,General Medicine,Consultation,5/18/2025,New,10:08,11:16,68,4,Referred
+PT01866,45-59,Male,General Medicine,Laboratory Review,6/17/2025,Follow-up,11:51,12:21,30,3,Referred
+PT01867,60+,Female,Cardiology,ECG Review,6/15/2025,New,12:33,13:26,53,4,Discharged
+PT01868,30-44,Male,Emergency,Urgent Treatment,5/29/2025,New,12:38,12:45,7,3,Discharged
+PT01869,18-29,Female,General Medicine,Laboratory Review,5/2/2025,New,11:47,12:21,34,4,Discharged
+PT01870,18-29,Male,Maternity,Postnatal Care,9/21/2025,New,15:38,16:11,33,5,Discharged
+PT01871,18-29,Female,General Medicine,Laboratory Review,9/12/2025,Follow-up,10:41,11:34,53,4,Discharged
+PT01872,30-44,Female,Surgery,Pre-operative Review,1/6/2025,Follow-up,16:11,16:21,10,4,Discharged
+PT01873,30-44,Female,Maternity,Postnatal Care,10/29/2025,Follow-up,11:32,13:17,105,4,Admitted
+PT01874,30-44,Male,Cardiology,ECG Review,6/5/2025,Follow-up,7:22,8:22,60,4,Admitted
+PT01875,30-44,Female,General Medicine,Consultation,6/13/2025,Follow-up,10:13,10:38,25,3,Discharged
+PT01876,30-44,Female,Orthopaedics,Physiotherapy,7/1/2025,Follow-up,9:14,10:26,72,5,Discharged
+PT01877,0-17,Male,Orthopaedics,Bone/Joint Consultation,4/8/2025,New,10:46,11:37,51,4,Discharged
+PT01878,18-29,Male,Paediatrics,Immunisation,10/8/2025,Follow-up,12:35,13:02,27,4,Discharged
+PT01879,30-44,Female,General Medicine,Consultation,4/25/2025,New,8:36,9:27,51,3,Admitted
+PT01880,18-29,Female,Surgery,Wound Dressing,7/23/2025,Follow-up,12:20,12:45,25,4,Discharged
+PT01881,45-59,Male,General Medicine,Laboratory Review,7/3/2025,Follow-up,7:17,8:37,80,3,Discharged
+PT01882,60+,Female,General Medicine,Consultation,9/10/2025,Follow-up,8:14,9:00,46,4,Discharged
+PT01883,18-29,Female,Dental,Dental Cleaning,10/1/2025,Emergency,9:06,9:13,7,3,Discharged
+PT01884,30-44,Female,General Medicine,Routine Check-up,4/5/2025,New,11:36,12:15,39,4,Discharged
+PT01885,0-17,Female,Cardiology,Cardiac Consultation,5/10/2025,New,15:25,18:29,184,2,Referred
+PT01886,18-29,Male,Dermatology,Skin Treatment,5/30/2025,New,10:19,11:15,56,3,Discharged
+PT01887,45-59,Male,General Medicine,Laboratory Review,9/25/2025,Follow-up,15:40,16:35,55,4,Discharged
+PT01888,0-17,Male,General Medicine,Consultation,2/25/2025,Follow-up,12:17,12:44,27,4,Discharged
+PT01889,0-17,Male,General Medicine,Consultation,3/16/2025,New,12:29,12:46,17,5,Discharged
+PT01890,30-44,Female,Orthopaedics,Bone/Joint Consultation,9/7/2025,Follow-up,11:52,12:19,27,4,Discharged
+PT01891,45-59,Male,Paediatrics,Immunisation,12/11/2025,Follow-up,8:28,8:49,21,5,Discharged
+PT01892,30-44,Female,General Medicine,Consultation,10/7/2025,Follow-up,9:16,10:06,50,3,Discharged
+PT01893,0-17,Female,Cardiology,Blood Pressure Review,3/24/2025,Emergency,13:12,14:51,99,2,Discharged
+PT01894,0-17,Female,Orthopaedics,Fracture Review,10/17/2025,Follow-up,16:59,17:35,36,3,Discharged
+PT01895,0-17,Female,General Medicine,Laboratory Review,5/5/2025,Follow-up,8:40,9:26,46,4,Discharged
+PT01896,30-44,Female,Orthopaedics,Physiotherapy,6/4/2025,New,13:51,13:58,7,3,Discharged
+PT01897,60+,Female,Maternity,Postnatal Care,8/28/2025,New,7:46,9:25,99,3,Referred
+PT01898,18-29,Female,General Medicine,Laboratory Review,2/6/2025,Follow-up,11:10,12:23,73,3,Referred
+PT01899,0-17,Male,General Medicine,Routine Check-up,1/6/2025,Follow-up,11:26,11:33,7,4,Admitted
+PT01900,0-17,Male,General Medicine,Consultation,10/18/2025,New,12:04,12:33,29,5,Discharged
+PT01901,0-17,Male,General Medicine,Consultation,3/10/2025,Follow-up,14:24,15:10,46,3,Discharged
+PT01902,0-17,Male,Maternity,Obstetric Consultation,5/24/2025,New,9:46,10:37,51,3,Discharged
+PT01903,0-17,Female,Dental,Dental Consultation,11/26/2025,New,13:00,13:31,31,5,Admitted
+PT01904,0-17,Male,Surgery,Pre-operative Review,5/14/2025,New,9:28,10:32,64,5,Discharged
+PT01905,60+,Female,Paediatrics,Immunisation,7/27/2025,Follow-up,7:03,8:30,87,4,Discharged
+PT01906,30-44,Female,Maternity,Postnatal Care,5/5/2025,New,8:19,8:50,31,4,Discharged
+PT01907,30-44,Female,Cardiology,Blood Pressure Review,11/6/2025,Emergency,8:19,8:27,8,4,Discharged
+PT01908,0-17,Male,Dental,Tooth Extraction,9/26/2025,New,8:27,9:15,48,5,Admitted
+PT01909,30-44,Male,Surgery,Wound Dressing,1/1/2025,New,8:37,8:59,22,5,Admitted
+PT01910,0-17,Female,General Medicine,Consultation,10/11/2025,New,9:57,10:22,25,4,Discharged
+PT01911,45-59,Male,Eye Clinic,Eye Examination,3/23/2025,Follow-up,13:08,13:52,44,4,Discharged
+PT01912,0-17,Female,Paediatrics,Child Consultation,9/15/2025,Follow-up,8:06,8:24,18,4,Discharged
+PT01913,30-44,Female,Dental,Dental Cleaning,7/21/2025,New,10:38,11:27,49,3,Discharged
+PT01914,60+,Female,Surgery,Surgical Consultation,12/14/2025,New,7:50,8:40,50,4,Discharged
+PT01915,18-29,Female,Dental,Dental Consultation,4/15/2025,New,10:35,10:51,16,4,Discharged
+PT01916,30-44,Female,General Medicine,Routine Check-up,10/2/2025,New,10:43,11:02,19,5,Admitted
+PT01917,45-59,Male,Paediatrics,Child Consultation,11/3/2025,New,8:30,9:16,46,3,Admitted
+PT01918,0-17,Female,General Medicine,Laboratory Review,5/30/2025,Follow-up,7:38,8:24,46,3,Discharged
+PT01919,18-29,Female,Maternity,Postnatal Care,1/9/2025,Emergency,8:25,8:50,25,4,Discharged
+PT01920,0-17,Female,Emergency,Emergency Assessment,4/13/2025,Follow-up,11:51,12:28,37,4,Discharged
+PT01921,45-59,Male,Surgery,Surgical Consultation,3/31/2025,Follow-up,12:07,13:30,83,3,Discharged
+PT01922,18-29,Female,Emergency,Trauma Care,11/22/2025,Emergency,10:10,10:12,2,4,Discharged
+PT01923,18-29,Female,General Medicine,Routine Check-up,1/13/2025,Follow-up,9:25,10:03,38,3,Referred
+PT01924,18-29,Male,Maternity,Antenatal Care,1/24/2025,Follow-up,9:14,9:55,41,4,Discharged
+PT01925,45-59,Female,Surgery,Surgical Consultation,6/10/2025,Follow-up,12:26,12:35,9,4,Discharged
+PT01926,30-44,Male,Orthopaedics,Physiotherapy,4/24/2025,Follow-up,15:53,16:07,14,5,Discharged
+PT01927,45-59,Male,Eye Clinic,Vision Screening,4/30/2025,Emergency,10:51,11:07,16,4,Discharged
+PT01928,30-44,Female,Orthopaedics,Fracture Review,5/12/2025,Follow-up,12:08,12:49,41,5,Discharged
+PT01929,60+,Male,Cardiology,Cardiac Consultation,11/14/2025,New,8:34,9:56,82,3,Discharged
+PT01930,60+,Female,Cardiology,Cardiac Consultation,9/3/2025,Follow-up,10:48,11:49,61,3,Discharged
+PT01931,30-44,Female,General Medicine,Laboratory Review,11/26/2025,Follow-up,8:44,9:26,42,4,Discharged
+PT01932,18-29,Female,General Medicine,Consultation,9/5/2025,New,15:31,16:06,35,4,Discharged
+PT01933,30-44,Female,Emergency,Trauma Care,1/4/2025,Follow-up,11:51,12:30,39,3,Discharged
+PT01934,45-59,Female,Emergency,Trauma Care,12/11/2025,Follow-up,7:17,7:29,12,5,Discharged
+PT01935,18-29,Female,General Medicine,Laboratory Review,4/13/2025,Follow-up,12:47,13:17,30,5,Discharged
+PT01936,18-29,Male,General Medicine,Consultation,6/6/2025,New,9:34,10:34,60,3,Discharged
+PT01937,0-17,Female,Emergency,Trauma Care,2/18/2025,Follow-up,10:08,10:36,28,4,Discharged
+PT01938,60+,Male,Surgery,Surgical Consultation,3/12/2025,New,12:22,12:56,34,4,Discharged
+PT01939,0-17,Female,Emergency,Urgent Treatment,10/11/2025,Follow-up,10:39,10:50,11,5,Admitted
+PT01940,18-29,Female,General Medicine,Routine Check-up,7/16/2025,New,12:00,12:24,24,4,Discharged
+PT01941,30-44,Male,Paediatrics,Child Consultation,1/16/2025,Follow-up,9:01,9:04,3,5,Referred
+PT01942,0-17,Male,Maternity,Postnatal Care,2/15/2025,Follow-up,8:31,8:50,19,4,Discharged
+PT01943,18-29,Female,Dental,Tooth Extraction,9/7/2025,New,11:39,12:03,24,4,Discharged
+PT01944,30-44,Female,Cardiology,ECG Review,12/25/2025,New,14:50,15:24,34,3,Discharged
+PT01945,18-29,Female,Emergency,Urgent Treatment,9/11/2025,New,7:36,8:21,45,4,Discharged
+PT01946,30-44,Male,General Medicine,Consultation,7/17/2025,New,12:26,12:48,22,3,Discharged
+PT01947,45-59,Male,Maternity,Postnatal Care,5/17/2025,Follow-up,10:48,11:25,37,4,Referred
+PT01948,30-44,Male,Maternity,Antenatal Care,2/6/2025,New,7:59,8:08,9,4,Discharged
+PT01949,18-29,Female,Emergency,Emergency Assessment,8/3/2025,Emergency,12:03,12:08,5,4,Discharged
+PT01950,30-44,Female,Paediatrics,Routine Check-up,11/27/2025,New,16:52,17:05,13,4,Discharged
+PT01951,60+,Female,Emergency,Trauma Care,11/17/2025,New,12:56,13:16,20,5,Discharged
+PT01952,45-59,Female,Surgery,Surgical Consultation,7/2/2025,Follow-up,12:20,13:01,41,3,Referred
+PT01953,0-17,Female,Eye Clinic,Vision Screening,9/6/2025,Follow-up,15:48,16:18,30,4,Discharged
+PT01954,60+,Female,Emergency,Urgent Treatment,3/22/2025,New,11:26,11:35,9,4,Discharged
+PT01955,30-44,Male,Surgery,Pre-operative Review,1/11/2025,Emergency,13:50,14:18,28,4,Admitted
+PT01956,30-44,Male,Maternity,Postnatal Care,2/22/2025,New,15:50,16:27,37,5,Discharged
+PT01957,45-59,Female,Paediatrics,Routine Check-up,5/5/2025,Follow-up,12:02,13:37,95,4,Discharged
+PT01958,0-17,Female,General Medicine,Laboratory Review,8/2/2025,New,12:44,13:47,63,4,Discharged
+PT01959,45-59,Male,Surgery,Wound Dressing,3/13/2025,New,11:02,11:17,15,4,Referred
+PT01960,0-17,Female,General Medicine,Laboratory Review,9/16/2025,Follow-up,9:37,9:53,16,4,Discharged
+PT01961,0-17,Male,Maternity,Antenatal Care,10/17/2025,Follow-up,7:36,8:46,70,4,Discharged
+PT01962,30-44,Female,Orthopaedics,Bone/Joint Consultation,9/20/2025,Follow-up,12:13,13:00,47,4,Discharged
+PT01963,18-29,Female,General Medicine,Consultation,11/11/2025,New,11:24,11:47,23,4,Discharged
+PT01964,45-59,Male,Eye Clinic,Eye Treatment,8/20/2025,New,9:27,9:33,6,5,Discharged
+PT01965,45-59,Male,Paediatrics,Routine Check-up,8/17/2025,Follow-up,15:51,16:28,37,5,Discharged
+PT01966,60+,Female,Emergency,Trauma Care,3/27/2025,New,16:02,16:51,49,3,Discharged
+PT01967,0-17,Female,General Medicine,Routine Check-up,4/9/2025,Follow-up,9:45,9:58,13,4,Discharged
+PT01968,18-29,Female,Eye Clinic,Vision Screening,3/16/2025,Follow-up,10:36,10:39,3,4,Discharged
+PT01969,18-29,Male,General Medicine,Routine Check-up,8/30/2025,Emergency,13:56,14:15,19,4,Discharged
+PT01970,45-59,Female,Surgery,Surgical Consultation,10/14/2025,Follow-up,11:21,12:35,74,3,Discharged
+PT01971,30-44,Male,Paediatrics,Child Consultation,5/4/2025,Emergency,11:52,12:05,13,4,Discharged
+PT01972,60+,Female,Surgery,Pre-operative Review,12/26/2025,Emergency,8:04,8:31,27,4,Admitted
+PT01973,60+,Female,Cardiology,Blood Pressure Review,5/25/2025,New,16:32,16:56,24,3,Discharged
+PT01974,18-29,Male,Orthopaedics,Fracture Review,7/10/2025,New,8:45,8:49,4,4,Discharged
+PT01975,30-44,Female,General Medicine,Laboratory Review,10/27/2025,Emergency,9:20,9:34,14,5,Discharged
+PT01976,60+,Female,Emergency,Trauma Care,7/20/2025,New,14:55,16:11,76,4,Discharged
+PT01977,18-29,Male,Eye Clinic,Eye Examination,4/20/2025,Follow-up,8:17,8:43,26,4,Discharged
+PT01978,60+,Female,Eye Clinic,Eye Treatment,4/15/2025,Follow-up,10:57,11:23,26,5,Discharged
+PT01979,0-17,Female,Orthopaedics,Fracture Review,1/8/2025,Emergency,8:48,9:02,14,4,Discharged
+PT01980,18-29,Female,Emergency,Trauma Care,4/30/2025,Follow-up,10:34,10:48,14,4,Discharged
+PT01981,30-44,Female,Maternity,Antenatal Care,1/6/2025,Follow-up,13:11,13:48,37,4,Discharged
+PT01982,60+,Female,Maternity,Obstetric Consultation,2/27/2025,New,10:36,11:17,41,4,Discharged
+PT01983,60+,Male,Cardiology,ECG Review,7/31/2025,Emergency,12:40,13:05,25,4,Discharged
+PT01984,45-59,Female,Dental,Dental Cleaning,2/21/2025,New,13:01,13:36,35,3,Discharged
+PT01985,45-59,Male,Dermatology,Skin Consultation,5/31/2025,New,10:24,10:35,11,3,Referred
+PT01986,30-44,Female,Dermatology,Skin Consultation,3/10/2025,New,12:20,12:49,29,3,Referred
+PT01987,0-17,Female,Paediatrics,Routine Check-up,10/8/2025,Follow-up,13:01,13:25,24,4,Discharged
+PT01988,60+,Female,General Medicine,Laboratory Review,9/29/2025,Follow-up,10:47,11:03,16,4,Discharged
+PT01989,60+,Male,Eye Clinic,Eye Examination,2/21/2025,New,10:26,11:08,42,4,Discharged
+PT01990,30-44,Female,Maternity,Postnatal Care,2/28/2025,New,9:20,11:18,118,4,Discharged
+PT01991,30-44,Female,Emergency,Emergency Assessment,3/29/2025,Follow-up,10:00,10:12,12,5,Discharged
+PT01992,30-44,Female,Maternity,Antenatal Care,4/1/2025,New,13:02,13:34,32,4,Discharged
+PT01993,60+,Female,General Medicine,Consultation,6/26/2025,Follow-up,8:06,8:23,17,4,Discharged
+PT01994,30-44,Female,Cardiology,Cardiac Consultation,6/12/2025,Follow-up,10:40,12:05,85,3,Discharged
+PT01995,60+,Female,Emergency,Emergency Assessment,11/27/2025,New,12:25,13:13,48,5,Discharged
+PT01996,30-44,Male,Paediatrics,Child Consultation,12/12/2025,New,12:09,12:31,22,5,Discharged
+PT01997,18-29,Male,Emergency,Urgent Treatment,1/26/2025,New,13:30,13:47,17,4,Discharged
+PT01998,18-29,Female,Maternity,Antenatal Care,9/1/2025,Follow-up,7:20,7:50,30,4,Discharged
+PT01999,0-17,Male,Orthopaedics,Bone/Joint Consultation,10/7/2025,New,13:07,13:27,20,3,Referred
+PT02000,18-29,Female,General Medicine,Consultation,12/13/2025,New,7:11,7:37,26,4,Discharged
